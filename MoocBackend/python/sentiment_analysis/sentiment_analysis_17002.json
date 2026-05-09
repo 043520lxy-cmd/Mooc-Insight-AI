@@ -1,0 +1,1158 @@
+{
+  "course_id": 17002,
+  "total_comments": 150,
+  "filtered_comments_count": 143,
+  "ignored_comments_count": 7,
+  "sentiment_distribution": {
+    "positive": 125,
+    "neutral": 0,
+    "negative": 18
+  },
+  "avg_sentiment_score": 0.8643985610839161,
+  "detailed_results": [
+    {
+      "comment_id": 7616251,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 7053770,
+      "content": "知识真的很好，但是，我听第一个视频，听女老师说话表达，可能紧张吧，我听得也难受，所以放弃了。很遗憾！",
+      "sentiment_value": 2,
+      "confidence": 0.982482,
+      "positive_prob": 0.992117,
+      "negative_prob": 0.00788331
+    },
+    {
+      "comment_id": 7045250,
+      "content": "题目怎么无显示",
+      "sentiment_value": 0,
+      "confidence": 0.9946,
+      "positive_prob": 0.00243004,
+      "negative_prob": 0.99757
+    },
+    {
+      "comment_id": 7038320,
+      "content": "老师，能问下这门课的参考书是哪本吗",
+      "sentiment_value": 2,
+      "confidence": 0.0540136,
+      "positive_prob": 0.574306,
+      "negative_prob": 0.425694
+    },
+    {
+      "comment_id": 7028784,
+      "content": "感觉非常的好",
+      "sentiment_value": 2,
+      "confidence": 0.999795,
+      "positive_prob": 0.999908,
+      "negative_prob": 9.22648e-05
+    },
+    {
+      "comment_id": 7013841,
+      "content": "史，懒得喷这幽默spoc了",
+      "sentiment_value": 0,
+      "confidence": 0.99567,
+      "positive_prob": 0.00194832,
+      "negative_prob": 0.998052
+    },
+    {
+      "comment_id": 6985028,
+      "content": "老师讲得很好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.58296e-05
+    },
+    {
+      "comment_id": 6903754,
+      "content": "非常好老师讲的",
+      "sentiment_value": 2,
+      "confidence": 0.999797,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.13989e-05
+    },
+    {
+      "comment_id": 6285004,
+      "content": "课堂充实，题量合适，难度适中",
+      "sentiment_value": 2,
+      "confidence": 0.999475,
+      "positive_prob": 0.999764,
+      "negative_prob": 0.000236301
+    },
+    {
+      "comment_id": 6268625,
+      "content": "十分好的一门课,受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.9999,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.51426e-05
+    },
+    {
+      "comment_id": 6257944,
+      "content": "牛6留牜牛牪犇",
+      "sentiment_value": 2,
+      "confidence": 0.981569,
+      "positive_prob": 0.991706,
+      "negative_prob": 0.00829375
+    },
+    {
+      "comment_id": 6248446,
+      "content": "讲的超级好",
+      "sentiment_value": 2,
+      "confidence": 0.999824,
+      "positive_prob": 0.999921,
+      "negative_prob": 7.91187e-05
+    },
+    {
+      "comment_id": 6229821,
+      "content": "讲知识点没有引例，网课也念PPT，每回听完还要花很多时间看书理解，浪费我复习时间",
+      "sentiment_value": 0,
+      "confidence": 0.977581,
+      "positive_prob": 0.0100887,
+      "negative_prob": 0.989911
+    },
+    {
+      "comment_id": 5829454,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 5671453,
+      "content": "梁老师讲课理论清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999431,
+      "positive_prob": 0.999744,
+      "negative_prob": 0.000255982
+    },
+    {
+      "comment_id": 5627926,
+      "content": "给了我很大帮助，在线下课没有完全跟上，自己可以借助mooc学起来",
+      "sentiment_value": 2,
+      "confidence": 0.945121,
+      "positive_prob": 0.975305,
+      "negative_prob": 0.0246954
+    },
+    {
+      "comment_id": 5624879,
+      "content": "课程讲解十分清楚，内容丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999537,
+      "positive_prob": 0.999792,
+      "negative_prob": 0.000208252
+    },
+    {
+      "comment_id": 5627558,
+      "content": "在学习中受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.998774,
+      "positive_prob": 0.999448,
+      "negative_prob": 0.000551776
+    },
+    {
+      "comment_id": 5621284,
+      "content": "上课难度适中，讲解清楚",
+      "sentiment_value": 2,
+      "confidence": 0.982874,
+      "positive_prob": 0.992293,
+      "negative_prob": 0.00770654
+    },
+    {
+      "comment_id": 5621283,
+      "content": "觉得讲课内容恰到好处",
+      "sentiment_value": 2,
+      "confidence": 0.999503,
+      "positive_prob": 0.999776,
+      "negative_prob": 0.000223579
+    },
+    {
+      "comment_id": 5614079,
+      "content": "挺好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999305,
+      "positive_prob": 0.999687,
+      "negative_prob": 0.000312924
+    },
+    {
+      "comment_id": 5620371,
+      "content": "讲的太好了。",
+      "sentiment_value": 2,
+      "confidence": 0.996469,
+      "positive_prob": 0.998411,
+      "negative_prob": 0.00158896
+    },
+    {
+      "comment_id": 5605625,
+      "content": "老师讲的很好，",
+      "sentiment_value": 2,
+      "confidence": 0.999767,
+      "positive_prob": 0.999895,
+      "negative_prob": 0.000104863
+    },
+    {
+      "comment_id": 5611211,
+      "content": "老师超好的",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.52139e-05
+    },
+    {
+      "comment_id": 5611212,
+      "content": "老师超好的",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.52139e-05
+    },
+    {
+      "comment_id": 5520477,
+      "content": "讲得很全面详细",
+      "sentiment_value": 2,
+      "confidence": 0.99967,
+      "positive_prob": 0.999852,
+      "negative_prob": 0.000148469
+    },
+    {
+      "comment_id": 5484949,
+      "content": "如果是从高中物理来讲这的确很棒\n可显然这并不是",
+      "sentiment_value": 0,
+      "confidence": 0.949889,
+      "positive_prob": 0.0225498,
+      "negative_prob": 0.97745
+    },
+    {
+      "comment_id": 5485545,
+      "content": "得出理论的过程，理论的意义与注意事项都很清晰",
+      "sentiment_value": 2,
+      "confidence": 0.998499,
+      "positive_prob": 0.999324,
+      "negative_prob": 0.000675573
+    },
+    {
+      "comment_id": 4876464,
+      "content": "赞赞赞赞赞！",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.12591e-05
+    },
+    {
+      "comment_id": 4867335,
+      "content": "哈哈哈哈哈\n",
+      "sentiment_value": 2,
+      "confidence": 0.99747,
+      "positive_prob": 0.998861,
+      "negative_prob": 0.00113866
+    },
+    {
+      "comment_id": 4858460,
+      "content": "课本上的知识讲得很清楚，弄懂了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.990675,
+      "positive_prob": 0.995804,
+      "negative_prob": 0.0041961
+    },
+    {
+      "comment_id": 4845611,
+      "content": "感觉讲的挺好的，最起码挺适合我。\n希望老师不要很快把这门课程关了，孩子找到适合听的课不容易",
+      "sentiment_value": 2,
+      "confidence": 0.998574,
+      "positive_prob": 0.999358,
+      "negative_prob": 0.000641629
+    },
+    {
+      "comment_id": 4838120,
+      "content": "有很多收获",
+      "sentiment_value": 2,
+      "confidence": 0.993476,
+      "positive_prob": 0.997064,
+      "negative_prob": 0.00293574
+    },
+    {
+      "comment_id": 4790204,
+      "content": "课程很好的",
+      "sentiment_value": 2,
+      "confidence": 0.999674,
+      "positive_prob": 0.999853,
+      "negative_prob": 0.000146755
+    },
+    {
+      "comment_id": 4783383,
+      "content": "很棒，感觉讲得很清楚",
+      "sentiment_value": 2,
+      "confidence": 0.999922,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.50343e-05
+    },
+    {
+      "comment_id": 4778725,
+      "content": "学习真快乐",
+      "sentiment_value": 2,
+      "confidence": 0.994954,
+      "positive_prob": 0.997729,
+      "negative_prob": 0.00227086
+    },
+    {
+      "comment_id": 4705834,
+      "content": "老师讲得挺好的，通透！",
+      "sentiment_value": 2,
+      "confidence": 0.999647,
+      "positive_prob": 0.999841,
+      "negative_prob": 0.000158985
+    },
+    {
+      "comment_id": 4650501,
+      "content": "这是在念课本吗？",
+      "sentiment_value": 0,
+      "confidence": 0.96654,
+      "positive_prob": 0.0150569,
+      "negative_prob": 0.984943
+    },
+    {
+      "comment_id": 4627668,
+      "content": "体验非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.99982,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.09115e-05
+    },
+    {
+      "comment_id": 4589405,
+      "content": "zheng hao \n",
+      "sentiment_value": 2,
+      "confidence": 0.978155,
+      "positive_prob": 0.99017,
+      "negative_prob": 0.00983025
+    },
+    {
+      "comment_id": 4563564,
+      "content": "视频加载不出来？？",
+      "sentiment_value": 0,
+      "confidence": 0.999085,
+      "positive_prob": 0.000411739,
+      "negative_prob": 0.999588
+    },
+    {
+      "comment_id": 3881276,
+      "content": "good\n是真的可以啊",
+      "sentiment_value": 2,
+      "confidence": 0.995536,
+      "positive_prob": 0.997991,
+      "negative_prob": 0.00200867
+    },
+    {
+      "comment_id": 3780596,
+      "content": "真的是太棒了！",
+      "sentiment_value": 2,
+      "confidence": 0.999691,
+      "positive_prob": 0.999861,
+      "negative_prob": 0.000138809
+    },
+    {
+      "comment_id": 3778603,
+      "content": "好啊真好啊",
+      "sentiment_value": 2,
+      "confidence": 0.99964,
+      "positive_prob": 0.999838,
+      "negative_prob": 0.000161847
+    },
+    {
+      "comment_id": 3782529,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 3777562,
+      "content": "讲起来很难，但是套公式真的很快乐",
+      "sentiment_value": 2,
+      "confidence": 0.990281,
+      "positive_prob": 0.995627,
+      "negative_prob": 0.0043734
+    },
+    {
+      "comment_id": 3777559,
+      "content": "希望每个测试作业能增配详解答案",
+      "sentiment_value": 2,
+      "confidence": 0.750045,
+      "positive_prob": 0.88752,
+      "negative_prob": 0.11248
+    },
+    {
+      "comment_id": 3778316,
+      "content": "非常非常棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.90534e-05
+    },
+    {
+      "comment_id": 3773954,
+      "content": "课程很好的",
+      "sentiment_value": 2,
+      "confidence": 0.999674,
+      "positive_prob": 0.999853,
+      "negative_prob": 0.000146755
+    },
+    {
+      "comment_id": 3773509,
+      "content": "很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.00010114
+    },
+    {
+      "comment_id": 3773492,
+      "content": "为什么我的分数这么低",
+      "sentiment_value": 0,
+      "confidence": 0.998789,
+      "positive_prob": 0.000544762,
+      "negative_prob": 0.999455
+    },
+    {
+      "comment_id": 3767499,
+      "content": "very good\n",
+      "sentiment_value": 2,
+      "confidence": 0.99909,
+      "positive_prob": 0.999591,
+      "negative_prob": 0.000409385
+    },
+    {
+      "comment_id": 3773379,
+      "content": "建议多一些公式的推导和例题",
+      "sentiment_value": 2,
+      "confidence": 0.216225,
+      "positive_prob": 0.647301,
+      "negative_prob": 0.352699
+    },
+    {
+      "comment_id": 3769376,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 3762204,
+      "content": "收获非常大  谢谢各位老师\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999788,
+      "positive_prob": 0.999905,
+      "negative_prob": 9.52622e-05
+    },
+    {
+      "comment_id": 3747829,
+      "content": "可以把上课的PPT上传吗？就像高数Spoc那样。谢谢教员！",
+      "sentiment_value": 0,
+      "confidence": 0.747678,
+      "positive_prob": 0.113545,
+      "negative_prob": 0.886455
+    },
+    {
+      "comment_id": 3749758,
+      "content": "挺好的 觉得挺好的\n",
+      "sentiment_value": 2,
+      "confidence": 0.99854,
+      "positive_prob": 0.999343,
+      "negative_prob": 0.000656839
+    },
+    {
+      "comment_id": 3746740,
+      "content": "教员讲授十分透彻",
+      "sentiment_value": 2,
+      "confidence": 0.997316,
+      "positive_prob": 0.998792,
+      "negative_prob": 0.00120765
+    },
+    {
+      "comment_id": 3751682,
+      "content": "学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.923001,
+      "positive_prob": 0.965351,
+      "negative_prob": 0.0346494
+    },
+    {
+      "comment_id": 3751573,
+      "content": "可以，很好！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999332,
+      "positive_prob": 0.9997,
+      "negative_prob": 0.000300408
+    },
+    {
+      "comment_id": 3751570,
+      "content": "可以，挺有收获的",
+      "sentiment_value": 2,
+      "confidence": 0.997098,
+      "positive_prob": 0.998694,
+      "negative_prob": 0.00130587
+    },
+    {
+      "comment_id": 3749541,
+      "content": "很好的平台\n",
+      "sentiment_value": 2,
+      "confidence": 0.999387,
+      "positive_prob": 0.999724,
+      "negative_prob": 0.000275645
+    },
+    {
+      "comment_id": 3737931,
+      "content": "可以更加生动些",
+      "sentiment_value": 2,
+      "confidence": 0.922872,
+      "positive_prob": 0.965292,
+      "negative_prob": 0.0347078
+    },
+    {
+      "comment_id": 3743832,
+      "content": "很棒的不错的",
+      "sentiment_value": 2,
+      "confidence": 0.999768,
+      "positive_prob": 0.999895,
+      "negative_prob": 0.000104564
+    },
+    {
+      "comment_id": 3736817,
+      "content": "相比于高中学到了更多的电磁学知识，更加深入的了解电磁的本质",
+      "sentiment_value": 2,
+      "confidence": 0.994431,
+      "positive_prob": 0.997494,
+      "negative_prob": 0.00250626
+    },
+    {
+      "comment_id": 3741699,
+      "content": "课程有点难",
+      "sentiment_value": 2,
+      "confidence": 0.23724,
+      "positive_prob": 0.656758,
+      "negative_prob": 0.343242
+    },
+    {
+      "comment_id": 3739717,
+      "content": "好棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.36956e-05
+    },
+    {
+      "comment_id": 3738692,
+      "content": "老师讲的好啊\n",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103197
+    },
+    {
+      "comment_id": 3738683,
+      "content": "好哈哈哈哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.998135,
+      "positive_prob": 0.999161,
+      "negative_prob": 0.000839268
+    },
+    {
+      "comment_id": 3741633,
+      "content": "非常棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999918,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.69432e-05
+    },
+    {
+      "comment_id": 3741630,
+      "content": "唯一一点就是线上线下的对接还不太好",
+      "sentiment_value": 0,
+      "confidence": 0.187235,
+      "positive_prob": 0.365744,
+      "negative_prob": 0.634256
+    },
+    {
+      "comment_id": 3738615,
+      "content": "觉得mooc算平时成绩真的不合理，有些人。。。老实人吃亏\n",
+      "sentiment_value": 0,
+      "confidence": 0.990876,
+      "positive_prob": 0.00410596,
+      "negative_prob": 0.995894
+    },
+    {
+      "comment_id": 3737630,
+      "content": "感觉把高中物理再次升华\n",
+      "sentiment_value": 2,
+      "confidence": 0.957661,
+      "positive_prob": 0.980947,
+      "negative_prob": 0.0190528
+    },
+    {
+      "comment_id": 3743547,
+      "content": "精彩绝伦 受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999622,
+      "positive_prob": 0.99983,
+      "negative_prob": 0.000170149
+    },
+    {
+      "comment_id": 3741479,
+      "content": "第一次完整的上完了整个网课，感觉获得了新的学习方式。",
+      "sentiment_value": 2,
+      "confidence": 0.999621,
+      "positive_prob": 0.99983,
+      "negative_prob": 0.000170412
+    },
+    {
+      "comment_id": 3739503,
+      "content": "教员讲解很详细，还有实验演示",
+      "sentiment_value": 2,
+      "confidence": 0.995884,
+      "positive_prob": 0.998148,
+      "negative_prob": 0.0018524
+    },
+    {
+      "comment_id": 3738425,
+      "content": "课程很好了",
+      "sentiment_value": 2,
+      "confidence": 0.999625,
+      "positive_prob": 0.999831,
+      "negative_prob": 0.000168658
+    },
+    {
+      "comment_id": 3741384,
+      "content": "建议增加习题的讲解",
+      "sentiment_value": 2,
+      "confidence": 0.766853,
+      "positive_prob": 0.895084,
+      "negative_prob": 0.104916
+    },
+    {
+      "comment_id": 3739377,
+      "content": "挺好的，不过内容不太细",
+      "sentiment_value": 2,
+      "confidence": 0.991276,
+      "positive_prob": 0.996074,
+      "negative_prob": 0.00392597
+    },
+    {
+      "comment_id": 3739376,
+      "content": "老师讲的很好哇，但是照PPT的时间确实稍微有点短。",
+      "sentiment_value": 2,
+      "confidence": 0.998675,
+      "positive_prob": 0.999404,
+      "negative_prob": 0.000596427
+    },
+    {
+      "comment_id": 3737318,
+      "content": "感觉良好！",
+      "sentiment_value": 2,
+      "confidence": 0.995524,
+      "positive_prob": 0.997986,
+      "negative_prob": 0.00201437
+    },
+    {
+      "comment_id": 3725761,
+      "content": "讲的很深奥，很有内涵",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.6626e-05
+    },
+    {
+      "comment_id": 3723414,
+      "content": "老师讲评精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999839,
+      "positive_prob": 0.999927,
+      "negative_prob": 7.2571e-05
+    },
+    {
+      "comment_id": 3714576,
+      "content": "可以不错哦",
+      "sentiment_value": 2,
+      "confidence": 0.998096,
+      "positive_prob": 0.999143,
+      "negative_prob": 0.000856914
+    },
+    {
+      "comment_id": 3712501,
+      "content": "spoc与老师的讲授结合起来相得益彰",
+      "sentiment_value": 2,
+      "confidence": 0.999373,
+      "positive_prob": 0.999718,
+      "negative_prob": 0.000282178
+    },
+    {
+      "comment_id": 3709164,
+      "content": "感觉很好吧",
+      "sentiment_value": 2,
+      "confidence": 0.997543,
+      "positive_prob": 0.998894,
+      "negative_prob": 0.00110579
+    },
+    {
+      "comment_id": 3705504,
+      "content": "希望老师不要把课程进度推进的这么快，（虽然已经结课了），希望线下课时老师能够带领大家通一遍知识点",
+      "sentiment_value": 2,
+      "confidence": 0.794191,
+      "positive_prob": 0.907386,
+      "negative_prob": 0.0926142
+    },
+    {
+      "comment_id": 3707525,
+      "content": "希望老师不要把课程进度推进的这么快，（虽然已经结课了），希望线下课时老师能够带领大家通一遍知识点",
+      "sentiment_value": 2,
+      "confidence": 0.794191,
+      "positive_prob": 0.907386,
+      "negative_prob": 0.0926142
+    },
+    {
+      "comment_id": 3706512,
+      "content": "更新了我的学习方式！赞！",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.97016e-06
+    },
+    {
+      "comment_id": 3699816,
+      "content": "感觉一般般吧",
+      "sentiment_value": 0,
+      "confidence": 0.879221,
+      "positive_prob": 0.0543504,
+      "negative_prob": 0.94565
+    },
+    {
+      "comment_id": 3701659,
+      "content": "课程的讲解足够详细，一些细节都涉及到了。知识点配上例题的讲解，使得我们更容易理解和吸收。老师幸苦了！",
+      "sentiment_value": 2,
+      "confidence": 0.999516,
+      "positive_prob": 0.999782,
+      "negative_prob": 0.000217807
+    },
+    {
+      "comment_id": 3696350,
+      "content": "来点习题就好了",
+      "sentiment_value": 2,
+      "confidence": 0.683486,
+      "positive_prob": 0.857569,
+      "negative_prob": 0.142431
+    },
+    {
+      "comment_id": 3698363,
+      "content": "好好学习吧",
+      "sentiment_value": 2,
+      "confidence": 0.812179,
+      "positive_prob": 0.915481,
+      "negative_prob": 0.0845193
+    },
+    {
+      "comment_id": 3686129,
+      "content": "收获很多,感觉学习上得到了很大的帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999332,
+      "positive_prob": 0.999699,
+      "negative_prob": 0.000300693
+    },
+    {
+      "comment_id": 3685193,
+      "content": "讲的很详细!",
+      "sentiment_value": 2,
+      "confidence": 0.999434,
+      "positive_prob": 0.999745,
+      "negative_prob": 0.000254945
+    },
+    {
+      "comment_id": 3684709,
+      "content": "课程进度始终，讲解规范详细",
+      "sentiment_value": 2,
+      "confidence": 0.995185,
+      "positive_prob": 0.997833,
+      "negative_prob": 0.00216681
+    },
+    {
+      "comment_id": 3684703,
+      "content": "受益匪浅，人生高潮\n",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.00010659
+    },
+    {
+      "comment_id": 3687661,
+      "content": "需要下大力气才能学好",
+      "sentiment_value": 2,
+      "confidence": 0.571117,
+      "positive_prob": 0.807003,
+      "negative_prob": 0.192997
+    },
+    {
+      "comment_id": 3635592,
+      "content": "国防科大Spoc的内容真心不错",
+      "sentiment_value": 2,
+      "confidence": 0.998695,
+      "positive_prob": 0.999413,
+      "negative_prob": 0.000587264
+    },
+    {
+      "comment_id": 3682495,
+      "content": "学到了很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.992349,
+      "positive_prob": 0.996557,
+      "negative_prob": 0.00344308
+    },
+    {
+      "comment_id": 3686282,
+      "content": "讲课生动，作业量适中",
+      "sentiment_value": 2,
+      "confidence": 0.987865,
+      "positive_prob": 0.994539,
+      "negative_prob": 0.0054608
+    },
+    {
+      "comment_id": 3673205,
+      "content": "我发超喜欢\n",
+      "sentiment_value": 2,
+      "confidence": 0.999767,
+      "positive_prob": 0.999895,
+      "negative_prob": 0.000104933
+    },
+    {
+      "comment_id": 3671893,
+      "content": "教学模式挺棒的，不过我觉得线上与线下结合是一个更好的选择",
+      "sentiment_value": 2,
+      "confidence": 0.99902,
+      "positive_prob": 0.999559,
+      "negative_prob": 0.000440879
+    },
+    {
+      "comment_id": 3666228,
+      "content": "很棒很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999825,
+      "positive_prob": 0.999921,
+      "negative_prob": 7.89491e-05
+    },
+    {
+      "comment_id": 3660118,
+      "content": "收获很大。多次反复学习",
+      "sentiment_value": 2,
+      "confidence": 0.999599,
+      "positive_prob": 0.99982,
+      "negative_prob": 0.000180288
+    },
+    {
+      "comment_id": 3657083,
+      "content": "就希望能提高画质！",
+      "sentiment_value": 0,
+      "confidence": 0.559774,
+      "positive_prob": 0.198102,
+      "negative_prob": 0.801898
+    },
+    {
+      "comment_id": 3660906,
+      "content": "老师讲得非常棒，很生动",
+      "sentiment_value": 2,
+      "confidence": 0.999889,
+      "positive_prob": 0.99995,
+      "negative_prob": 4.9783e-05
+    },
+    {
+      "comment_id": 3652566,
+      "content": "电磁学充满着魅力",
+      "sentiment_value": 2,
+      "confidence": 0.996318,
+      "positive_prob": 0.998343,
+      "negative_prob": 0.00165693
+    },
+    {
+      "comment_id": 3646069,
+      "content": "老师讲的非常精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999937,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.80909e-05
+    },
+    {
+      "comment_id": 3641930,
+      "content": "感觉教学进度过快\n",
+      "sentiment_value": 2,
+      "confidence": 0.941899,
+      "positive_prob": 0.973855,
+      "negative_prob": 0.0261454
+    },
+    {
+      "comment_id": 3645210,
+      "content": "挺好的，真的挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.999595,
+      "positive_prob": 0.999818,
+      "negative_prob": 0.000182341
+    },
+    {
+      "comment_id": 3620224,
+      "content": "学习到了很多新知识，理解了很多现实中的现象",
+      "sentiment_value": 2,
+      "confidence": 0.807496,
+      "positive_prob": 0.913373,
+      "negative_prob": 0.0866269
+    },
+    {
+      "comment_id": 3614045,
+      "content": "题目没有答案和解析",
+      "sentiment_value": 0,
+      "confidence": 0.981672,
+      "positive_prob": 0.00824754,
+      "negative_prob": 0.991753
+    },
+    {
+      "comment_id": 3599274,
+      "content": "填空题怎么搞？！！！\n\n还望修正题目形式！！！",
+      "sentiment_value": 0,
+      "confidence": 0.998179,
+      "positive_prob": 0.000819574,
+      "negative_prob": 0.99918
+    },
+    {
+      "comment_id": 3590005,
+      "content": "经常会有一些错误。",
+      "sentiment_value": 0,
+      "confidence": 0.559386,
+      "positive_prob": 0.198276,
+      "negative_prob": 0.801724
+    },
+    {
+      "comment_id": 3581864,
+      "content": "敲击敲击棒",
+      "sentiment_value": 2,
+      "confidence": 0.999795,
+      "positive_prob": 0.999908,
+      "negative_prob": 9.21658e-05
+    },
+    {
+      "comment_id": 3586787,
+      "content": "老师的讲解很好，就是做题时无法运用知识，这方面的链接做的不好。",
+      "sentiment_value": 2,
+      "confidence": 0.912395,
+      "positive_prob": 0.960578,
+      "negative_prob": 0.0394224
+    },
+    {
+      "comment_id": 3580245,
+      "content": "感谢梁老师的精彩授课！",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.35482e-05
+    },
+    {
+      "comment_id": 3578848,
+      "content": "在课堂上没有理解的地方可以及时来这里重新学习，并且有练习题可以巩固，很好。",
+      "sentiment_value": 2,
+      "confidence": 0.975289,
+      "positive_prob": 0.98888,
+      "negative_prob": 0.0111198
+    },
+    {
+      "comment_id": 3528857,
+      "content": "好，实属上乘\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999682,
+      "positive_prob": 0.999857,
+      "negative_prob": 0.000143071
+    },
+    {
+      "comment_id": 3525015,
+      "content": "了解很多原理，对社会主义和资本主义的理解更加深刻。",
+      "sentiment_value": 2,
+      "confidence": 0.984051,
+      "positive_prob": 0.992823,
+      "negative_prob": 0.00717709
+    },
+    {
+      "comment_id": 3482749,
+      "content": "别拖堂啊啊啊",
+      "sentiment_value": 0,
+      "confidence": 0.970127,
+      "positive_prob": 0.0134429,
+      "negative_prob": 0.986557
+    },
+    {
+      "comment_id": 2212351,
+      "content": "羡慕上国防的兄弟",
+      "sentiment_value": 2,
+      "confidence": 0.999849,
+      "positive_prob": 0.999932,
+      "negative_prob": 6.80817e-05
+    },
+    {
+      "comment_id": 2100574,
+      "content": "没高数上得好",
+      "sentiment_value": 0,
+      "confidence": 0.974029,
+      "positive_prob": 0.0116869,
+      "negative_prob": 0.988313
+    },
+    {
+      "comment_id": 2034076,
+      "content": "老师讲的很好，但是如果能够有一些作业和作业答案，那就更好了，",
+      "sentiment_value": 2,
+      "confidence": 0.995827,
+      "positive_prob": 0.998122,
+      "negative_prob": 0.00187778
+    },
+    {
+      "comment_id": 2020284,
+      "content": "好好好好好,非常的好啊!",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.23877e-05
+    },
+    {
+      "comment_id": 2011051,
+      "content": "很感谢老师感谢慕课",
+      "sentiment_value": 2,
+      "confidence": 0.999915,
+      "positive_prob": 0.999962,
+      "negative_prob": 3.82327e-05
+    },
+    {
+      "comment_id": 2009218,
+      "content": "希望mooc越来越好。学到，了解了课程。生活的刚刚开始，",
+      "sentiment_value": 2,
+      "confidence": 0.999656,
+      "positive_prob": 0.999845,
+      "negative_prob": 0.000154897
+    },
+    {
+      "comment_id": 1995175,
+      "content": "最喜欢国防科技大学开的课",
+      "sentiment_value": 2,
+      "confidence": 0.999687,
+      "positive_prob": 0.999859,
+      "negative_prob": 0.000140988
+    },
+    {
+      "comment_id": 1948250,
+      "content": "内容充实，苦无文档，不方便参考",
+      "sentiment_value": 2,
+      "confidence": 0.90202,
+      "positive_prob": 0.955909,
+      "negative_prob": 0.0440912
+    },
+    {
+      "comment_id": 1930527,
+      "content": "棒！强烈推荐",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.9061e-06
+    },
+    {
+      "comment_id": 1905894,
+      "content": "讲解浅显，让我理解的十分透彻！",
+      "sentiment_value": 2,
+      "confidence": 0.995458,
+      "positive_prob": 0.997956,
+      "negative_prob": 0.0020438
+    },
+    {
+      "comment_id": 1902826,
+      "content": "授课方式很好",
+      "sentiment_value": 2,
+      "confidence": 0.99967,
+      "positive_prob": 0.999852,
+      "negative_prob": 0.000148239
+    },
+    {
+      "comment_id": 1896245,
+      "content": "很好，谢谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999905,
+      "positive_prob": 0.999957,
+      "negative_prob": 4.29857e-05
+    },
+    {
+      "comment_id": 1880828,
+      "content": "不错不错(*๓´╰╯`๓)♡",
+      "sentiment_value": 2,
+      "confidence": 0.99713,
+      "positive_prob": 0.998708,
+      "negative_prob": 0.00129168
+    },
+    {
+      "comment_id": 1869884,
+      "content": "希望慕课可以在课外给我额外帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.92302,
+      "positive_prob": 0.965359,
+      "negative_prob": 0.0346412
+    },
+    {
+      "comment_id": 1865928,
+      "content": "老师讲的很清晰，引导的很不错，为NUDT打call",
+      "sentiment_value": 2,
+      "confidence": 0.999925,
+      "positive_prob": 0.999966,
+      "negative_prob": 3.36956e-05
+    },
+    {
+      "comment_id": 1809631,
+      "content": "精彩的内容",
+      "sentiment_value": 2,
+      "confidence": 0.999259,
+      "positive_prob": 0.999667,
+      "negative_prob": 0.00033337
+    },
+    {
+      "comment_id": 1797350,
+      "content": "厉害了 上课没听的补上了",
+      "sentiment_value": 0,
+      "confidence": 0.970436,
+      "positive_prob": 0.0133037,
+      "negative_prob": 0.986696
+    },
+    {
+      "comment_id": 1794275,
+      "content": "高兴，学到想学的了。",
+      "sentiment_value": 2,
+      "confidence": 0.972127,
+      "positive_prob": 0.987457,
+      "negative_prob": 0.012543
+    },
+    {
+      "comment_id": 1781993,
+      "content": "nice啊",
+      "sentiment_value": 2,
+      "confidence": 0.999751,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000112126
+    },
+    {
+      "comment_id": 1658604,
+      "content": "棒棒棒棒的",
+      "sentiment_value": 2,
+      "confidence": 0.999563,
+      "positive_prob": 0.999803,
+      "negative_prob": 0.000196553
+    },
+    {
+      "comment_id": 1652735,
+      "content": "国防科技大学万岁",
+      "sentiment_value": 2,
+      "confidence": 0.982981,
+      "positive_prob": 0.992342,
+      "negative_prob": 0.00765841
+    }
+  ]
+}

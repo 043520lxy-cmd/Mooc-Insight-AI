@@ -1,0 +1,3732 @@
+{
+  "course_id": 448001,
+  "total_comments": 740,
+  "sentiment_distribution": {
+    "positive": 443,
+    "neutral": 3,
+    "negative": 19
+  },
+  "avg_sentiment_score": 0.9495636301507957,
+  "detailed_results": [
+    {
+      "comment_id": 0,
+      "content": "沈老师好厉害，佩服。",
+      "sentiment_value": 2,
+      "confidence": 0.696054,
+      "positive_prob": 0.863224,
+      "negative_prob": 0.136776
+    },
+    {
+      "comment_id": 0,
+      "content": "Very good!",
+      "sentiment_value": 2,
+      "confidence": 0.999693,
+      "positive_prob": 0.999862,
+      "negative_prob": 0.000138119
+    },
+    {
+      "comment_id": 0,
+      "content": "老师水平高，对冷战形成和影响讲得非常清楚，历史不再是枯燥的。",
+      "sentiment_value": 2,
+      "confidence": 0.999168,
+      "positive_prob": 0.999626,
+      "negative_prob": 0.000374224
+    },
+    {
+      "comment_id": 0,
+      "content": "很有收获 比大学时候学的感觉学到的东西多",
+      "sentiment_value": 2,
+      "confidence": 0.999577,
+      "positive_prob": 0.99981,
+      "negative_prob": 0.000190301
+    },
+    {
+      "comment_id": 0,
+      "content": "不错 很好了",
+      "sentiment_value": 2,
+      "confidence": 0.998926,
+      "positive_prob": 0.999517,
+      "negative_prob": 0.000483335
+    },
+    {
+      "comment_id": 0,
+      "content": "有一定的进步",
+      "sentiment_value": 2,
+      "confidence": 0.981611,
+      "positive_prob": 0.991725,
+      "negative_prob": 0.00827517
+    },
+    {
+      "comment_id": 0,
+      "content": "好很好非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999821,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.06616e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师上课内容很丰富，视频图片更加直观了解二战历史\n",
+      "sentiment_value": 2,
+      "confidence": 0.999823,
+      "positive_prob": 0.99992,
+      "negative_prob": 7.95593e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "之前看过沈志华老师的书，他的思想很有意思，可以让我成下心去看",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.34503e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富全面",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.23792e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.999547,
+      "positive_prob": 0.999796,
+      "negative_prob": 0.000203833
+    },
+    {
+      "comment_id": 0,
+      "content": "老师非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999863,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.17635e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "比单纯学习教材上枯燥的史实更有意思，也更新了不少的知识，很有收获！",
+      "sentiment_value": 2,
+      "confidence": 0.999668,
+      "positive_prob": 0.999851,
+      "negative_prob": 0.000149392
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢冷战的专题，不过冷战这个专题好像目录没有排好，偶尔有几个混乱。",
+      "sentiment_value": 2,
+      "confidence": 0.924351,
+      "positive_prob": 0.965958,
+      "negative_prob": 0.0340419
+    },
+    {
+      "comment_id": 0,
+      "content": "可以\n非常好",
+      "sentiment_value": 2,
+      "confidence": 0.99949,
+      "positive_prob": 0.999771,
+      "negative_prob": 0.000229463
+    },
+    {
+      "comment_id": 0,
+      "content": "赞，但是视频播放有问题",
+      "sentiment_value": 2,
+      "confidence": 0.998824,
+      "positive_prob": 0.999471,
+      "negative_prob": 0.000529336
+    },
+    {
+      "comment_id": 0,
+      "content": "老师补充了很多以前在课堂上没有的事例",
+      "sentiment_value": 2,
+      "confidence": 0.976162,
+      "positive_prob": 0.989273,
+      "negative_prob": 0.0107272
+    },
+    {
+      "comment_id": 0,
+      "content": "华东师大的王牌",
+      "sentiment_value": 2,
+      "confidence": 0.973321,
+      "positive_prob": 0.987995,
+      "negative_prob": 0.0120053
+    },
+    {
+      "comment_id": 0,
+      "content": "好   不错",
+      "sentiment_value": 2,
+      "confidence": 0.999014,
+      "positive_prob": 0.999556,
+      "negative_prob": 0.000443538
+    },
+    {
+      "comment_id": 0,
+      "content": "学习懂得发现，不同的理解",
+      "sentiment_value": 2,
+      "confidence": 0.900609,
+      "positive_prob": 0.955274,
+      "negative_prob": 0.044726
+    },
+    {
+      "comment_id": 0,
+      "content": "开拓视野，了解历史！",
+      "sentiment_value": 2,
+      "confidence": 0.999076,
+      "positive_prob": 0.999584,
+      "negative_prob": 0.000415704
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很好很好",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000119217
+    },
+    {
+      "comment_id": 0,
+      "content": "希望有推荐书目提供，如果一下子把所以课程都挂上就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.403883,
+      "positive_prob": 0.731748,
+      "negative_prob": 0.268253
+    },
+    {
+      "comment_id": 0,
+      "content": "部分老师以本为本，完全在念教材。",
+      "sentiment_value": 2,
+      "confidence": 0.976532,
+      "positive_prob": 0.98944,
+      "negative_prob": 0.0105603
+    },
+    {
+      "comment_id": 0,
+      "content": "对于世界史的认知有了新的认识，从大国博弈中看到世界潮流的变化。",
+      "sentiment_value": 2,
+      "confidence": 0.997908,
+      "positive_prob": 0.999059,
+      "negative_prob": 0.000941315
+    },
+    {
+      "comment_id": 0,
+      "content": "由于自己是在职人员，所以听课的时间不多，但是每次听课都会做好笔记，老师讲解的都很细致， 这门课程逐步完善了自己的知识结构，不过每次老师留的分析题有一点点难度，总之非常的棒，非常感谢老师们讲课。",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.10866e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得超级好，学到了很多告知书本上没有的知识。几个老师风格都不同的。",
+      "sentiment_value": 2,
+      "confidence": 0.999959,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.85617e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999822,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.02076e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学了这门课，确实给我的知识体系带来新的营养。",
+      "sentiment_value": 2,
+      "confidence": 0.99517,
+      "positive_prob": 0.997827,
+      "negative_prob": 0.00217348
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师太厉害了，棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.99995,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.24689e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "通俗易懂、深入浅出，受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.999581,
+      "positive_prob": 0.999811,
+      "negative_prob": 0.000188585
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容设计非常合理，知识点也很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.37159e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师讲的非常好，其他老师也还可以。选题很新颖，相比于二战，普通人对冷战史的了解还是比较陌生的，讲课质量不错，沈老师不亏是相关领域的专家。",
+      "sentiment_value": 2,
+      "confidence": 0.999794,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.28509e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "希望能把民国时期也做专题",
+      "sentiment_value": 2,
+      "confidence": 0.429106,
+      "positive_prob": 0.743098,
+      "negative_prob": 0.256902
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很具体，学到很多",
+      "sentiment_value": 2,
+      "confidence": 0.767884,
+      "positive_prob": 0.895548,
+      "negative_prob": 0.104452
+    },
+    {
+      "comment_id": 0,
+      "content": "值得学习的历史知识",
+      "sentiment_value": 2,
+      "confidence": 0.999083,
+      "positive_prob": 0.999587,
+      "negative_prob": 0.000412848
+    },
+    {
+      "comment_id": 0,
+      "content": "老师认真负责，课程深动有趣",
+      "sentiment_value": 2,
+      "confidence": 0.999883,
+      "positive_prob": 0.999947,
+      "negative_prob": 5.26827e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "深度不够，复述史实为主，建议探讨苏联崩溃的深层原因和鲜为人知重要转折点或其他角度的史料。",
+      "sentiment_value": 0,
+      "confidence": 0.605484,
+      "positive_prob": 0.177532,
+      "negative_prob": 0.822468
+    },
+    {
+      "comment_id": 0,
+      "content": "对于对这段历史感兴趣的的初学者是相当不错的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.998682,
+      "positive_prob": 0.999407,
+      "negative_prob": 0.000593133
+    },
+    {
+      "comment_id": 0,
+      "content": "冲着沈志华教授来的，内容详实就事论事不以意识形态及教条出发，希望多开类似课程哈！",
+      "sentiment_value": 2,
+      "confidence": 0.876963,
+      "positive_prob": 0.944633,
+      "negative_prob": 0.0553666
+    },
+    {
+      "comment_id": 0,
+      "content": "对中国为何出兵朝鲜，战争的得失，对今后的影响及现在朝鲜半岛局势的判断，还想深入了解。",
+      "sentiment_value": 2,
+      "confidence": 0.522111,
+      "positive_prob": 0.78495,
+      "negative_prob": 0.21505
+    },
+    {
+      "comment_id": 0,
+      "content": "还不错，有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.981481,
+      "positive_prob": 0.991667,
+      "negative_prob": 0.00833339
+    },
+    {
+      "comment_id": 0,
+      "content": "对冷战时期的历史有了相当深刻的认识，同时也补充了不少知识。\n",
+      "sentiment_value": 2,
+      "confidence": 0.981743,
+      "positive_prob": 0.991784,
+      "negative_prob": 0.00821563
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师超级棒，剩下的老师。。。。。。",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.56067e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课",
+      "sentiment_value": 2,
+      "confidence": 0.999871,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.81687e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "总体感觉挺好，如果只是出于学习的目的，但如果相望获得证书，或者是考试测试，则还有待继续灵活一些！",
+      "sentiment_value": 2,
+      "confidence": 0.996257,
+      "positive_prob": 0.998316,
+      "negative_prob": 0.0016843
+    },
+    {
+      "comment_id": 0,
+      "content": "这次还有证书吗     我看中证书\n",
+      "sentiment_value": 2,
+      "confidence": 0.688615,
+      "positive_prob": 0.859877,
+      "negative_prob": 0.140123
+    },
+    {
+      "comment_id": 0,
+      "content": "高中也学过，但都是比较基础的东西，老师讲的很详细，也有自己独特的见解，非常喜欢这门课。感谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.58067e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的一个课程",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.27374e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这个讲的真的引人入胜",
+      "sentiment_value": 2,
+      "confidence": 0.942312,
+      "positive_prob": 0.974041,
+      "negative_prob": 0.0259595
+    },
+    {
+      "comment_id": 0,
+      "content": "了解颇多！",
+      "sentiment_value": 2,
+      "confidence": 0.979779,
+      "positive_prob": 0.990901,
+      "negative_prob": 0.00909953
+    },
+    {
+      "comment_id": 0,
+      "content": "节奏较快，设计方面讲解不够深入",
+      "sentiment_value": 0,
+      "confidence": 0.0887405,
+      "positive_prob": 0.410067,
+      "negative_prob": 0.589933
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，各位教授讲解形象生动，深入浅出，通俗易懂。通过此次学习，了解了虚度冷战的相关知识，受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999592,
+      "positive_prob": 0.999816,
+      "negative_prob": 0.000183676
+    },
+    {
+      "comment_id": 0,
+      "content": "我挺喜欢这门课，不过论述简单了点！",
+      "sentiment_value": 2,
+      "confidence": 0.990837,
+      "positive_prob": 0.995876,
+      "negative_prob": 0.00412356
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得挺好。",
+      "sentiment_value": 2,
+      "confidence": 0.985344,
+      "positive_prob": 0.993405,
+      "negative_prob": 0.00659536
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢这门课",
+      "sentiment_value": 2,
+      "confidence": 0.999945,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.4704e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了之前教材上没有讲述的知识，很是震撼！好像发现了一块新的历史大陆，使我的历史学习兴趣更加浓厚了！",
+      "sentiment_value": 2,
+      "confidence": 0.999834,
+      "positive_prob": 0.999925,
+      "negative_prob": 7.46173e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲得挺好的，学了这段历史对今天的世界格局就理解了。",
+      "sentiment_value": 2,
+      "confidence": 0.995303,
+      "positive_prob": 0.997886,
+      "negative_prob": 0.0021137
+    },
+    {
+      "comment_id": 0,
+      "content": "各位老师从历史的事件中追本溯源讲解事件核心关系、内容、结合当时的政治、社会、军事背景。多方位多角度阐述，让事件再次引起人们对冷战的起源、产生、过程的政治设计。\n1、老师可对某一历史事件再进行深度的战略分析、政治分析；\n",
+      "sentiment_value": 2,
+      "confidence": 0.985405,
+      "positive_prob": 0.993432,
+      "negative_prob": 0.00656754
+    },
+    {
+      "comment_id": 0,
+      "content": "通过老师的讲解，知道了更多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999898,
+      "positive_prob": 0.999954,
+      "negative_prob": 4.56979e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得很好",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.58294e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习课程之前，对历史的理解只停留在历史知识、结论、定义的基础上。学习本课程之后发现，历史是一门通过不同的研究、不断发现新的历史证据、依据、材料等，来不断还原历史真相的学问，过去的结论未必正确，现在的说法不见得经得起岁月的考验。历史就是一种不断发现、求证、去伪存真的学问啊！！！",
+      "sentiment_value": 2,
+      "confidence": 0.666849,
+      "positive_prob": 0.850082,
+      "negative_prob": 0.149918
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲解详细认真，能够学到更多知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999389,
+      "positive_prob": 0.999725,
+      "negative_prob": 0.00027506
+    },
+    {
+      "comment_id": 0,
+      "content": "注重历史证据的论证，合理推测，有独到的见解。值得一听！",
+      "sentiment_value": 2,
+      "confidence": 0.991619,
+      "positive_prob": 0.996228,
+      "negative_prob": 0.00377153
+    },
+    {
+      "comment_id": 0,
+      "content": " 老师讲的挺不错的，清晰明了",
+      "sentiment_value": 2,
+      "confidence": 0.999742,
+      "positive_prob": 0.999884,
+      "negative_prob": 0.000115896
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解的很详细，希望能在历史中添加一些经济的因素",
+      "sentiment_value": 2,
+      "confidence": 0.994323,
+      "positive_prob": 0.997445,
+      "negative_prob": 0.00255484
+    },
+    {
+      "comment_id": 0,
+      "content": "真的不错的",
+      "sentiment_value": 2,
+      "confidence": 0.998847,
+      "positive_prob": 0.999481,
+      "negative_prob": 0.000518918
+    },
+    {
+      "comment_id": 0,
+      "content": "干货满满！",
+      "sentiment_value": 2,
+      "confidence": 0.982702,
+      "positive_prob": 0.992216,
+      "negative_prob": 0.00778426
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，对好多冷战知识有了重新了解\n",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000102856
+    },
+    {
+      "comment_id": 0,
+      "content": "课程专业学术性较强，老师讲课深入浅出。",
+      "sentiment_value": 2,
+      "confidence": 0.999187,
+      "positive_prob": 0.999634,
+      "negative_prob": 0.000366008
+    },
+    {
+      "comment_id": 0,
+      "content": "认识历史了",
+      "sentiment_value": 2,
+      "confidence": 0.981671,
+      "positive_prob": 0.991752,
+      "negative_prob": 0.00824793
+    },
+    {
+      "comment_id": 0,
+      "content": "期待沈志华老师的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999293,
+      "positive_prob": 0.999682,
+      "negative_prob": 0.000318223
+    },
+    {
+      "comment_id": 0,
+      "content": "从国际视野看近代中国。",
+      "sentiment_value": 2,
+      "confidence": 0.972876,
+      "positive_prob": 0.987794,
+      "negative_prob": 0.0122057
+    },
+    {
+      "comment_id": 0,
+      "content": "更深入的了解了冷战",
+      "sentiment_value": 2,
+      "confidence": 0.986156,
+      "positive_prob": 0.99377,
+      "negative_prob": 0.00622994
+    },
+    {
+      "comment_id": 0,
+      "content": "期待理论力学的课程全有，而且是那种没PPT只有板书的课，喜欢学习",
+      "sentiment_value": 2,
+      "confidence": 0.99267,
+      "positive_prob": 0.996702,
+      "negative_prob": 0.0032984
+    },
+    {
+      "comment_id": 0,
+      "content": "四个老师对于冷战史某些观点有一些分歧，每位老师最好能把自己对一些关键历史事件和因素的观点简单整理一下。",
+      "sentiment_value": 2,
+      "confidence": 0.846155,
+      "positive_prob": 0.93077,
+      "negative_prob": 0.06923
+    },
+    {
+      "comment_id": 0,
+      "content": "老师分析透彻，剖析到位，通过学习受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999855,
+      "positive_prob": 0.999935,
+      "negative_prob": 6.54788e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的一门课程",
+      "sentiment_value": 2,
+      "confidence": 0.999881,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.37841e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师讲解精辟到位",
+      "sentiment_value": 2,
+      "confidence": 0.999634,
+      "positive_prob": 0.999835,
+      "negative_prob": 0.000164478
+    },
+    {
+      "comment_id": 0,
+      "content": "可以的，很生动",
+      "sentiment_value": 2,
+      "confidence": 0.995847,
+      "positive_prob": 0.998131,
+      "negative_prob": 0.0018691
+    },
+    {
+      "comment_id": 0,
+      "content": "更好的了解那段时间的历史\n",
+      "sentiment_value": 2,
+      "confidence": 0.996693,
+      "positive_prob": 0.998512,
+      "negative_prob": 0.00148806
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好，通俗易懂。",
+      "sentiment_value": 2,
+      "confidence": 0.998255,
+      "positive_prob": 0.999215,
+      "negative_prob": 0.000785117
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师很厉害",
+      "sentiment_value": 2,
+      "confidence": 0.990388,
+      "positive_prob": 0.995674,
+      "negative_prob": 0.00432552
+    },
+    {
+      "comment_id": 0,
+      "content": "深刻认识到了国家之间的关系，并对我国近代历史的变迁有了全面的了解，老师所讲问题透彻明了，引人深思",
+      "sentiment_value": 2,
+      "confidence": 0.99927,
+      "positive_prob": 0.999671,
+      "negative_prob": 0.000328508
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师的课，有史料，有逻辑推理，有合理评判标准，听了收获极大。",
+      "sentiment_value": 2,
+      "confidence": 0.999441,
+      "positive_prob": 0.999748,
+      "negative_prob": 0.000251603
+    },
+    {
+      "comment_id": 0,
+      "content": "学到不少知识",
+      "sentiment_value": 2,
+      "confidence": 0.874334,
+      "positive_prob": 0.94345,
+      "negative_prob": 0.0565498
+    },
+    {
+      "comment_id": 0,
+      "content": "沈教授分析的很全面、深刻、到位，解决了我许多的疑惑。",
+      "sentiment_value": 2,
+      "confidence": 0.995928,
+      "positive_prob": 0.998167,
+      "negative_prob": 0.00183264
+    },
+    {
+      "comment_id": 0,
+      "content": "好。课题非常准确",
+      "sentiment_value": 2,
+      "confidence": 0.999836,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.39259e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的课啊",
+      "sentiment_value": 2,
+      "confidence": 0.999956,
+      "positive_prob": 0.99998,
+      "negative_prob": 1.98957e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很有收获，感受到了史学家的严谨",
+      "sentiment_value": 2,
+      "confidence": 0.999794,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.25139e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "many thanks",
+      "sentiment_value": 2,
+      "confidence": 0.976291,
+      "positive_prob": 0.989331,
+      "negative_prob": 0.0106693
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.64333e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "比较全面，逻辑清晰，课程进度把我很好",
+      "sentiment_value": 2,
+      "confidence": 0.999308,
+      "positive_prob": 0.999689,
+      "negative_prob": 0.000311313
+    },
+    {
+      "comment_id": 0,
+      "content": "最喜欢沈志华老师讲的冷战史。",
+      "sentiment_value": 2,
+      "confidence": 0.999457,
+      "positive_prob": 0.999756,
+      "negative_prob": 0.000244227
+    },
+    {
+      "comment_id": 0,
+      "content": "好。。。。",
+      "sentiment_value": 2,
+      "confidence": 0.992492,
+      "positive_prob": 0.996621,
+      "negative_prob": 0.00337865
+    },
+    {
+      "comment_id": 0,
+      "content": "对这方面有兴趣，老师能带给我更宽的视野。",
+      "sentiment_value": 2,
+      "confidence": 0.994521,
+      "positive_prob": 0.997534,
+      "negative_prob": 0.00246571
+    },
+    {
+      "comment_id": 0,
+      "content": "对认识当今世界的格局的来源有帮助，课时再多些就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.984069,
+      "positive_prob": 0.992831,
+      "negative_prob": 0.00716895
+    },
+    {
+      "comment_id": 0,
+      "content": "音量忽大忽小，略显不足",
+      "sentiment_value": 0,
+      "confidence": 0.993255,
+      "positive_prob": 0.0030353,
+      "negative_prob": 0.996965
+    },
+    {
+      "comment_id": 0,
+      "content": "各位老师讲的都很精彩，收获良多。谢谢各位老师！谢谢中国大学慕课平台！",
+      "sentiment_value": 2,
+      "confidence": 0.999767,
+      "positive_prob": 0.999895,
+      "negative_prob": 0.000104901
+    },
+    {
+      "comment_id": 0,
+      "content": "学习了本专题，开拓了视野，丰富了知识体系，提升了自己的素养，很精彩的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999862,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.21253e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "了解到了这么多史料\n",
+      "sentiment_value": 2,
+      "confidence": 0.786132,
+      "positive_prob": 0.90376,
+      "negative_prob": 0.0962404
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华教授讲的太给力",
+      "sentiment_value": 2,
+      "confidence": 0.990313,
+      "positive_prob": 0.995641,
+      "negative_prob": 0.00435923
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，让自己对历史有了更加清楚的认识，对来龙去脉了解的更加深入，原来有些事情也不是想象中的那么神秘莫测，有时候做决策感觉和普通人一样",
+      "sentiment_value": 2,
+      "confidence": 0.999667,
+      "positive_prob": 0.99985,
+      "negative_prob": 0.000149949
+    },
+    {
+      "comment_id": 0,
+      "content": "比较感兴趣，",
+      "sentiment_value": 2,
+      "confidence": 0.798749,
+      "positive_prob": 0.909437,
+      "negative_prob": 0.0905631
+    },
+    {
+      "comment_id": 0,
+      "content": "听了老师的课，才知道以前所知道的是非常片面的",
+      "sentiment_value": 2,
+      "confidence": 0.950766,
+      "positive_prob": 0.977845,
+      "negative_prob": 0.0221551
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师很厉害，知道了不一样的历史",
+      "sentiment_value": 2,
+      "confidence": 0.999143,
+      "positive_prob": 0.999614,
+      "negative_prob": 0.000385839
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，就是讲的太书生气",
+      "sentiment_value": 2,
+      "confidence": 0.988403,
+      "positive_prob": 0.994781,
+      "negative_prob": 0.00521872
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉很专业",
+      "sentiment_value": 2,
+      "confidence": 0.999698,
+      "positive_prob": 0.999864,
+      "negative_prob": 0.000135719
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的好，深入浅出。",
+      "sentiment_value": 2,
+      "confidence": 0.999467,
+      "positive_prob": 0.99976,
+      "negative_prob": 0.0002399
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很丰富，建议各节课之间的逻辑性可以更强\n",
+      "sentiment_value": 2,
+      "confidence": 0.999726,
+      "positive_prob": 0.999877,
+      "negative_prob": 0.000123439
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢沈志华老师",
+      "sentiment_value": 2,
+      "confidence": 0.999927,
+      "positive_prob": 0.999967,
+      "negative_prob": 3.28876e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "跟各位老师，学到了不少知识。",
+      "sentiment_value": 2,
+      "confidence": 0.920738,
+      "positive_prob": 0.964332,
+      "negative_prob": 0.0356677
+    },
+    {
+      "comment_id": 0,
+      "content": "不愧是终身教授啊 沈志华教授的课实在太棒，其他教授的课也很有特色 上完课后开阔了眼界，建议可以再出些二战史专题 现代大国关系博弈之类的课程",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.32745e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉很好，希望老师们多多开这类课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999822,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.01516e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "增长了见识与知识",
+      "sentiment_value": 2,
+      "confidence": 0.936526,
+      "positive_prob": 0.971437,
+      "negative_prob": 0.0285633
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲解非常深入，使我收到恨大的启发",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.34719e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们都讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999596,
+      "positive_prob": 0.999818,
+      "negative_prob": 0.00018158
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容还不错，授课方式也挺好的，要是可以推荐一些著作之类的资料就更好了",
+      "sentiment_value": 2,
+      "confidence": 0.999515,
+      "positive_prob": 0.999782,
+      "negative_prob": 0.000218498
+    },
+    {
+      "comment_id": 0,
+      "content": "让我们对造成冷战的局面有了更多更新更深的认识　",
+      "sentiment_value": 2,
+      "confidence": 0.155491,
+      "positive_prob": 0.619971,
+      "negative_prob": 0.380029
+    },
+    {
+      "comment_id": 0,
+      "content": "让我从别样的角度了解冷战",
+      "sentiment_value": 2,
+      "confidence": 0.949971,
+      "positive_prob": 0.977487,
+      "negative_prob": 0.0225128
+    },
+    {
+      "comment_id": 0,
+      "content": "正在看老师的 ；；；一个大国的崛起与崩溃。。",
+      "sentiment_value": 0,
+      "confidence": 0.27747,
+      "positive_prob": 0.325138,
+      "negative_prob": 0.674862
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢沈志华老师讲课啊。总是激情满满，感觉拉近了个人和历史的距离，不会让人觉得遥不可及，也不是那么冷冰冰的、还有个老师也是充满了激情、振奋、声音很大带点东北味。其他老师就平铺直叙，乏善可陈",
+      "sentiment_value": 2,
+      "confidence": 0.998428,
+      "positive_prob": 0.999293,
+      "negative_prob": 0.000707511
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢历史，老师也讲的生动有趣\n对冷战有了更详细的了解和新的认识",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.9177e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "个人感觉很好，可以共享很多大学的资源，我也可以在其中找到自己喜欢的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.34267e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感触很深，刷新视野，需要不断学习。\n",
+      "sentiment_value": 2,
+      "confidence": 0.997711,
+      "positive_prob": 0.99897,
+      "negative_prob": 0.00102992
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排合理，老师们讲得也很出色",
+      "sentiment_value": 2,
+      "confidence": 0.999567,
+      "positive_prob": 0.999805,
+      "negative_prob": 0.000194783
+    },
+    {
+      "comment_id": 0,
+      "content": "很优秀，感觉教授们讲的真的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.66182e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，让我懂得了许多知识\n",
+      "sentiment_value": 2,
+      "confidence": 0.999833,
+      "positive_prob": 0.999925,
+      "negative_prob": 7.53078e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好\n好好好好\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999699,
+      "positive_prob": 0.999864,
+      "negative_prob": 0.000135492
+    },
+    {
+      "comment_id": 0,
+      "content": "逻辑严谨，史料丰富。",
+      "sentiment_value": 2,
+      "confidence": 0.98606,
+      "positive_prob": 0.993727,
+      "negative_prob": 0.0062728
+    },
+    {
+      "comment_id": 0,
+      "content": "逻辑严谨，史料丰富。",
+      "sentiment_value": 2,
+      "confidence": 0.98606,
+      "positive_prob": 0.993727,
+      "negative_prob": 0.0062728
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很棒，值得推荐，不仅是大学生。\n、\n\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.37705e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢讲故事  ",
+      "sentiment_value": 2,
+      "confidence": 0.999614,
+      "positive_prob": 0.999826,
+      "negative_prob": 0.000173524
+    },
+    {
+      "comment_id": 0,
+      "content": "通过本次课程的学习，填补了自己冷战时期历史知识的空白，也更加能看清和了解当今世界的局势。因为，现状是历史的延续。",
+      "sentiment_value": 2,
+      "confidence": 0.997252,
+      "positive_prob": 0.998763,
+      "negative_prob": 0.0012367
+    },
+    {
+      "comment_id": 0,
+      "content": "华东师范大学的老师讲的特别好，让我对这段历史有了更深刻的认识，谢谢各位老师。如有以后有机会一定到现场听各位老师的的课，尤其是沈教授的课，我非常喜欢。",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.47938e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "观点新颖，内容专一\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999489,
+      "positive_prob": 0.99977,
+      "negative_prob": 0.000229781
+    },
+    {
+      "comment_id": 0,
+      "content": "很用心 很优秀\n",
+      "sentiment_value": 2,
+      "confidence": 0.99977,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103342
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师不愧是远东冷战史第一人，大赞。",
+      "sentiment_value": 2,
+      "confidence": 0.999939,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.76181e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "各位老师对历史的解读都很精辟，很是通俗有趣。",
+      "sentiment_value": 2,
+      "confidence": 0.985168,
+      "positive_prob": 0.993326,
+      "negative_prob": 0.00667423
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20568e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "深入浅出，视角独特，观点犀利",
+      "sentiment_value": 2,
+      "confidence": 0.99894,
+      "positive_prob": 0.999523,
+      "negative_prob": 0.000476874
+    },
+    {
+      "comment_id": 0,
+      "content": "比较喜欢历史",
+      "sentiment_value": 2,
+      "confidence": 0.992077,
+      "positive_prob": 0.996435,
+      "negative_prob": 0.00356539
+    },
+    {
+      "comment_id": 0,
+      "content": "最喜欢沈志华老师部分，了解过去的许多误区",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.655e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好，视频制作剪辑也很精致",
+      "sentiment_value": 2,
+      "confidence": 0.999959,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.86184e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲得很棒，听完课对冷战过程有个了清晰的轮廓，对现在国际形势也看得更清楚了。",
+      "sentiment_value": 2,
+      "confidence": 0.999504,
+      "positive_prob": 0.999777,
+      "negative_prob": 0.000223219
+    },
+    {
+      "comment_id": 0,
+      "content": "学了冷战史，让我更能客观的理解这个世界，视频中对一些历史事件在客观事实的基础上依据结果进行合理的分析和推理，这种逻辑结构思维，我很受用",
+      "sentiment_value": 2,
+      "confidence": 0.476752,
+      "positive_prob": 0.764538,
+      "negative_prob": 0.235461
+    },
+    {
+      "comment_id": 0,
+      "content": "对话的授课模式非常适合这种历史类的课程，仿佛就是在讲故事",
+      "sentiment_value": 2,
+      "confidence": 0.999648,
+      "positive_prob": 0.999842,
+      "negative_prob": 0.00015835
+    },
+    {
+      "comment_id": 0,
+      "content": "以前从网上零散的找过一些沈志华老师的视频学习过，这次慕课的课程，内容更加体系化，使我对冷战的形成原因、过程、影响等等有了更深的认识。谢谢，老师们辛苦了，你们是无私的知识传播者。同时也谢谢慕课平台，让我有了这么好的学习机会",
+      "sentiment_value": 2,
+      "confidence": 0.999909,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.09723e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.66784e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华教授部分内容发散，很多讲开一点就收了，有基础的无所谓，纯爱好者的话估计想抄笔记都不知道怎么抄.",
+      "sentiment_value": 0,
+      "confidence": 0.803215,
+      "positive_prob": 0.0885534,
+      "negative_prob": 0.911447
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲解的很好很详细  要是有课件或者文字材料就更好了",
+      "sentiment_value": 2,
+      "confidence": 0.99962,
+      "positive_prob": 0.999829,
+      "negative_prob": 0.000170746
+    },
+    {
+      "comment_id": 0,
+      "content": "从本课程中可以系统了解冷战的发生到结束，还学习到一些从未公开过的最高机密",
+      "sentiment_value": 2,
+      "confidence": 0.935045,
+      "positive_prob": 0.97077,
+      "negative_prob": 0.0292295
+    },
+    {
+      "comment_id": 0,
+      "content": "从沈志华老师、邓峰老师、姚远梅老师那里对二战后世界格局的产生和后来历史问题遗留都有了清晰的认识，受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.93232e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "期待沈志华老师团队继续开发新作品啊！比如抗战史记，太平洋战争，苏德战争，甲午战争等",
+      "sentiment_value": 2,
+      "confidence": 0.997502,
+      "positive_prob": 0.998876,
+      "negative_prob": 0.00112395
+    },
+    {
+      "comment_id": 0,
+      "content": "内容不错，增长知识",
+      "sentiment_value": 2,
+      "confidence": 0.999788,
+      "positive_prob": 0.999905,
+      "negative_prob": 9.52613e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "后面比较刻板，不够发散。\n",
+      "sentiment_value": 0,
+      "confidence": 0.96166,
+      "positive_prob": 0.0172529,
+      "negative_prob": 0.982747
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好，让我们学习了过去未知冷战历史。",
+      "sentiment_value": 2,
+      "confidence": 0.999724,
+      "positive_prob": 0.999876,
+      "negative_prob": 0.000124066
+    },
+    {
+      "comment_id": 0,
+      "content": "细致生动，引人入胜！",
+      "sentiment_value": 2,
+      "confidence": 0.999573,
+      "positive_prob": 0.999808,
+      "negative_prob": 0.000192325
+    },
+    {
+      "comment_id": 0,
+      "content": "课件材料丰富，教师讲解精彩",
+      "sentiment_value": 2,
+      "confidence": 0.99888,
+      "positive_prob": 0.999496,
+      "negative_prob": 0.000503895
+    },
+    {
+      "comment_id": 0,
+      "content": "关键知识点的界面转换做得不错",
+      "sentiment_value": 2,
+      "confidence": 0.993078,
+      "positive_prob": 0.996885,
+      "negative_prob": 0.00311513
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的课程，增长知识了",
+      "sentiment_value": 2,
+      "confidence": 0.99991,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.06263e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，这些老师讲的脉络都很清晰，打开了我学习历史的大门。一直在找沈志华老师的书",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.02652e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢各位老师的娓娓道来，期待能开更多的历史专题课",
+      "sentiment_value": 2,
+      "confidence": 0.999953,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.10378e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常有独特魅力的课程，课程角度新颖有趣有老师自己独到的见解，并且具有深刻的启发性",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.49463e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师讲的部分很精彩，其他有的老师就有点照本宣科的感觉了。",
+      "sentiment_value": 2,
+      "confidence": 0.996238,
+      "positive_prob": 0.998307,
+      "negative_prob": 0.00169297
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华先生不愧为大师级的冷战史研究学者",
+      "sentiment_value": 2,
+      "confidence": 0.999634,
+      "positive_prob": 0.999835,
+      "negative_prob": 0.000164516
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课很具有启迪意义！",
+      "sentiment_value": 2,
+      "confidence": 0.999894,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.76828e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的一门课",
+      "sentiment_value": 2,
+      "confidence": 0.999689,
+      "positive_prob": 0.99986,
+      "negative_prob": 0.000139801
+    },
+    {
+      "comment_id": 0,
+      "content": "一一一一一剑指北斗",
+      "sentiment_value": 2,
+      "confidence": 0.774063,
+      "positive_prob": 0.898328,
+      "negative_prob": 0.101672
+    },
+    {
+      "comment_id": 0,
+      "content": "哈哈哈哈哈哈哈哈哈哈或或",
+      "sentiment_value": 2,
+      "confidence": 0.85885,
+      "positive_prob": 0.936483,
+      "negative_prob": 0.0635174
+    },
+    {
+      "comment_id": 0,
+      "content": "学无止境，知识的获得无穷无尽！",
+      "sentiment_value": 2,
+      "confidence": 0.993859,
+      "positive_prob": 0.997237,
+      "negative_prob": 0.00276339
+    },
+    {
+      "comment_id": 0,
+      "content": "看到的角度和以前的学习的东西真的不一样，更有理论化，体系化\n",
+      "sentiment_value": 2,
+      "confidence": 0.890858,
+      "positive_prob": 0.950886,
+      "negative_prob": 0.0491139
+    },
+    {
+      "comment_id": 0,
+      "content": "课程设置的涵盖的很全面，老师讲的很细腻，整体关联相互联系呈现了当时的情形",
+      "sentiment_value": 2,
+      "confidence": 0.999915,
+      "positive_prob": 0.999962,
+      "negative_prob": 3.83555e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，值得一看",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.60731e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的 内容丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999862,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.232e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常有水平\n",
+      "sentiment_value": 2,
+      "confidence": 0.999414,
+      "positive_prob": 0.999736,
+      "negative_prob": 0.00026357
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师讲的真好，满满的干货！",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.88377e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲的很好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999314,
+      "positive_prob": 0.999691,
+      "negative_prob": 0.000308561
+    },
+    {
+      "comment_id": 0,
+      "content": "what a great cours.",
+      "sentiment_value": 2,
+      "confidence": 0.38971,
+      "positive_prob": 0.72537,
+      "negative_prob": 0.27463
+    },
+    {
+      "comment_id": 0,
+      "content": "对冷战史分专题讲述，非常全面，而且章节之间关联性强，线索清晰，运用了很多史料档案，穿插了不少视频讲解，非常生动，更具直观性，",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.01647e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师讲的很好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999779,
+      "positive_prob": 0.9999,
+      "negative_prob": 9.95076e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "以前对冷战史方面了解非常少。通过这个课的学习，对冷战史有了一个初步的了解，激发了我深入也解这一段历史的兴趣。谢谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999883,
+      "positive_prob": 0.999947,
+      "negative_prob": 5.28074e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "一直对冷战都比较感兴趣吧，老师讲的也很好，姚远梅老师语速有点慢哈哈，值得推荐！！！",
+      "sentiment_value": 2,
+      "confidence": 0.99984,
+      "positive_prob": 0.999928,
+      "negative_prob": 7.19328e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多\n",
+      "sentiment_value": 2,
+      "confidence": 0.923001,
+      "positive_prob": 0.965351,
+      "negative_prob": 0.0346494
+    },
+    {
+      "comment_id": 0,
+      "content": "重新认识历史，谢谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999549,
+      "positive_prob": 0.999797,
+      "negative_prob": 0.000203139
+    },
+    {
+      "comment_id": 0,
+      "content": "因为沈老师才追过来的，希望沈老师推出更多精品课程",
+      "sentiment_value": 2,
+      "confidence": 0.998865,
+      "positive_prob": 0.999489,
+      "negative_prob": 0.000510665
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲的都非常好，尤其是沈志华老师，深入浅出，非常的客观的讲述这段历史。",
+      "sentiment_value": 2,
+      "confidence": 0.999902,
+      "positive_prob": 0.999956,
+      "negative_prob": 4.40943e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "教授们讲课都很细致，使我的零碎知识点融会贯通了",
+      "sentiment_value": 2,
+      "confidence": 0.999602,
+      "positive_prob": 0.999821,
+      "negative_prob": 0.000179035
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的课程，强烈推荐。",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.09239e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "真的很精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999792,
+      "positive_prob": 0.999906,
+      "negative_prob": 9.37026e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "1.讲解清楚，课件条理结构清晰；\n2.史料翔实，引入来源有理有据；\n3.语言通俗易懂，适合大众开放学习；\n4.讲授观点新颖又不失科学性，有助于专门史学习。",
+      "sentiment_value": 2,
+      "confidence": 0.994089,
+      "positive_prob": 0.99734,
+      "negative_prob": 0.00265985
+    },
+    {
+      "comment_id": 0,
+      "content": "了解那段历史，蛮好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.99964,
+      "positive_prob": 0.999838,
+      "negative_prob": 0.000161998
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢历史，希望多多学习",
+      "sentiment_value": 2,
+      "confidence": 0.999796,
+      "positive_prob": 0.999908,
+      "negative_prob": 9.1832e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容精炼，老师讲解精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.38524e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "相当好的课",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 9.00351e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常好，老师们对冷战的研究使学习者对冷战有了更加深入的了解",
+      "sentiment_value": 2,
+      "confidence": 0.999878,
+      "positive_prob": 0.999945,
+      "negative_prob": 5.49994e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈教授为我们提供了一种新的视野来探究冷战史",
+      "sentiment_value": 2,
+      "confidence": 0.995681,
+      "positive_prob": 0.998056,
+      "negative_prob": 0.00194355
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的呀啊",
+      "sentiment_value": 2,
+      "confidence": 0.999126,
+      "positive_prob": 0.999607,
+      "negative_prob": 0.000393435
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉沈老师和邓老师讲得比较好！",
+      "sentiment_value": 2,
+      "confidence": 0.995998,
+      "positive_prob": 0.998199,
+      "negative_prob": 0.00180077
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.00010114
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，很详细。",
+      "sentiment_value": 2,
+      "confidence": 0.997716,
+      "positive_prob": 0.998972,
+      "negative_prob": 0.00102792
+    },
+    {
+      "comment_id": 0,
+      "content": "这门课程吧，个人感觉还是比较有意思的，是以不同的老师来给你讲的形式，类似一个一个讲座，其中沈志华教授的讲解我最喜欢，能够听到很多新颖的观点；\n另外，课程的内容也特别好，作为非历史专业的学生，能够学到的不只有历史知识，还有研究历史的角度和方法。",
+      "sentiment_value": 2,
+      "confidence": 0.999886,
+      "positive_prob": 0.999949,
+      "negative_prob": 5.12923e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得特别详细，面面俱到，打开了新的大门，有利于加强对冷战史的了解",
+      "sentiment_value": 2,
+      "confidence": 0.998442,
+      "positive_prob": 0.999299,
+      "negative_prob": 0.000701187
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容讲解方面很清楚，讲课方式可以稍微丰富一些。",
+      "sentiment_value": 2,
+      "confidence": 0.974442,
+      "positive_prob": 0.988499,
+      "negative_prob": 0.011501
+    },
+    {
+      "comment_id": 0,
+      "content": "学到历史知识。",
+      "sentiment_value": 2,
+      "confidence": 0.967375,
+      "positive_prob": 0.985319,
+      "negative_prob": 0.0146811
+    },
+    {
+      "comment_id": 0,
+      "content": "对大国博弈有了新的了解，只有绝对的实力才有话语权。那个邓波老师讲课好着急喔。",
+      "sentiment_value": 2,
+      "confidence": 0.980646,
+      "positive_prob": 0.991291,
+      "negative_prob": 0.00870912
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得还行",
+      "sentiment_value": 2,
+      "confidence": 0.955238,
+      "positive_prob": 0.979857,
+      "negative_prob": 0.020143
+    },
+    {
+      "comment_id": 0,
+      "content": "以后再说，以后再评价",
+      "sentiment_value": 0,
+      "confidence": 0.521422,
+      "positive_prob": 0.21536,
+      "negative_prob": 0.78464
+    },
+    {
+      "comment_id": 0,
+      "content": "爱好历史，有的只是太浅显",
+      "sentiment_value": 2,
+      "confidence": 0.672468,
+      "positive_prob": 0.852611,
+      "negative_prob": 0.147389
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉不错扩大了自己的知识面了解了一些历史更深层次的原因和背景",
+      "sentiment_value": 2,
+      "confidence": 0.999619,
+      "positive_prob": 0.999829,
+      "negative_prob": 0.000171375
+    },
+    {
+      "comment_id": 0,
+      "content": "完美，但我想可以加一些内容，比如第一到第四次中东战争，越南战争和对越反击战等等，以及不结盟运动在冷战期间的表现等等，非洲国家的独立也可以开一讲，不能太局限于大国竞争，也要对当时地区热点和除中国外其他第三世界有所关注，另外不要局限于政治史，要从经济文化等方面揭示冷战时期各国的社会风貌，从而为研究这一方向开辟新境界",
+      "sentiment_value": 2,
+      "confidence": 0.963952,
+      "positive_prob": 0.983778,
+      "negative_prob": 0.0162216
+    },
+    {
+      "comment_id": 0,
+      "content": "对问题有全面的讲解",
+      "sentiment_value": 2,
+      "confidence": 0.963089,
+      "positive_prob": 0.98339,
+      "negative_prob": 0.0166101
+    },
+    {
+      "comment_id": 0,
+      "content": "冷战史可以了解大国背后的历史，通过此课可了解上个世纪中叶的世界。",
+      "sentiment_value": 2,
+      "confidence": 0.936604,
+      "positive_prob": 0.971472,
+      "negative_prob": 0.0285283
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132115
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很清楚，之前学习中的疑惑都解答了",
+      "sentiment_value": 2,
+      "confidence": 0.999071,
+      "positive_prob": 0.999582,
+      "negative_prob": 0.000418219
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很透彻",
+      "sentiment_value": 2,
+      "confidence": 0.99969,
+      "positive_prob": 0.99986,
+      "negative_prob": 0.000139598
+    },
+    {
+      "comment_id": 0,
+      "content": "主题鲜明，中心明确。每一讲阐述一个主题。扩展视野挺好。",
+      "sentiment_value": 2,
+      "confidence": 0.998827,
+      "positive_prob": 0.999472,
+      "negative_prob": 0.000528056
+    },
+    {
+      "comment_id": 0,
+      "content": "很深入的剖析，我喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.32619e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师真是太牛逼了",
+      "sentiment_value": 2,
+      "confidence": 0.660984,
+      "positive_prob": 0.847443,
+      "negative_prob": 0.152557
+    },
+    {
+      "comment_id": 0,
+      "content": "感谢老师们的精彩讲解！受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.33982e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学mooc以来最精彩的历史课程",
+      "sentiment_value": 2,
+      "confidence": 0.999387,
+      "positive_prob": 0.999724,
+      "negative_prob": 0.000275859
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的吧，深入浅出",
+      "sentiment_value": 2,
+      "confidence": 0.884587,
+      "positive_prob": 0.948064,
+      "negative_prob": 0.051936
+    },
+    {
+      "comment_id": 0,
+      "content": "学习到很多知识非常不错",
+      "sentiment_value": 2,
+      "confidence": 0.999663,
+      "positive_prob": 0.999849,
+      "negative_prob": 0.000151505
+    },
+    {
+      "comment_id": 0,
+      "content": "老师课堂所讲内容对我有很大的启发，跟着老师学到了很多。",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000102984
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容特别棒，问答方式的授课也很赞。理解起来很轻松",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.4234e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，沈老师讲的最好",
+      "sentiment_value": 2,
+      "confidence": 0.999878,
+      "positive_prob": 0.999945,
+      "negative_prob": 5.47924e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多知识，深入的了解了冷战秘史",
+      "sentiment_value": 2,
+      "confidence": 0.997647,
+      "positive_prob": 0.998941,
+      "negative_prob": 0.00105882
+    },
+    {
+      "comment_id": 0,
+      "content": "对冷战期间各国的态度有更深层的理解。",
+      "sentiment_value": 2,
+      "confidence": 0.463957,
+      "positive_prob": 0.758781,
+      "negative_prob": 0.241219
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师的课，真的深入浅出，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999968,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.44216e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "了解了冷战对现在国际局势的影响",
+      "sentiment_value": 0,
+      "confidence": 0.385429,
+      "positive_prob": 0.276557,
+      "negative_prob": 0.723443
+    },
+    {
+      "comment_id": 0,
+      "content": "非常喜欢老师们的讲课！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40509e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "对冷战讲解比较清楚",
+      "sentiment_value": 2,
+      "confidence": 0.648836,
+      "positive_prob": 0.841976,
+      "negative_prob": 0.158024
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师的课讲得好。",
+      "sentiment_value": 2,
+      "confidence": 0.99582,
+      "positive_prob": 0.998119,
+      "negative_prob": 0.00188096
+    },
+    {
+      "comment_id": 0,
+      "content": "课程不够全面，总体很不错。",
+      "sentiment_value": 2,
+      "confidence": 0.985803,
+      "positive_prob": 0.993612,
+      "negative_prob": 0.00638845
+    },
+    {
+      "comment_id": 0,
+      "content": "很深刻很全面",
+      "sentiment_value": 2,
+      "confidence": 0.999752,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000111634
+    },
+    {
+      "comment_id": 0,
+      "content": "超喜欢沈志华老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.27968e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很棒，终于有机会跟中国有名的大学教师学习了。虽然是本科的一些内容，但是收获很多",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.09047e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "好一个课程\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.993263,
+      "positive_prob": 0.996968,
+      "negative_prob": 0.00303167
+    },
+    {
+      "comment_id": 0,
+      "content": "很好  很喜欢\n",
+      "sentiment_value": 2,
+      "confidence": 0.99995,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.26707e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感谢老师们的倾心倾力的讲授",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.88049e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "知史以鉴未来，现在情形是何等相似。",
+      "sentiment_value": 0,
+      "confidence": 0.124839,
+      "positive_prob": 0.393823,
+      "negative_prob": 0.606177
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容详实有趣。",
+      "sentiment_value": 2,
+      "confidence": 0.876142,
+      "positive_prob": 0.944264,
+      "negative_prob": 0.055736
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得太好了",
+      "sentiment_value": 2,
+      "confidence": 0.998684,
+      "positive_prob": 0.999408,
+      "negative_prob": 0.000592442
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，老师很详细的描述了一个冷战的背景，讲的真好！\n",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.59049e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师是我的偶像",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.56223e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "了解到国家政策因与国际环境相结合，要因时制宜",
+      "sentiment_value": 2,
+      "confidence": 0.931532,
+      "positive_prob": 0.969189,
+      "negative_prob": 0.0308107
+    },
+    {
+      "comment_id": 0,
+      "content": "真正的讲课",
+      "sentiment_value": 2,
+      "confidence": 0.921932,
+      "positive_prob": 0.964869,
+      "negative_prob": 0.0351307
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很好很好",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000119217
+    },
+    {
+      "comment_id": 0,
+      "content": "开阔视野 增加学识。",
+      "sentiment_value": 2,
+      "confidence": 0.761865,
+      "positive_prob": 0.892839,
+      "negative_prob": 0.107161
+    },
+    {
+      "comment_id": 0,
+      "content": "极大的开阔了眼界！",
+      "sentiment_value": 2,
+      "confidence": 0.99856,
+      "positive_prob": 0.999352,
+      "negative_prob": 0.000648142
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程~",
+      "sentiment_value": 2,
+      "confidence": 0.999951,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.19248e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "分析清晰，获得了很多知识\n",
+      "sentiment_value": 2,
+      "confidence": 0.999789,
+      "positive_prob": 0.999905,
+      "negative_prob": 9.50073e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排友好，讲解生动。",
+      "sentiment_value": 2,
+      "confidence": 0.980059,
+      "positive_prob": 0.991027,
+      "negative_prob": 0.00897331
+    },
+    {
+      "comment_id": 0,
+      "content": "好，学习很方便",
+      "sentiment_value": 2,
+      "confidence": 0.999747,
+      "positive_prob": 0.999886,
+      "negative_prob": 0.000113834
+    },
+    {
+      "comment_id": 0,
+      "content": "打开新视野",
+      "sentiment_value": 1,
+      "confidence": 0.0253409,
+      "positive_prob": 0.451267,
+      "negative_prob": 0.548733
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师的课程和专著，永远都是我的精神享受！非常喜欢，希望华东师大历史系能推出更多这样的精品",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.0029e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解很客观。细致好理解。结合现在的世界关系回头看，挺有意思",
+      "sentiment_value": 2,
+      "confidence": 0.99765,
+      "positive_prob": 0.998943,
+      "negative_prob": 0.00105744
+    },
+    {
+      "comment_id": 0,
+      "content": "对于已经工作十几年的我而言，可以更快的，便捷的得到有用的知识",
+      "sentiment_value": 2,
+      "confidence": 0.999485,
+      "positive_prob": 0.999768,
+      "negative_prob": 0.000231788
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解透彻，作业布置使人思考深刻",
+      "sentiment_value": 2,
+      "confidence": 0.99684,
+      "positive_prob": 0.998578,
+      "negative_prob": 0.00142188
+    },
+    {
+      "comment_id": 0,
+      "content": "可以较好的帮助个人培养大局观与战略思维。",
+      "sentiment_value": 2,
+      "confidence": 0.977468,
+      "positive_prob": 0.98986,
+      "negative_prob": 0.0101397
+    },
+    {
+      "comment_id": 0,
+      "content": "谢谢沈教授",
+      "sentiment_value": 2,
+      "confidence": 0.995781,
+      "positive_prob": 0.998102,
+      "negative_prob": 0.00189833
+    },
+    {
+      "comment_id": 0,
+      "content": "非常深刻，史实事件丰富，讲解精准。",
+      "sentiment_value": 2,
+      "confidence": 0.982454,
+      "positive_prob": 0.992104,
+      "negative_prob": 0.00789578
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师又带来了很多鲜为人知的历史知识",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.79257e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的十分透彻\n",
+      "sentiment_value": 2,
+      "confidence": 0.999833,
+      "positive_prob": 0.999925,
+      "negative_prob": 7.51784e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢老师开的这门课。作为一名历史系的学生，一直很崇拜沈志华老师。但是没有机会听他的课，在这里终于听到了他讲课，真的很受启发，以前看他的作品时没有太梳理清楚的内容，在这里有了很清晰的认识。",
+      "sentiment_value": 2,
+      "confidence": 0.999961,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.74446e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.998648,
+      "positive_prob": 0.999392,
+      "negative_prob": 0.00060828
+    },
+    {
+      "comment_id": 0,
+      "content": "不愧中国第一社会主义史研究集体，言简意赅，高屋建瓴。",
+      "sentiment_value": 2,
+      "confidence": 0.993752,
+      "positive_prob": 0.997188,
+      "negative_prob": 0.00281171
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师真是大才！",
+      "sentiment_value": 1,
+      "confidence": 0.18932,
+      "positive_prob": 0.459466,
+      "negative_prob": 0.540534
+    },
+    {
+      "comment_id": 0,
+      "content": "老师说的很好，贴近实际，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999898,
+      "positive_prob": 0.999954,
+      "negative_prob": 4.60354e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢这种风格的课，谢谢老师们",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.36268e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师的课，精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.36788e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "为中华之崛起而读书",
+      "sentiment_value": 2,
+      "confidence": 0.997441,
+      "positive_prob": 0.998849,
+      "negative_prob": 0.0011514
+    },
+    {
+      "comment_id": 0,
+      "content": "冷战史巨擘沈志华教授",
+      "sentiment_value": 2,
+      "confidence": 0.91747,
+      "positive_prob": 0.962861,
+      "negative_prob": 0.0371388
+    },
+    {
+      "comment_id": 0,
+      "content": "聊天式的娓娓道来，启发教育与专题研究相结合，是增长见识与独立思考的方式，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.14827e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很详细，涉及史料多",
+      "sentiment_value": 2,
+      "confidence": 0.999011,
+      "positive_prob": 0.999555,
+      "negative_prob": 0.000445274
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师，厉害，问题将的很彻底，思路非常清晰，学生非常喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999857,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.4382e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师讲得很清晰！",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.38831e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉对我很有启发",
+      "sentiment_value": 2,
+      "confidence": 0.999316,
+      "positive_prob": 0.999692,
+      "negative_prob": 0.000307695
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，这样授课很方便有效。",
+      "sentiment_value": 2,
+      "confidence": 0.998767,
+      "positive_prob": 0.999445,
+      "negative_prob": 0.00055494
+    },
+    {
+      "comment_id": 0,
+      "content": "这个软件很实用，可以学到很多东西，你值得拥有！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999701,
+      "positive_prob": 0.999865,
+      "negative_prob": 0.000134781
+    },
+    {
+      "comment_id": 0,
+      "content": "很有收获与启发",
+      "sentiment_value": 2,
+      "confidence": 0.999737,
+      "positive_prob": 0.999882,
+      "negative_prob": 0.000118267
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师 великолепен!",
+      "sentiment_value": 2,
+      "confidence": 0.940977,
+      "positive_prob": 0.97344,
+      "negative_prob": 0.0265603
+    },
+    {
+      "comment_id": 0,
+      "content": "脉络清晰，讲解方式多样，让人能够深入思考其中种种。",
+      "sentiment_value": 2,
+      "confidence": 0.997123,
+      "positive_prob": 0.998705,
+      "negative_prob": 0.00129459
+    },
+    {
+      "comment_id": 0,
+      "content": "很好非常好",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.97829e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999921,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.54448e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "牛皮厉害了",
+      "sentiment_value": 0,
+      "confidence": 0.70328,
+      "positive_prob": 0.133524,
+      "negative_prob": 0.866476
+    },
+    {
+      "comment_id": 0,
+      "content": "拓展视野，增长知识",
+      "sentiment_value": 2,
+      "confidence": 0.99889,
+      "positive_prob": 0.9995,
+      "negative_prob": 0.000499702
+    },
+    {
+      "comment_id": 0,
+      "content": "期待已久，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.998929,
+      "positive_prob": 0.999518,
+      "negative_prob": 0.000482056
+    },
+    {
+      "comment_id": 0,
+      "content": "比较详尽介绍冷战形成的过程",
+      "sentiment_value": 2,
+      "confidence": 0.794792,
+      "positive_prob": 0.907656,
+      "negative_prob": 0.0923436
+    },
+    {
+      "comment_id": 0,
+      "content": "内容生动有趣\n",
+      "sentiment_value": 2,
+      "confidence": 0.980669,
+      "positive_prob": 0.991301,
+      "negative_prob": 0.00869893
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很生动",
+      "sentiment_value": 2,
+      "confidence": 0.970551,
+      "positive_prob": 0.986748,
+      "negative_prob": 0.0132521
+    },
+    {
+      "comment_id": 0,
+      "content": "老师真的学识渊博，而且根本不用PPT就很有条理。",
+      "sentiment_value": 2,
+      "confidence": 0.997788,
+      "positive_prob": 0.999005,
+      "negative_prob": 0.000995377
+    },
+    {
+      "comment_id": 0,
+      "content": "之前由于个人兴趣，对冷战史有一个大致的粗浅了解，但是真正听课收获还是非常大的，系统梳理，脉络清晰，分析因果，也补充了不少自己平时东看看细看看忽略的细节。希望能坚持跟着学下去，也感谢华东师大沈志华教授及其他老师通过这个平台分享他们长期在这一领域的研究成果。",
+      "sentiment_value": 2,
+      "confidence": 0.99941,
+      "positive_prob": 0.999734,
+      "negative_prob": 0.000265668
+    },
+    {
+      "comment_id": 0,
+      "content": "重新认识冷战历史",
+      "sentiment_value": 2,
+      "confidence": 0.989236,
+      "positive_prob": 0.995156,
+      "negative_prob": 0.00484404
+    },
+    {
+      "comment_id": 0,
+      "content": "看视频的过程中，受益匪浅。但是课后没有相应的资料可以直接巩固，希望老师能上传课件。",
+      "sentiment_value": 2,
+      "confidence": 0.988184,
+      "positive_prob": 0.994683,
+      "negative_prob": 0.00531711
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很完美，感谢各位老师。",
+      "sentiment_value": 2,
+      "confidence": 0.999702,
+      "positive_prob": 0.999866,
+      "negative_prob": 0.000133961
+    },
+    {
+      "comment_id": 0,
+      "content": "满分好评！！！超级赞\n",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.71157e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "沈大牛不愧是大牛",
+      "sentiment_value": 2,
+      "confidence": 0.998469,
+      "positive_prob": 0.999311,
+      "negative_prob": 0.000689053
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很大气，讲的真是好！！",
+      "sentiment_value": 2,
+      "confidence": 0.99992,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.60887e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好 学到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999822,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.01824e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "通过听课，使我进一步了解国际学术界的前沿动态和冷战史研究领域的基本知识、东西方冷战对世界格局变迁的影响、以及对中国社会发展的影响",
+      "sentiment_value": 2,
+      "confidence": 0.99114,
+      "positive_prob": 0.996013,
+      "negative_prob": 0.00398692
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好，但是部分知识不够具体",
+      "sentiment_value": 2,
+      "confidence": 0.993458,
+      "positive_prob": 0.997056,
+      "negative_prob": 0.00294409
+    },
+    {
+      "comment_id": 0,
+      "content": "课程本身是好的，弥补了20世界后40-50年历史的空白。\n主讲的几位老师理论功底丰厚，论证详实\n但是课件有瑕疵：如资料没有字幕；个别习题答案有待讨论，且无导师回应",
+      "sentiment_value": 0,
+      "confidence": 0.40174,
+      "positive_prob": 0.269217,
+      "negative_prob": 0.730783
+    },
+    {
+      "comment_id": 0,
+      "content": "课程系统介绍了冷战全貌，对丰富历史认知，提升战略思维能力，深化国际政治理解提供了帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.988129,
+      "positive_prob": 0.994658,
+      "negative_prob": 0.00534177
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们的观点对我很具有启发性！谢谢老师们！",
+      "sentiment_value": 2,
+      "confidence": 0.998245,
+      "positive_prob": 0.99921,
+      "negative_prob": 0.000789707
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999807,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.68609e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习到了很多，也真的了解到许多我不懂的地方",
+      "sentiment_value": 2,
+      "confidence": 0.985881,
+      "positive_prob": 0.993646,
+      "negative_prob": 0.00635362
+    },
+    {
+      "comment_id": 0,
+      "content": "很有用 学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.996832,
+      "positive_prob": 0.998574,
+      "negative_prob": 0.00142549
+    },
+    {
+      "comment_id": 0,
+      "content": "真的从这个课学到了很多，本来我就是历史爱好者，【虽然不是历史专业】但对于以后看问题的角度很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.996746,
+      "positive_prob": 0.998536,
+      "negative_prob": 0.00146415
+    },
+    {
+      "comment_id": 0,
+      "content": "系统地了解了二战结束后为何会爆发冷战的原因",
+      "sentiment_value": 0,
+      "confidence": 0.592526,
+      "positive_prob": 0.183364,
+      "negative_prob": 0.816637
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华教授的讲解生动形象，分析透彻，让人对冷战时期的朝鲜战争如何爆发的原因耳目一新。课程安排很合理，老师讲解的很棒！",
+      "sentiment_value": 2,
+      "confidence": 0.99988,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.40916e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.999815,
+      "positive_prob": 0.999917,
+      "negative_prob": 8.32329e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "补充了很多课堂外的知识",
+      "sentiment_value": 2,
+      "confidence": 0.970555,
+      "positive_prob": 0.98675,
+      "negative_prob": 0.0132502
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999564,
+      "positive_prob": 0.999804,
+      "negative_prob": 0.000196335
+    },
+    {
+      "comment_id": 0,
+      "content": "内容清晰完整",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.58359e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的再现历史",
+      "sentiment_value": 2,
+      "confidence": 0.999737,
+      "positive_prob": 0.999882,
+      "negative_prob": 0.000118376
+    },
+    {
+      "comment_id": 0,
+      "content": "非常喜欢听教授们精彩的讲解，确实受益多多，谢谢。",
+      "sentiment_value": 2,
+      "confidence": 0.999958,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.88121e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅，受教了。",
+      "sentiment_value": 2,
+      "confidence": 0.988716,
+      "positive_prob": 0.994922,
+      "negative_prob": 0.00507783
+    },
+    {
+      "comment_id": 0,
+      "content": "从历史现象后看到了历史本质，收获颇丰，谢谢几位老师",
+      "sentiment_value": 2,
+      "confidence": 0.999928,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.24353e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "考核方式方法应该做一些改变给那学些不小心错过考核的人一个补救的机会",
+      "sentiment_value": 0,
+      "confidence": 0.0718619,
+      "positive_prob": 0.417662,
+      "negative_prob": 0.582338
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉几个老师的治学史观，有一点内在微妙的不一致。",
+      "sentiment_value": 1,
+      "confidence": 0.150231,
+      "positive_prob": 0.457512,
+      "negative_prob": 0.542488
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常精炼，尤其是沈志华老师的讲述十分精彩。冷战史本身对理解当今世界格局有非常重要的作用，也能帮助我们更好认知当今美国为维护其霸权地位的种种行为，并对国际局势做出判断。",
+      "sentiment_value": 2,
+      "confidence": 0.998882,
+      "positive_prob": 0.999497,
+      "negative_prob": 0.000502977
+    },
+    {
+      "comment_id": 0,
+      "content": "不错 挺好的\n",
+      "sentiment_value": 2,
+      "confidence": 0.996796,
+      "positive_prob": 0.998558,
+      "negative_prob": 0.00144174
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲的很好，很生动具体，将不易理解的知识用通俗易懂的语言来展示给我们。",
+      "sentiment_value": 2,
+      "confidence": 0.990113,
+      "positive_prob": 0.995551,
+      "negative_prob": 0.0044493
+    },
+    {
+      "comment_id": 0,
+      "content": "有很多精品课",
+      "sentiment_value": 2,
+      "confidence": 0.974569,
+      "positive_prob": 0.988556,
+      "negative_prob": 0.011444
+    },
+    {
+      "comment_id": 0,
+      "content": "非常有意思，学术价值高",
+      "sentiment_value": 2,
+      "confidence": 0.999874,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.66972e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲课生动有趣，很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.11265e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "进度有点慢",
+      "sentiment_value": 0,
+      "confidence": 0.997534,
+      "positive_prob": 0.00110974,
+      "negative_prob": 0.99889
+    },
+    {
+      "comment_id": 0,
+      "content": "更加了解了一些冷战的知识，形成如何正确对待冷战的基本史实的看法，而且从冷战去认清和了解其他西方资本国家的政策和问题，以及前苏联这个第一个社会主义国家的功过",
+      "sentiment_value": 2,
+      "confidence": 0.583222,
+      "positive_prob": 0.81245,
+      "negative_prob": 0.18755
+    },
+    {
+      "comment_id": 0,
+      "content": "不错的，让我对冷战时期的国际关系有了一定的了解",
+      "sentiment_value": 2,
+      "confidence": 0.998996,
+      "positive_prob": 0.999548,
+      "negative_prob": 0.000451946
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，以前都不怎么了解美苏冷战，这次细节很棒，讲课很精彩。",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.000101346
+    },
+    {
+      "comment_id": 0,
+      "content": "上课真的收获太大啦 感谢各位老师",
+      "sentiment_value": 2,
+      "confidence": 0.99764,
+      "positive_prob": 0.998938,
+      "negative_prob": 0.00106199
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得那些提问有点不自然，应该是事先准备好的草稿。\n",
+      "sentiment_value": 0,
+      "confidence": 0.848716,
+      "positive_prob": 0.068078,
+      "negative_prob": 0.931922
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲的很好，收获颇丰。",
+      "sentiment_value": 2,
+      "confidence": 0.999162,
+      "positive_prob": 0.999623,
+      "negative_prob": 0.000377261
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华老师讲的很有趣",
+      "sentiment_value": 2,
+      "confidence": 0.999739,
+      "positive_prob": 0.999882,
+      "negative_prob": 0.000117647
+    },
+    {
+      "comment_id": 0,
+      "content": "先说说内容：作为一个读书时期的历史学渣，我觉得这个课程让我深入了解冷战的历史，很受益，其他评价不懂，不多说。\n再说说老师：沈志华老师的课，基本都很精品。邓峰老师的课我也很爱听。这两位老师讲得主次分明，细节交待得很清楚，而且 也不是念书。姚远梅老师讲的有时候 就听不太明白了，重点不是很突出。\n再说说录制效果：每个老师的背景啊什么的其实不统一，有点杂，然后有几节课，收音效果很差，片头音乐本来就是比较震撼的，还特别大声，一到老师讲课时，声音就小了，叫人时时要变音量，不舒服。希望这点可以改善。",
+      "sentiment_value": 2,
+      "confidence": 0.598924,
+      "positive_prob": 0.819516,
+      "negative_prob": 0.180484
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好！沈老师讲的非常专业，幽默通俗易懂，融入个人的专业见解和思想，强烈推荐！！！是听过的最好的慕课之一~~",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.51856e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "对中学历史老师来说，这课程让我收获多多，受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999752,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000111587
+    },
+    {
+      "comment_id": 0,
+      "content": "风趣幽默的沈教授，绝不是浪得虚名！",
+      "sentiment_value": 2,
+      "confidence": 0.954877,
+      "positive_prob": 0.979695,
+      "negative_prob": 0.0203055
+    },
+    {
+      "comment_id": 0,
+      "content": "好厉害了，华东师大的冷战史的老师来讲课了，收获满满的",
+      "sentiment_value": 2,
+      "confidence": 0.999486,
+      "positive_prob": 0.999769,
+      "negative_prob": 0.000231151
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，老师讲的很精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.86034e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解逻辑性好",
+      "sentiment_value": 2,
+      "confidence": 0.997501,
+      "positive_prob": 0.998876,
+      "negative_prob": 0.00112448
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的讲课很精彩，受益匪浅，期待下次同堂。",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.49734e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "了解了历史，增长了知识",
+      "sentiment_value": 2,
+      "confidence": 0.999474,
+      "positive_prob": 0.999763,
+      "negative_prob": 0.000236736
+    },
+    {
+      "comment_id": 0,
+      "content": "以沈志华教授为首的华东师范大学历史系专门史（冷战国际史）研究方向，在国内外本领域享有声誉。《冷战史专题》讲得非常不错，我就提一个小问题：视频背景里面频繁出现的“The Cold War World”黑白地图，中国的地图边界出现了不小问题。具体在哪，仔细看就能够发现。",
+      "sentiment_value": 2,
+      "confidence": 0.951649,
+      "positive_prob": 0.978242,
+      "negative_prob": 0.0217578
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很不错，受益良多，赞",
+      "sentiment_value": 2,
+      "confidence": 0.999922,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.49645e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "平台的课程资源非常丰富，大学老师们的教学非常规范，希望中国大学MOOC越办越好！",
+      "sentiment_value": 2,
+      "confidence": 0.999886,
+      "positive_prob": 0.999949,
+      "negative_prob": 5.12922e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "哇！超出预期了",
+      "sentiment_value": 2,
+      "confidence": 0.901165,
+      "positive_prob": 0.955524,
+      "negative_prob": 0.0444756
+    },
+    {
+      "comment_id": 0,
+      "content": "很好\n我比较喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999552,
+      "positive_prob": 0.999799,
+      "negative_prob": 0.000201428
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒，提供了一个另一个去观察冷战的视角",
+      "sentiment_value": 2,
+      "confidence": 0.999802,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.91061e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容非常好，很详实，并且老师讲解很清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.999959,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.83558e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "值得学习的好课",
+      "sentiment_value": 2,
+      "confidence": 0.997964,
+      "positive_prob": 0.999084,
+      "negative_prob": 0.000916431
+    },
+    {
+      "comment_id": 0,
+      "content": "老师授课很有意思，很精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.05795e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错了",
+      "sentiment_value": 2,
+      "confidence": 0.999571,
+      "positive_prob": 0.999807,
+      "negative_prob": 0.000192946
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的讲解条理清晰，特别是结合史料、图影的讲解方式更加生动，推荐一下",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.02868e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，坚持到底\n",
+      "sentiment_value": 2,
+      "confidence": 0.999896,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.68341e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容有趣，形式丰富，容易引人入胜",
+      "sentiment_value": 2,
+      "confidence": 0.98831,
+      "positive_prob": 0.99474,
+      "negative_prob": 0.00526031
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很有趣也很详细",
+      "sentiment_value": 2,
+      "confidence": 0.999769,
+      "positive_prob": 0.999896,
+      "negative_prob": 0.000103748
+    },
+    {
+      "comment_id": 0,
+      "content": "历史资料详实，讲解深刻，发人深思。",
+      "sentiment_value": 2,
+      "confidence": 0.963193,
+      "positive_prob": 0.983437,
+      "negative_prob": 0.0165632
+    },
+    {
+      "comment_id": 0,
+      "content": "内容充实有趣，老师讲解也很生动，对我们历史生帮助很大，很不错的一门课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999853,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.611e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "通过学习，原来模糊的或者片面的知识被梳理出来，提高了认识和用历史的观点观察思考当今世界",
+      "sentiment_value": 2,
+      "confidence": 0.959252,
+      "positive_prob": 0.981663,
+      "negative_prob": 0.0183366
+    },
+    {
+      "comment_id": 0,
+      "content": "The course is very good!",
+      "sentiment_value": 2,
+      "confidence": 0.997157,
+      "positive_prob": 0.998721,
+      "negative_prob": 0.00127936
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，教授的观点很新颖\n",
+      "sentiment_value": 2,
+      "confidence": 0.999865,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.07969e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "各位老师都讲得非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.998727,
+      "positive_prob": 0.999427,
+      "negative_prob": 0.000573087
+    },
+    {
+      "comment_id": 0,
+      "content": "条理清晰，生动有趣！",
+      "sentiment_value": 2,
+      "confidence": 0.999481,
+      "positive_prob": 0.999766,
+      "negative_prob": 0.000233552
+    },
+    {
+      "comment_id": 0,
+      "content": "非常给力，历史感很强",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.14205e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "各位老师讲的都挺好的，是我学到的最近的历史，所以很感兴趣，还买了地图来看，谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.999933,
+      "positive_prob": 0.99997,
+      "negative_prob": 3.02528e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999609,
+      "positive_prob": 0.999824,
+      "negative_prob": 0.000176184
+    },
+    {
+      "comment_id": 0,
+      "content": "有收获学习了",
+      "sentiment_value": 2,
+      "confidence": 0.983595,
+      "positive_prob": 0.992618,
+      "negative_prob": 0.00738205
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的通俗易懂且知识点丰富，很适合历史专业的学生学习",
+      "sentiment_value": 2,
+      "confidence": 0.999742,
+      "positive_prob": 0.999884,
+      "negative_prob": 0.000116303
+    },
+    {
+      "comment_id": 0,
+      "content": "丰富上课的内容，收获很多",
+      "sentiment_value": 2,
+      "confidence": 0.99533,
+      "positive_prob": 0.997899,
+      "negative_prob": 0.00210138
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，学习吗，不懂就多学多看",
+      "sentiment_value": 2,
+      "confidence": 0.999582,
+      "positive_prob": 0.999812,
+      "negative_prob": 0.000188259
+    },
+    {
+      "comment_id": 0,
+      "content": "进一步地增加了我对冷战历史的认识",
+      "sentiment_value": 2,
+      "confidence": 0.804139,
+      "positive_prob": 0.911863,
+      "negative_prob": 0.0881373
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很赞！！！",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.36237e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "真的很仔细，很详细",
+      "sentiment_value": 2,
+      "confidence": 0.999751,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000112109
+    },
+    {
+      "comment_id": 0,
+      "content": "课件过的太快记笔记时间不够，讲得很好",
+      "sentiment_value": 2,
+      "confidence": 0.986642,
+      "positive_prob": 0.993989,
+      "negative_prob": 0.00601131
+    },
+    {
+      "comment_id": 0,
+      "content": "只有知识与智慧，才能让人获得无缺的快乐，真正享受人生。",
+      "sentiment_value": 2,
+      "confidence": 0.99658,
+      "positive_prob": 0.998461,
+      "negative_prob": 0.00153918
+    },
+    {
+      "comment_id": 0,
+      "content": "沈志华和邓锋先生的课把历史脉络梳理得特别清晰，也提控了思考的空间。同时也感谢所有老师的帮助和指导。",
+      "sentiment_value": 2,
+      "confidence": 0.999895,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.73515e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "文辞炼达，闻名师之言可至四方，足以，望更加完善。",
+      "sentiment_value": 2,
+      "confidence": 0.807896,
+      "positive_prob": 0.913553,
+      "negative_prob": 0.0864467
+    },
+    {
+      "comment_id": 0,
+      "content": "之前有幸拜读过沈老师主编的《一个大国的崛起与崩溃》这本书，没想到还有慕课，可以更直观的感受和加深印象，对苏联的历史从上学以来都很模糊，反而工作后开始感兴趣，珍惜宝贵的学习机会~",
+      "sentiment_value": 2,
+      "confidence": 0.999478,
+      "positive_prob": 0.999765,
+      "negative_prob": 0.000234742
+    },
+    {
+      "comment_id": 0,
+      "content": "特别喜欢听沈志华老师的课，感觉听沈老师的课是一种享受！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.53457e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，内容丰富，资料详实，治学严谨，授课风格亲切风趣",
+      "sentiment_value": 2,
+      "confidence": 0.999968,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.44456e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "冷战的一般现象",
+      "sentiment_value": 0,
+      "confidence": 0.869432,
+      "positive_prob": 0.0587557,
+      "negative_prob": 0.941244
+    },
+    {
+      "comment_id": 0,
+      "content": "特别喜欢沈志华老师，一直以来都支持他的书、视频和相关文章。尤其是国内开创性对朝献战争的另类解读。比起沈老师的史学素养，更加敬佩他本人的早期遭遇。更敬重，他在事业成功后还能沉得下心研究史料，这才是真正的知识分子。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.757e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，内容深刻",
+      "sentiment_value": 2,
+      "confidence": 0.999755,
+      "positive_prob": 0.99989,
+      "negative_prob": 0.0001102
+    },
+    {
+      "comment_id": 0,
+      "content": "很高兴在中国的网站也能看到沈教授的讲座",
+      "sentiment_value": 2,
+      "confidence": 0.997897,
+      "positive_prob": 0.999054,
+      "negative_prob": 0.000946391
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常精良，准备很用心，我自己很受益",
+      "sentiment_value": 2,
+      "confidence": 0.999961,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.74076e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "能听沈老师的课真是荣幸。希望还能推出更多类似的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.99912,
+      "positive_prob": 0.999604,
+      "negative_prob": 0.000395871
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了全新的知识，沈老师的讲授客观、真实。对这段历史有了全新的认识。",
+      "sentiment_value": 2,
+      "confidence": 0.999752,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000111551
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，生动",
+      "sentiment_value": 2,
+      "confidence": 0.999772,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000102563
+    },
+    {
+      "comment_id": 0,
+      "content": "真知灼见，精品",
+      "sentiment_value": 2,
+      "confidence": 0.998662,
+      "positive_prob": 0.999398,
+      "negative_prob": 0.000601859
+    },
+    {
+      "comment_id": 0,
+      "content": "一直很喜欢沈志华老师的冷战史讲谈，慕名前来学习冷战知识，对冷战有了更深度的了解，也学会了多角度解读冷战事件，同时了解到了其他老师不同的授课知识，受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999945,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.47509e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞赞",
+      "sentiment_value": 2,
+      "confidence": 0.999879,
+      "positive_prob": 0.999945,
+      "negative_prob": 5.45744e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "整体非常不错，但有的老师稍有不足",
+      "sentiment_value": 2,
+      "confidence": 0.997488,
+      "positive_prob": 0.998869,
+      "negative_prob": 0.00113063
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多关于冷战史的知识",
+      "sentiment_value": 2,
+      "confidence": 0.998058,
+      "positive_prob": 0.999126,
+      "negative_prob": 0.000873916
+    },
+    {
+      "comment_id": 0,
+      "content": "无其他意见",
+      "sentiment_value": 0,
+      "confidence": 0.892562,
+      "positive_prob": 0.0483472,
+      "negative_prob": 0.951653
+    },
+    {
+      "comment_id": 0,
+      "content": "蛮有趣的，学到了很多\n",
+      "sentiment_value": 2,
+      "confidence": 0.999542,
+      "positive_prob": 0.999794,
+      "negative_prob": 0.000206143
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解到位，分析全面，逻辑性强，具有启发性。",
+      "sentiment_value": 2,
+      "confidence": 0.999159,
+      "positive_prob": 0.999622,
+      "negative_prob": 0.000378302
+    },
+    {
+      "comment_id": 0,
+      "content": "感受到历史的纵横捭阖",
+      "sentiment_value": 2,
+      "confidence": 0.996131,
+      "positive_prob": 0.998259,
+      "negative_prob": 0.00174114
+    },
+    {
+      "comment_id": 0,
+      "content": "可以开更多专题",
+      "sentiment_value": 2,
+      "confidence": 0.97578,
+      "positive_prob": 0.989101,
+      "negative_prob": 0.010899
+    },
+    {
+      "comment_id": 0,
+      "content": "的确有所收获",
+      "sentiment_value": 2,
+      "confidence": 0.930624,
+      "positive_prob": 0.968781,
+      "negative_prob": 0.0312192
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉收获很多，对中国政府在冷战中的地位有了新认知。冷战不只是两大霸主 争夺地球，更是无数夹在其中的国家谋求发展生存的机会",
+      "sentiment_value": 2,
+      "confidence": 0.996879,
+      "positive_prob": 0.998595,
+      "negative_prob": 0.00140464
+    },
+    {
+      "comment_id": 0,
+      "content": "最喜欢听沈志华教授的讲解",
+      "sentiment_value": 2,
+      "confidence": 0.999853,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.60164e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "对冷战的历史有了基础性的认识，很有收获，很有趣。",
+      "sentiment_value": 2,
+      "confidence": 0.99867,
+      "positive_prob": 0.999402,
+      "negative_prob": 0.000598486
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅 醍醐灌顶",
+      "sentiment_value": 2,
+      "confidence": 0.993381,
+      "positive_prob": 0.997022,
+      "negative_prob": 0.00297842
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.64332e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "史料丰富，观点也非常有启发性",
+      "sentiment_value": 2,
+      "confidence": 0.999237,
+      "positive_prob": 0.999656,
+      "negative_prob": 0.000343441
+    },
+    {
+      "comment_id": 0,
+      "content": "从沈老师的讲述中更进一步的了解了冷战知识。",
+      "sentiment_value": 2,
+      "confidence": 0.998782,
+      "positive_prob": 0.999452,
+      "negative_prob": 0.000547906
+    },
+    {
+      "comment_id": 0,
+      "content": "详实、穿透、深刻、启迪",
+      "sentiment_value": 2,
+      "confidence": 0.995469,
+      "positive_prob": 0.997961,
+      "negative_prob": 0.00203914
+    },
+    {
+      "comment_id": 0,
+      "content": "兼听则明，据说沈先生是知名带路党",
+      "sentiment_value": 2,
+      "confidence": 0.704198,
+      "positive_prob": 0.866889,
+      "negative_prob": 0.133111
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得很好，很有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.999584,
+      "positive_prob": 0.999813,
+      "negative_prob": 0.000187128
+    },
+    {
+      "comment_id": 0,
+      "content": "不同的角度观点，解读冷战的过程",
+      "sentiment_value": 2,
+      "confidence": 0.635811,
+      "positive_prob": 0.836115,
+      "negative_prob": 0.163885
+    },
+    {
+      "comment_id": 0,
+      "content": "老师有直播见面课吗",
+      "sentiment_value": 2,
+      "confidence": 0.79398,
+      "positive_prob": 0.907291,
+      "negative_prob": 0.0927091
+    },
+    {
+      "comment_id": 0,
+      "content": "特别好值得",
+      "sentiment_value": 2,
+      "confidence": 0.999894,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.76576e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "生动形象，如果能开其他有关的课程就更好了",
+      "sentiment_value": 2,
+      "confidence": 0.843408,
+      "positive_prob": 0.929533,
+      "negative_prob": 0.0704666
+    },
+    {
+      "comment_id": 0,
+      "content": "有了对二战更加总体的认知",
+      "sentiment_value": 2,
+      "confidence": 0.985526,
+      "positive_prob": 0.993487,
+      "negative_prob": 0.00651312
+    },
+    {
+      "comment_id": 0,
+      "content": "正常的课程说不上好和坏，老师非常没有师德！连最起码尊重都没有！写了几千字的作业，老师居然连看都没有看！评价也都没有！最起码作为老师的根本去哪了？师德就是这样的？看不起我们认认真真写作业的人？就是有这种老师就会容易培养出滋生出这样的学生！望自重！",
+      "sentiment_value": 0,
+      "confidence": 0.999996,
+      "positive_prob": 1.78012e-06,
+      "negative_prob": 0.999998
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错 对历史有了解 对社会主义道路更坚定",
+      "sentiment_value": 2,
+      "confidence": 0.999687,
+      "positive_prob": 0.999859,
+      "negative_prob": 0.000140924
+    },
+    {
+      "comment_id": 0,
+      "content": "挺喜欢历史课，尤其是这种高中基本讲不太深的",
+      "sentiment_value": 2,
+      "confidence": 0.999114,
+      "positive_prob": 0.999601,
+      "negative_prob": 0.000398902
+    },
+    {
+      "comment_id": 0,
+      "content": "老师从各个角度，系统地进行了授课，全面又具体，使我们掌握了历史进程的脉络，让人更多地思考我们国家发展的必然，坚定了我们的信心。",
+      "sentiment_value": 2,
+      "confidence": 0.999797,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.14827e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲我的我觉得不错，有很多是书本没有涉及到的知识，有很多课外内容，提高了我对历史的学习兴趣",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.52664e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得好，内容好",
+      "sentiment_value": 2,
+      "confidence": 0.999788,
+      "positive_prob": 0.999905,
+      "negative_prob": 9.53019e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "可以跨学科听到大牛老师的课，幸福",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.62461e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "具有启发性",
+      "sentiment_value": 2,
+      "confidence": 0.98205,
+      "positive_prob": 0.991922,
+      "negative_prob": 0.00807766
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师讲的特别有意思",
+      "sentiment_value": 2,
+      "confidence": 0.999902,
+      "positive_prob": 0.999956,
+      "negative_prob": 4.39313e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师优秀，内容丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.94355e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好 老师很仔细",
+      "sentiment_value": 2,
+      "confidence": 0.999951,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.20136e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这个课程很好。",
+      "sentiment_value": 2,
+      "confidence": 0.993843,
+      "positive_prob": 0.99723,
+      "negative_prob": 0.00277048
+    },
+    {
+      "comment_id": 0,
+      "content": "大开眼界非常好用",
+      "sentiment_value": 2,
+      "confidence": 0.999529,
+      "positive_prob": 0.999788,
+      "negative_prob": 0.000212085
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很有趣，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.9999,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.48074e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排比较系统",
+      "sentiment_value": 2,
+      "confidence": 0.394099,
+      "positive_prob": 0.727345,
+      "negative_prob": 0.272655
+    },
+    {
+      "comment_id": 0,
+      "content": "冷战史，早在媒体上看到沈志华老师的过人之处，确实对这段历史有深刻的见解",
+      "sentiment_value": 2,
+      "confidence": 0.998037,
+      "positive_prob": 0.999117,
+      "negative_prob": 0.000883269
+    },
+    {
+      "comment_id": 0,
+      "content": "内容详实，图文结合",
+      "sentiment_value": 2,
+      "confidence": 0.97987,
+      "positive_prob": 0.990942,
+      "negative_prob": 0.00905827
+    },
+    {
+      "comment_id": 0,
+      "content": "获得非常多的冷战史知识。",
+      "sentiment_value": 2,
+      "confidence": 0.990168,
+      "positive_prob": 0.995575,
+      "negative_prob": 0.00442461
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容很充实",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.37726e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，很受启发。",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999816,
+      "negative_prob": 0.000184469
+    },
+    {
+      "comment_id": 0,
+      "content": "超赞，收获满满～ps.大二有实习需求的uu看过来，可以用学期中寒暑假的时间参与，线上远程！大二大三阶段就能积累1-2年的企业项目工作经历。限额且有选拔，可以进一步和人资了解哦，wx：uing1819",
+      "sentiment_value": 2,
+      "confidence": 0.99991,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.0634e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "授课内容丰富，老师讲解到位",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.15684e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习内容很充实 对课程很感兴趣",
+      "sentiment_value": 2,
+      "confidence": 0.99986,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.30091e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "有着超高的全球史观",
+      "sentiment_value": 2,
+      "confidence": 0.991755,
+      "positive_prob": 0.99629,
+      "negative_prob": 0.00371024
+    },
+    {
+      "comment_id": 0,
+      "content": "这是一门很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999166,
+      "positive_prob": 0.999625,
+      "negative_prob": 0.00037526
+    },
+    {
+      "comment_id": 0,
+      "content": "很有启发的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999705,
+      "positive_prob": 0.999867,
+      "negative_prob": 0.000132615
+    },
+    {
+      "comment_id": 0,
+      "content": "资料详实、视野开阔，思想引领。",
+      "sentiment_value": 2,
+      "confidence": 0.994886,
+      "positive_prob": 0.997699,
+      "negative_prob": 0.00230132
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很不错\n",
+      "sentiment_value": 2,
+      "confidence": 0.999677,
+      "positive_prob": 0.999855,
+      "negative_prob": 0.00014521
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，学到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.14655e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师大师讲课值得学习！",
+      "sentiment_value": 2,
+      "confidence": 0.999917,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.71448e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "沈老师、戴老师等都是国内冷战史研究的权威，值得学生膜拜！",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.90066e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们的课都不错尤其沈老师的课完全不够听。但是视频本身的配乐太吵太多，完全没必要，非常影响学习体验！",
+      "sentiment_value": 0,
+      "confidence": 0.34387,
+      "positive_prob": 0.295259,
+      "negative_prob": 0.704741
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课认真",
+      "sentiment_value": 2,
+      "confidence": 0.999806,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.75179e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，谢谢老师的授课，非常有用",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.06287e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "尤其中苏关系破裂的原因，讲的真好",
+      "sentiment_value": 2,
+      "confidence": 0.97703,
+      "positive_prob": 0.989663,
+      "negative_prob": 0.0103366
+    },
+    {
+      "comment_id": 0,
+      "content": "收获颇丰！",
+      "sentiment_value": 2,
+      "confidence": 0.999128,
+      "positive_prob": 0.999608,
+      "negative_prob": 0.000392361
+    },
+    {
+      "comment_id": 0,
+      "content": "值得一学的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.995661,
+      "positive_prob": 0.998047,
+      "negative_prob": 0.00195276
+    },
+    {
+      "comment_id": 0,
+      "content": "总体很好，希望能增加一些趣味性的内容",
+      "sentiment_value": 2,
+      "confidence": 0.998937,
+      "positive_prob": 0.999522,
+      "negative_prob": 0.000478298
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的课程，开阔了眼界",
+      "sentiment_value": 2,
+      "confidence": 0.999898,
+      "positive_prob": 0.999954,
+      "negative_prob": 4.59992e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好，很好，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.4663e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容思路清晰，讲解全面。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999456,
+      "positive_prob": 0.999755,
+      "negative_prob": 0.000244865
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，学到了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.99988,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.39938e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "醍醐灌顶！特别好的课程，了解历史，珍爱和平。通过学习沈志华老师的课程，更加感受到老一辈革命家面对内忧外患的自力更生的不容易，我们每个中国人都要牢记历史，自强不息，早日把我国建设成为社会主义现代化强国！不再受欺负！感谢华东师范大学！此课是精品中的精品，值得推广给每个中国人！！",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.64167e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多深刻的知识",
+      "sentiment_value": 2,
+      "confidence": 0.996822,
+      "positive_prob": 0.99857,
+      "negative_prob": 0.00143005
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，效果很好",
+      "sentiment_value": 2,
+      "confidence": 0.999776,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.000100746
+    }
+  ]
+}

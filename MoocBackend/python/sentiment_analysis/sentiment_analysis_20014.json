@@ -1,0 +1,2382 @@
+{
+  "course_id": 20014,
+  "total_comments": 299,
+  "filtered_comments_count": 296,
+  "ignored_comments_count": 3,
+  "sentiment_distribution": {
+    "positive": 282,
+    "neutral": 3,
+    "negative": 11
+  },
+  "avg_sentiment_score": 0.9494131691418911,
+  "detailed_results": [
+    {
+      "comment_id": 7499295,
+      "content": "老师什么时候讲秦汉到隋唐 ，宋至清，近代，这三个部分啊。等三年啦。",
+      "sentiment_value": 2,
+      "confidence": 0.990413,
+      "positive_prob": 0.995686,
+      "negative_prob": 0.00431417
+    },
+    {
+      "comment_id": 7248298,
+      "content": "好好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.99993,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.16781e-05
+    },
+    {
+      "comment_id": 7234487,
+      "content": "太感谢李老师了，太感谢武汉大学了，讲的太好了，碰到这个课程真是天大的幸事，把脑子一直追求的东西，浆糊糊的捋顺了，刚开始确实觉得老师语速慢点点，但是很快就适应李老师的语言了，正式因为慢一点，才能听的更仔细和认真，还有个回味的过程，还有个做笔记抄写的过程，还有个思考的过程，太好了，一个人静静思考时算是李老师的画音在脑子里。李老师的课，元气满满，对我是天大的福音，对这个社会的贡献，功德满满！",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.50028e-06
+    },
+    {
+      "comment_id": 7048473,
+      "content": "比外面的收费课程好太多了。这种公益组织要大力推广宣传",
+      "sentiment_value": 2,
+      "confidence": 0.6307,
+      "positive_prob": 0.833815,
+      "negative_prob": 0.166185
+    },
+    {
+      "comment_id": 7051488,
+      "content": "ties bien",
+      "sentiment_value": 2,
+      "confidence": 0.953929,
+      "positive_prob": 0.979268,
+      "negative_prob": 0.020732
+    },
+    {
+      "comment_id": 7033380,
+      "content": "受益匪浅，甚至将中国哲学运用到人工智能的训练中。感谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999379,
+      "positive_prob": 0.999721,
+      "negative_prob": 0.000279409
+    },
+    {
+      "comment_id": 6975666,
+      "content": "老师讲的真的很好，适合自学考研的人，后面的课老师还讲嘛",
+      "sentiment_value": 2,
+      "confidence": 0.999854,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.5709e-05
+    },
+    {
+      "comment_id": 6919371,
+      "content": "老师讲课逻辑清晰，旁征博引，给我很多启发！",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.57273e-05
+    },
+    {
+      "comment_id": 6866655,
+      "content": "课程系统，课程安排很合理",
+      "sentiment_value": 2,
+      "confidence": 0.999641,
+      "positive_prob": 0.999839,
+      "negative_prob": 0.000161422
+    },
+    {
+      "comment_id": 6759215,
+      "content": "老师讲的很好，使我了解了古人的中国智慧",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.93603e-05
+    },
+    {
+      "comment_id": 6493222,
+      "content": "如果加点扩展的案例和自身思考就更好了",
+      "sentiment_value": 1,
+      "confidence": 0.80033,
+      "positive_prob": 0.490017,
+      "negative_prob": 0.509983
+    },
+    {
+      "comment_id": 6463203,
+      "content": "老师讲的中国哲学史非常精彩，津津有味哇，期待老师出中国哲学史其他的部分，二刷了，我会一直等老师出中国哲学史其他部分的课件",
+      "sentiment_value": 2,
+      "confidence": 0.999974,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.17172e-05
+    },
+    {
+      "comment_id": 6433512,
+      "content": "李维武老师！！我的中国哲学引路人！！！深入浅出！客观真诚！！！！只希望老师好好保重身体！长命百岁~",
+      "sentiment_value": 2,
+      "confidence": 0.999498,
+      "positive_prob": 0.999774,
+      "negative_prob": 0.000225868
+    },
+    {
+      "comment_id": 6431405,
+      "content": "李教授讲的非常好，我会一直认真学习的。",
+      "sentiment_value": 2,
+      "confidence": 0.99978,
+      "positive_prob": 0.999901,
+      "negative_prob": 9.90299e-05
+    },
+    {
+      "comment_id": 6350338,
+      "content": "老师讲的真的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999838,
+      "positive_prob": 0.999927,
+      "negative_prob": 7.28159e-05
+    },
+    {
+      "comment_id": 6117898,
+      "content": "谢谢老师，内容讲述深入浅出，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.61755e-06
+    },
+    {
+      "comment_id": 6024311,
+      "content": "条例清晰 内容充实",
+      "sentiment_value": 2,
+      "confidence": 0.999359,
+      "positive_prob": 0.999712,
+      "negative_prob": 0.000288383
+    },
+    {
+      "comment_id": 6017421,
+      "content": "非常好，哲学的历史脉络一清二楚。\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999658,
+      "positive_prob": 0.999846,
+      "negative_prob": 0.000153731
+    },
+    {
+      "comment_id": 6018377,
+      "content": "这堂课脉络清晰，深入浅出，受益匪浅，通过学习感觉自己的思辨能力有了很大的提升，对历史，政治，生活的看法也不再那么片面，对事物有了自己的判断和遵从内心的选择，对于自我的认知也更深入一些了，只是非常遗憾自己的学习能力太差了，不能像其他学员一样有更多更大的收获，不过目前的收获于我而言也是有着质的突破，非常期待后续课程的更新。",
+      "sentiment_value": 2,
+      "confidence": 0.999836,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.39859e-05
+    },
+    {
+      "comment_id": 6008869,
+      "content": "老师讲的很好，历史阶段划分也是鞭辟入里、一语道破，很有幸能听到这样的精彩演绎。唯独老师讲的那段大意即哲学在更新。我想说我认为整部中国哲学在先秦已经定型了，后世界只是在这基础上进行一定程度的演进。众所周知那会儿人类世界出现了思想的大轴心时代，东方三圣，老子孔子释迦牟尼，西方三圣苏格拉底柏拉图亚里士多德。而历史阶段化演进好像在说，一切都是历史演进的结果，因为社会形态在转变。毕竟存在决定意识，社会存在决定社会意识 ，一切只是时代裹挟的产物。但时至今日历史真的改变了吗？还是只换了皮，皇帝又穿上了新衣？",
+      "sentiment_value": 2,
+      "confidence": 0.993832,
+      "positive_prob": 0.997224,
+      "negative_prob": 0.00277561
+    },
+    {
+      "comment_id": 5960239,
+      "content": "跨考狗来看了",
+      "sentiment_value": 0,
+      "confidence": 0.969821,
+      "positive_prob": 0.0135804,
+      "negative_prob": 0.98642
+    },
+    {
+      "comment_id": 5956949,
+      "content": "单从讲课方式来说，全在读课件",
+      "sentiment_value": 2,
+      "confidence": 0.62979,
+      "positive_prob": 0.833406,
+      "negative_prob": 0.166594
+    },
+    {
+      "comment_id": 5867503,
+      "content": "挺好的u呀",
+      "sentiment_value": 2,
+      "confidence": 0.99797,
+      "positive_prob": 0.999086,
+      "negative_prob": 0.000913552
+    },
+    {
+      "comment_id": 5817679,
+      "content": "了解中国哲学起源和先秦时期的发展，悟思想之道，行智慧之路。",
+      "sentiment_value": 2,
+      "confidence": 0.97695,
+      "positive_prob": 0.989628,
+      "negative_prob": 0.0103723
+    },
+    {
+      "comment_id": 5812455,
+      "content": "课程太棒啦",
+      "sentiment_value": 2,
+      "confidence": 0.999818,
+      "positive_prob": 0.999918,
+      "negative_prob": 8.19393e-05
+    },
+    {
+      "comment_id": 5793158,
+      "content": "221030完成前三讲学习，期待后面章节尽快上来！另外三部分的课程也请尽快开始，期盼中！",
+      "sentiment_value": 2,
+      "confidence": 0.992552,
+      "positive_prob": 0.996649,
+      "negative_prob": 0.0033515
+    },
+    {
+      "comment_id": 5784557,
+      "content": "讲的太棒了！！",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.21951e-05
+    },
+    {
+      "comment_id": 5741342,
+      "content": "通过学习，我对孔子的“己欲达而达人，己欲立而立人”、“己所不欲勿施于人”有了进一步的理解，感谢李维武教授。",
+      "sentiment_value": 2,
+      "confidence": 0.915706,
+      "positive_prob": 0.962068,
+      "negative_prob": 0.0379321
+    },
+    {
+      "comment_id": 5734002,
+      "content": "非常不错的课程\n",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132115
+    },
+    {
+      "comment_id": 5729544,
+      "content": "老师讲解很好 谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.65438e-05
+    },
+    {
+      "comment_id": 5723862,
+      "content": "非常好的一门课程，谢谢老师。",
+      "sentiment_value": 2,
+      "confidence": 0.999932,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.06015e-05
+    },
+    {
+      "comment_id": 5718054,
+      "content": "感谢让我学习这篇文章",
+      "sentiment_value": 2,
+      "confidence": 0.999074,
+      "positive_prob": 0.999583,
+      "negative_prob": 0.000416785
+    },
+    {
+      "comment_id": 5715636,
+      "content": "课程设计合理，讲解清晰准确",
+      "sentiment_value": 2,
+      "confidence": 0.999765,
+      "positive_prob": 0.999894,
+      "negative_prob": 0.000105557
+    },
+    {
+      "comment_id": 5681335,
+      "content": "教授有渊博的知识储备和精彩的思想内涵，对先秦时期哲学、文化都是一次及时的查漏补缺。",
+      "sentiment_value": 2,
+      "confidence": 0.996042,
+      "positive_prob": 0.998219,
+      "negative_prob": 0.00178123
+    },
+    {
+      "comment_id": 5626430,
+      "content": "课程特别好，上班之余听老师讲",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.9426e-05
+    },
+    {
+      "comment_id": 5621083,
+      "content": "好！非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.999839,
+      "positive_prob": 0.999927,
+      "negative_prob": 7.26104e-05
+    },
+    {
+      "comment_id": 5595381,
+      "content": "讲得挺细致，条理清晰，授课很认真严谨",
+      "sentiment_value": 2,
+      "confidence": 0.999876,
+      "positive_prob": 0.999944,
+      "negative_prob": 5.59141e-05
+    },
+    {
+      "comment_id": 5574678,
+      "content": "全是需要深入学习，中国文化博大精深",
+      "sentiment_value": 2,
+      "confidence": 0.950889,
+      "positive_prob": 0.9779,
+      "negative_prob": 0.0221
+    },
+    {
+      "comment_id": 5480572,
+      "content": "讲得太好了，我之前一直认为老师都是敷衍念PPT，讲不到硬货的内容，实在出乎意料",
+      "sentiment_value": 2,
+      "confidence": 0.998475,
+      "positive_prob": 0.999314,
+      "negative_prob": 0.000686143
+    },
+    {
+      "comment_id": 5472159,
+      "content": "李老师讲的非常好，希望后续的课程快点开始",
+      "sentiment_value": 2,
+      "confidence": 0.999966,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.53186e-05
+    },
+    {
+      "comment_id": 5446356,
+      "content": "学习到了许多著作的源来",
+      "sentiment_value": 2,
+      "confidence": 0.99846,
+      "positive_prob": 0.999307,
+      "negative_prob": 0.00069308
+    },
+    {
+      "comment_id": 5372691,
+      "content": "什么时候有后面的三部分呀，老师讲的太好啦",
+      "sentiment_value": 2,
+      "confidence": 0.999112,
+      "positive_prob": 0.9996,
+      "negative_prob": 0.000399623
+    },
+    {
+      "comment_id": 5314657,
+      "content": "很好的课程，可惜单元测试时间限制太短了",
+      "sentiment_value": 2,
+      "confidence": 0.999774,
+      "positive_prob": 0.999898,
+      "negative_prob": 0.000101719
+    },
+    {
+      "comment_id": 5252397,
+      "content": "老师讲的生动精彩 更有激情，内容丰满，开卷有益，希望后续部分早日上线",
+      "sentiment_value": 2,
+      "confidence": 0.999845,
+      "positive_prob": 0.99993,
+      "negative_prob": 6.95873e-05
+    },
+    {
+      "comment_id": 5251325,
+      "content": "老师讲的十分精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999799,
+      "positive_prob": 0.99991,
+      "negative_prob": 9.01958e-05
+    },
+    {
+      "comment_id": 5218352,
+      "content": "讲解细致，收获很多",
+      "sentiment_value": 2,
+      "confidence": 0.999488,
+      "positive_prob": 0.99977,
+      "negative_prob": 0.000230557
+    },
+    {
+      "comment_id": 5219310,
+      "content": "课程内容丰富，章节布置合理",
+      "sentiment_value": 2,
+      "confidence": 0.999482,
+      "positive_prob": 0.999767,
+      "negative_prob": 0.000233125
+    },
+    {
+      "comment_id": 5198795,
+      "content": "学习是一种乐趣",
+      "sentiment_value": 2,
+      "confidence": 0.997752,
+      "positive_prob": 0.998989,
+      "negative_prob": 0.00101139
+    },
+    {
+      "comment_id": 5186304,
+      "content": "充分了解了先秦各派思想家的哲学思想",
+      "sentiment_value": 2,
+      "confidence": 0.936379,
+      "positive_prob": 0.971371,
+      "negative_prob": 0.0286294
+    },
+    {
+      "comment_id": 5171853,
+      "content": "课程内容丰富系统，授课方式贴近课堂，通过学习我收获了很多知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.88908e-05
+    },
+    {
+      "comment_id": 5097467,
+      "content": "深入浅出，通俗易懂，值得拥有！",
+      "sentiment_value": 2,
+      "confidence": 0.999865,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.08393e-05
+    },
+    {
+      "comment_id": 5021022,
+      "content": "免费的课程吗？这个",
+      "sentiment_value": 1,
+      "confidence": 0.216832,
+      "positive_prob": 0.539158,
+      "negative_prob": 0.460842
+    },
+    {
+      "comment_id": 4992309,
+      "content": "坏了，停不下来了",
+      "sentiment_value": 2,
+      "confidence": 0.503451,
+      "positive_prob": 0.776553,
+      "negative_prob": 0.223447
+    },
+    {
+      "comment_id": 4996262,
+      "content": "提交不了作业",
+      "sentiment_value": 0,
+      "confidence": 0.919538,
+      "positive_prob": 0.0362079,
+      "negative_prob": 0.963792
+    },
+    {
+      "comment_id": 4988323,
+      "content": "收获很大，了解历史文化，增长历史知识。",
+      "sentiment_value": 2,
+      "confidence": 0.991685,
+      "positive_prob": 0.996258,
+      "negative_prob": 0.00374165
+    },
+    {
+      "comment_id": 4901222,
+      "content": "老师学时丰富，但是讲课的能力实在让人怀疑，对着ppt一字不拉的读，完全提不起兴趣去听啊",
+      "sentiment_value": 0,
+      "confidence": 0.998384,
+      "positive_prob": 0.000727008,
+      "negative_prob": 0.999273
+    },
+    {
+      "comment_id": 4652929,
+      "content": "课程录制的音质和质量应做进一步提高",
+      "sentiment_value": 2,
+      "confidence": 0.656485,
+      "positive_prob": 0.845418,
+      "negative_prob": 0.154582
+    },
+    {
+      "comment_id": 4587956,
+      "content": "特别好，希望能尽快上线后续年代的课程。这样的课程在二十几岁时上和四十几岁时上，学员能感悟到的内容会有很大不同吧。",
+      "sentiment_value": 2,
+      "confidence": 0.999778,
+      "positive_prob": 0.9999,
+      "negative_prob": 0.000100043
+    },
+    {
+      "comment_id": 4577083,
+      "content": "《吕氏春秋》讲的好！",
+      "sentiment_value": 2,
+      "confidence": 0.998227,
+      "positive_prob": 0.999202,
+      "negative_prob": 0.000797728
+    },
+    {
+      "comment_id": 4559429,
+      "content": "所有大学生都该上的课",
+      "sentiment_value": 2,
+      "confidence": 0.694517,
+      "positive_prob": 0.862533,
+      "negative_prob": 0.137467
+    },
+    {
+      "comment_id": 4369379,
+      "content": "非常有系统性！希望能按照这种模式将整个《中国哲学史》讲完！谢谢",
+      "sentiment_value": 2,
+      "confidence": 0.998168,
+      "positive_prob": 0.999175,
+      "negative_prob": 0.000824532
+    },
+    {
+      "comment_id": 4360498,
+      "content": "第二次听了，李教授讲得太好，后面几部不知何时能听到，期盼！",
+      "sentiment_value": 2,
+      "confidence": 0.999275,
+      "positive_prob": 0.999674,
+      "negative_prob": 0.000326505
+    },
+    {
+      "comment_id": 4353408,
+      "content": "老师上的好，学习了很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.03946e-05
+    },
+    {
+      "comment_id": 4341886,
+      "content": "老师讲的很不错。",
+      "sentiment_value": 2,
+      "confidence": 0.998085,
+      "positive_prob": 0.999138,
+      "negative_prob": 0.000861485
+    },
+    {
+      "comment_id": 4341589,
+      "content": "来晚了凑不足学分怎么办？",
+      "sentiment_value": 0,
+      "confidence": 0.610436,
+      "positive_prob": 0.175304,
+      "negative_prob": 0.824696
+    },
+    {
+      "comment_id": 4328786,
+      "content": "良心之作！层次分明，条理清晰，内容丰富，解说详细，十分有趣。期待后续的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999821,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.03772e-05
+    },
+    {
+      "comment_id": 4078469,
+      "content": "跟老师学了几个学期，每一次都有新的感悟！",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.30405e-05
+    },
+    {
+      "comment_id": 3966777,
+      "content": "老师讲的很详细，很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999974,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.15059e-05
+    },
+    {
+      "comment_id": 3936592,
+      "content": "获益匪浅啊",
+      "sentiment_value": 2,
+      "confidence": 0.934949,
+      "positive_prob": 0.970727,
+      "negative_prob": 0.0292727
+    },
+    {
+      "comment_id": 3928490,
+      "content": "学习得很开心",
+      "sentiment_value": 2,
+      "confidence": 0.999936,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.87543e-05
+    },
+    {
+      "comment_id": 3914031,
+      "content": "课程的深度非常让人惊喜，作业有难度却又十分具有启发性。",
+      "sentiment_value": 2,
+      "confidence": 0.998408,
+      "positive_prob": 0.999283,
+      "negative_prob": 0.000716556
+    },
+    {
+      "comment_id": 3915676,
+      "content": "非常受教了！",
+      "sentiment_value": 2,
+      "confidence": 0.980866,
+      "positive_prob": 0.99139,
+      "negative_prob": 0.00861054
+    },
+    {
+      "comment_id": 3915653,
+      "content": "了解了哲学的发展，以及宗教，历史，文化的大致发展脉络。课程讲解非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999242,
+      "positive_prob": 0.999659,
+      "negative_prob": 0.000341056
+    },
+    {
+      "comment_id": 3916561,
+      "content": "整体还是非常不错的",
+      "sentiment_value": 2,
+      "confidence": 0.998689,
+      "positive_prob": 0.99941,
+      "negative_prob": 0.000589752
+    },
+    {
+      "comment_id": 3884362,
+      "content": "讲得很好！！但是，慕课上为什么没有再开讲先秦之后的后续课程呢？",
+      "sentiment_value": 2,
+      "confidence": 0.79316,
+      "positive_prob": 0.906922,
+      "negative_prob": 0.0930778
+    },
+    {
+      "comment_id": 3866501,
+      "content": "酷酷的老师\n",
+      "sentiment_value": 2,
+      "confidence": 0.999961,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.7498e-05
+    },
+    {
+      "comment_id": 3866467,
+      "content": "课程安排合理，讲课思路清晰，收益颇丰",
+      "sentiment_value": 2,
+      "confidence": 0.99878,
+      "positive_prob": 0.999451,
+      "negative_prob": 0.000549073
+    },
+    {
+      "comment_id": 3855206,
+      "content": "老师讲的这个课，听起来通透、吸引人。",
+      "sentiment_value": 2,
+      "confidence": 0.998841,
+      "positive_prob": 0.999479,
+      "negative_prob": 0.000521501
+    },
+    {
+      "comment_id": 3846935,
+      "content": "老师挺严谨的，以前没有听完很可惜，重新开始",
+      "sentiment_value": 2,
+      "confidence": 0.998701,
+      "positive_prob": 0.999415,
+      "negative_prob": 0.000584548
+    },
+    {
+      "comment_id": 3802795,
+      "content": "谢谢老师!备课的特别认真!讲得非常好!",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.27424e-05
+    },
+    {
+      "comment_id": 3787875,
+      "content": "我能有幸听到这样的课真是太幸福了，准备一直听下去。",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.49949e-05
+    },
+    {
+      "comment_id": 3703894,
+      "content": "老师讲的很棒啊！",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.01659e-05
+    },
+    {
+      "comment_id": 3662224,
+      "content": "要是音质稍微好一点，或者有字幕就更好了",
+      "sentiment_value": 0,
+      "confidence": 0.722149,
+      "positive_prob": 0.125033,
+      "negative_prob": 0.874967
+    },
+    {
+      "comment_id": 3640307,
+      "content": "无呜呜呜呜\n",
+      "sentiment_value": 0,
+      "confidence": 0.800758,
+      "positive_prob": 0.089659,
+      "negative_prob": 0.910341
+    },
+    {
+      "comment_id": 3625074,
+      "content": "老师讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999807,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.68609e-05
+    },
+    {
+      "comment_id": 3609870,
+      "content": "非常好！！！！！！！！！！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999486,
+      "positive_prob": 0.999769,
+      "negative_prob": 0.000231455
+    },
+    {
+      "comment_id": 3572311,
+      "content": "挺好的没毛病，很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.996764,
+      "positive_prob": 0.998544,
+      "negative_prob": 0.00145611
+    },
+    {
+      "comment_id": 3521690,
+      "content": "非常有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999609,
+      "positive_prob": 0.999824,
+      "negative_prob": 0.000176184
+    },
+    {
+      "comment_id": 3484915,
+      "content": "学习到了很多中国悠久的哲学思想，很值得思考",
+      "sentiment_value": 2,
+      "confidence": 0.996677,
+      "positive_prob": 0.998504,
+      "negative_prob": 0.00149552
+    },
+    {
+      "comment_id": 3469589,
+      "content": "很喜欢老师的讲述，并且课件做得很好也能下载复习。希望早日开通先秦以后的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.33395e-05
+    },
+    {
+      "comment_id": 3453708,
+      "content": "视频还不错",
+      "sentiment_value": 2,
+      "confidence": 0.998249,
+      "positive_prob": 0.999212,
+      "negative_prob": 0.000788047
+    },
+    {
+      "comment_id": 3437685,
+      "content": "课程非常好，使我对中国哲学产生了浓厚 的兴趣",
+      "sentiment_value": 2,
+      "confidence": 0.999893,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.83379e-05
+    },
+    {
+      "comment_id": 3433690,
+      "content": "老师的讲解都很清晰，课程设置也很合理。就是视频偶尔打不开。",
+      "sentiment_value": 2,
+      "confidence": 0.9997,
+      "positive_prob": 0.999865,
+      "negative_prob": 0.000135054
+    },
+    {
+      "comment_id": 3435280,
+      "content": "能看到其他学校同学的讨论和发言，思想的碰撞更加激烈，思维更加开阔，跳出定向思维，了解了很多新的思想方法和知识。",
+      "sentiment_value": 2,
+      "confidence": 0.998158,
+      "positive_prob": 0.999171,
+      "negative_prob": 0.000828716
+    },
+    {
+      "comment_id": 3378621,
+      "content": "可以做的更好",
+      "sentiment_value": 2,
+      "confidence": 0.960942,
+      "positive_prob": 0.982424,
+      "negative_prob": 0.0175761
+    },
+    {
+      "comment_id": 3367594,
+      "content": "老师讲的很好，形象生动，富有趣味",
+      "sentiment_value": 2,
+      "confidence": 0.999554,
+      "positive_prob": 0.999799,
+      "negative_prob": 0.00020063
+    },
+    {
+      "comment_id": 3369486,
+      "content": "这样的方式能让我一步一步去完成，也能听的进去但还是怀念学校上课，挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.998193,
+      "positive_prob": 0.999187,
+      "negative_prob": 0.000813011
+    },
+    {
+      "comment_id": 3354063,
+      "content": "学到了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.886265,
+      "positive_prob": 0.948819,
+      "negative_prob": 0.0511808
+    },
+    {
+      "comment_id": 3339789,
+      "content": "很好太好了",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.99071e-05
+    },
+    {
+      "comment_id": 3331248,
+      "content": "非常好的啊",
+      "sentiment_value": 2,
+      "confidence": 0.999723,
+      "positive_prob": 0.999875,
+      "negative_prob": 0.00012478
+    },
+    {
+      "comment_id": 3308025,
+      "content": "有很大进步",
+      "sentiment_value": 2,
+      "confidence": 0.975416,
+      "positive_prob": 0.988937,
+      "negative_prob": 0.0110628
+    },
+    {
+      "comment_id": 3308755,
+      "content": "哲学是祖国的财富",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.40392e-05
+    },
+    {
+      "comment_id": 3310683,
+      "content": "组织结构很严谨",
+      "sentiment_value": 2,
+      "confidence": 0.993318,
+      "positive_prob": 0.996993,
+      "negative_prob": 0.00300676
+    },
+    {
+      "comment_id": 3304462,
+      "content": "资源很好，视频清晰，感觉很受用，会继续好好听听！",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.77332e-06
+    },
+    {
+      "comment_id": 3243965,
+      "content": "很不错，本来是抱着了解的心态来学习，结果发现非常好。",
+      "sentiment_value": 2,
+      "confidence": 0.999536,
+      "positive_prob": 0.999791,
+      "negative_prob": 0.000208974
+    },
+    {
+      "comment_id": 3245506,
+      "content": "感觉都不错",
+      "sentiment_value": 2,
+      "confidence": 0.998968,
+      "positive_prob": 0.999536,
+      "negative_prob": 0.000464309
+    },
+    {
+      "comment_id": 3185721,
+      "content": "非常喜欢这种学习模式",
+      "sentiment_value": 2,
+      "confidence": 0.999977,
+      "positive_prob": 0.99999,
+      "negative_prob": 1.01388e-05
+    },
+    {
+      "comment_id": 3179841,
+      "content": "李老师授课逻辑清晰，各种古今文本、案例便于理解。",
+      "sentiment_value": 2,
+      "confidence": 0.999361,
+      "positive_prob": 0.999712,
+      "negative_prob": 0.000287512
+    },
+    {
+      "comment_id": 3161570,
+      "content": "很好的课程，强力推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.21563e-06
+    },
+    {
+      "comment_id": 3150719,
+      "content": "课程非常好，受益终身",
+      "sentiment_value": 2,
+      "confidence": 0.999852,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.64915e-05
+    },
+    {
+      "comment_id": 3159291,
+      "content": "可，有益处的",
+      "sentiment_value": 2,
+      "confidence": 0.931088,
+      "positive_prob": 0.96899,
+      "negative_prob": 0.0310102
+    },
+    {
+      "comment_id": 3144373,
+      "content": "设置很合理",
+      "sentiment_value": 2,
+      "confidence": 0.999798,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.09576e-05
+    },
+    {
+      "comment_id": 3110069,
+      "content": "不好。。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.998377,
+      "positive_prob": 0.000730358,
+      "negative_prob": 0.99927
+    },
+    {
+      "comment_id": 3044521,
+      "content": "内容广博，受益匪浅。值得多次回听",
+      "sentiment_value": 2,
+      "confidence": 0.999844,
+      "positive_prob": 0.99993,
+      "negative_prob": 7.02175e-05
+    },
+    {
+      "comment_id": 3041246,
+      "content": "非常好的课程。求更新。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999252,
+      "positive_prob": 0.999664,
+      "negative_prob": 0.000336396
+    },
+    {
+      "comment_id": 3027736,
+      "content": "课程精炼！",
+      "sentiment_value": 2,
+      "confidence": 0.995501,
+      "positive_prob": 0.997975,
+      "negative_prob": 0.00202464
+    },
+    {
+      "comment_id": 2991681,
+      "content": "讲解很透彻",
+      "sentiment_value": 2,
+      "confidence": 0.997594,
+      "positive_prob": 0.998917,
+      "negative_prob": 0.00108265
+    },
+    {
+      "comment_id": 2974243,
+      "content": "帮助我进一步学习中国哲学史，非常感谢",
+      "sentiment_value": 2,
+      "confidence": 0.999713,
+      "positive_prob": 0.999871,
+      "negative_prob": 0.000129283
+    },
+    {
+      "comment_id": 2964697,
+      "content": "老师讲的很好，喜欢。",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.37209e-05
+    },
+    {
+      "comment_id": 2916812,
+      "content": "其余课程在爱课程上有，搜中国哲学史就有了。课程组织地很合理，比书上的内容讲的要详细很多。每讲一个部分都会把其他部分内容串联起来，做对比。哲学历史就变得更鲜活更立体。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999669,
+      "positive_prob": 0.999851,
+      "negative_prob": 0.000148845
+    },
+    {
+      "comment_id": 2794205,
+      "content": "老师讲的太好了",
+      "sentiment_value": 2,
+      "confidence": 0.999773,
+      "positive_prob": 0.999898,
+      "negative_prob": 0.000102291
+    },
+    {
+      "comment_id": 2715232,
+      "content": "全面、丰富、略有枯燥",
+      "sentiment_value": 2,
+      "confidence": 0.975561,
+      "positive_prob": 0.989002,
+      "negative_prob": 0.0109976
+    },
+    {
+      "comment_id": 2654755,
+      "content": "什么时候出后面的部分？很期待！",
+      "sentiment_value": 2,
+      "confidence": 0.84433,
+      "positive_prob": 0.929949,
+      "negative_prob": 0.0700514
+    },
+    {
+      "comment_id": 2621699,
+      "content": "觉得内容很有系统性，喜欢这个课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999523,
+      "positive_prob": 0.999785,
+      "negative_prob": 0.000214767
+    },
+    {
+      "comment_id": 2613239,
+      "content": "《孟子》精华分享：\n01 “夫道一而已矣！”\n04 “人之有道也；饱食暖衣，逸居而无教，则近于禽兽；圣人有忧之，使契为司徒，教以人伦：父子有亲，君臣有义，夫妇有别，长幼有序，朋友有信。放勋曰：『劳之来之，匡之直之，辅之翼之，使自得之，又从而振德之。』…分人以财谓之惠，教人以善，谓之忠，为天下得人者谓之仁。是故，以天下与人易，为天下得人难。”\n04 “夫物之不齐，物之情也。”\n\n欢迎大家加入学习社群，互相鼓励阅读好习惯，用成长重启2020庚子年\n\n995572468\n一起学习，相伴成长：）",
+      "sentiment_value": 2,
+      "confidence": 0.993556,
+      "positive_prob": 0.9971,
+      "negative_prob": 0.00289964
+    },
+    {
+      "comment_id": 2609868,
+      "content": "李教授的讲授太精彩了",
+      "sentiment_value": 2,
+      "confidence": 0.984868,
+      "positive_prob": 0.993191,
+      "negative_prob": 0.00680943
+    },
+    {
+      "comment_id": 2608851,
+      "content": "很棒！\n受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.25086e-05
+    },
+    {
+      "comment_id": 2604642,
+      "content": "古人的智慧，值得认真拜读！",
+      "sentiment_value": 2,
+      "confidence": 0.999874,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.66515e-05
+    },
+    {
+      "comment_id": 2593301,
+      "content": "学习中国先秦哲学史，是认识了解中国哲学发展的基础;是强化中国人内生思维的肯定；是抵制部分西方学者否认中国哲学的回应。",
+      "sentiment_value": 2,
+      "confidence": 0.235319,
+      "positive_prob": 0.655893,
+      "negative_prob": 0.344107
+    },
+    {
+      "comment_id": 2587523,
+      "content": "老师讲授的知识点非常成体系，对我帮助很大。",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.50793e-05
+    },
+    {
+      "comment_id": 2592263,
+      "content": "PPT内容梳理的简明清晰，老师课讲得也很好！",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.1728e-05
+    },
+    {
+      "comment_id": 2572299,
+      "content": "老师水平真是高啊！受教了！",
+      "sentiment_value": 2,
+      "confidence": 0.925547,
+      "positive_prob": 0.966496,
+      "negative_prob": 0.0335037
+    },
+    {
+      "comment_id": 2561643,
+      "content": "讲的透彻，尤其是墨家，首次听到这么精辟！",
+      "sentiment_value": 2,
+      "confidence": 0.996644,
+      "positive_prob": 0.99849,
+      "negative_prob": 0.00151007
+    },
+    {
+      "comment_id": 2499179,
+      "content": "感觉很不错，增长知识",
+      "sentiment_value": 2,
+      "confidence": 0.999759,
+      "positive_prob": 0.999892,
+      "negative_prob": 0.000108337
+    },
+    {
+      "comment_id": 2435800,
+      "content": "谢谢，谢谢，谢谢。",
+      "sentiment_value": 2,
+      "confidence": 0.998314,
+      "positive_prob": 0.999241,
+      "negative_prob": 0.000758836
+    },
+    {
+      "comment_id": 2317583,
+      "content": "让我对先秦儒家、墨家、老子哲学有了更深一步的认识",
+      "sentiment_value": 2,
+      "confidence": 0.989417,
+      "positive_prob": 0.995238,
+      "negative_prob": 0.00476221
+    },
+    {
+      "comment_id": 2288790,
+      "content": "讲的非常好，这是我在慕课上听到最好的课。",
+      "sentiment_value": 2,
+      "confidence": 0.999704,
+      "positive_prob": 0.999867,
+      "negative_prob": 0.000132987
+    },
+    {
+      "comment_id": 2238750,
+      "content": "了解了很多中国古代的哲学思想",
+      "sentiment_value": 2,
+      "confidence": 0.978664,
+      "positive_prob": 0.990399,
+      "negative_prob": 0.00960133
+    },
+    {
+      "comment_id": 2172907,
+      "content": "不错 就是就深入课程较少",
+      "sentiment_value": 2,
+      "confidence": 0.993141,
+      "positive_prob": 0.996913,
+      "negative_prob": 0.00308656
+    },
+    {
+      "comment_id": 2169149,
+      "content": "对于中国哲学有了一定的了解",
+      "sentiment_value": 2,
+      "confidence": 0.961174,
+      "positive_prob": 0.982528,
+      "negative_prob": 0.0174717
+    },
+    {
+      "comment_id": 2170744,
+      "content": "老师说的挺好的，只是讲先秦的篇幅可以长一点，另外秦平老师那个视频声音不够清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.88663,
+      "positive_prob": 0.948983,
+      "negative_prob": 0.0510166
+    },
+    {
+      "comment_id": 2157816,
+      "content": "老师讲的好，中国慕课办的好，希望越来越多的优秀教师的加入，对学生来讲是太好的资源了，相见恨晚的感觉！",
+      "sentiment_value": 2,
+      "confidence": 0.999655,
+      "positive_prob": 0.999845,
+      "negative_prob": 0.000155021
+    },
+    {
+      "comment_id": 2156308,
+      "content": "课程很好，得到了很大的补充，谢谢能够提供这样的平台。",
+      "sentiment_value": 2,
+      "confidence": 0.999049,
+      "positive_prob": 0.999572,
+      "negative_prob": 0.000428062
+    },
+    {
+      "comment_id": 2153818,
+      "content": "知识点很多，老师讲的很好，有理有据的，准备充分。",
+      "sentiment_value": 2,
+      "confidence": 0.999643,
+      "positive_prob": 0.99984,
+      "negative_prob": 0.000160431
+    },
+    {
+      "comment_id": 2153614,
+      "content": "good.",
+      "sentiment_value": 2,
+      "confidence": 0.998038,
+      "positive_prob": 0.999117,
+      "negative_prob": 0.000883001
+    },
+    {
+      "comment_id": 2152202,
+      "content": "老师讲的非常精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999937,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.80909e-05
+    },
+    {
+      "comment_id": 2149497,
+      "content": "tmd，讲的好，例子举得好，没有干瘪瘪的内容全是干货，可惜自身时间有限，只能慢慢学习。强烈推荐。",
+      "sentiment_value": 2,
+      "confidence": 0.877427,
+      "positive_prob": 0.944842,
+      "negative_prob": 0.0551579
+    },
+    {
+      "comment_id": 2149111,
+      "content": "和学校上课的感觉很像！",
+      "sentiment_value": 2,
+      "confidence": 0.997281,
+      "positive_prob": 0.998776,
+      "negative_prob": 0.00122376
+    },
+    {
+      "comment_id": 2148285,
+      "content": "非常好啊！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999745,
+      "positive_prob": 0.999885,
+      "negative_prob": 0.000114734
+    },
+    {
+      "comment_id": 2143330,
+      "content": "老师讲课内容干货满满",
+      "sentiment_value": 2,
+      "confidence": 0.998879,
+      "positive_prob": 0.999496,
+      "negative_prob": 0.00050436
+    },
+    {
+      "comment_id": 2142676,
+      "content": "课件很棒，老师讲的非常震撼！",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.31048e-06
+    },
+    {
+      "comment_id": 2125431,
+      "content": "课程精彩，受益很多。",
+      "sentiment_value": 2,
+      "confidence": 0.998013,
+      "positive_prob": 0.999106,
+      "negative_prob": 0.000894325
+    },
+    {
+      "comment_id": 2122470,
+      "content": "课程规划特别好，有体系、有深度，认真负责。",
+      "sentiment_value": 2,
+      "confidence": 0.999335,
+      "positive_prob": 0.999701,
+      "negative_prob": 0.000299457
+    },
+    {
+      "comment_id": 2114083,
+      "content": "了解，开拓",
+      "sentiment_value": 2,
+      "confidence": 0.989058,
+      "positive_prob": 0.995076,
+      "negative_prob": 0.00492408
+    },
+    {
+      "comment_id": 2111066,
+      "content": "很收益，学习了。",
+      "sentiment_value": 2,
+      "confidence": 0.993139,
+      "positive_prob": 0.996913,
+      "negative_prob": 0.00308745
+    },
+    {
+      "comment_id": 2098733,
+      "content": "老师讲课专业，敬业，有深度，非常好的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.30291e-06
+    },
+    {
+      "comment_id": 2090655,
+      "content": "老师讲的很好，希望老师能把先秦之后的也开课。想继续上老师的课。",
+      "sentiment_value": 2,
+      "confidence": 0.999881,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.34665e-05
+    },
+    {
+      "comment_id": 2084420,
+      "content": "提纲掣领，很清楚的讲述了中国哲学的由来",
+      "sentiment_value": 2,
+      "confidence": 0.983249,
+      "positive_prob": 0.992462,
+      "negative_prob": 0.00753774
+    },
+    {
+      "comment_id": 2023286,
+      "content": "巨喜欢这门课，巨喜欢讲课的老师",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.54918e-06
+    },
+    {
+      "comment_id": 2022009,
+      "content": "这门课很是喜欢，开始我学习中国哲学之旅，点赞老师严谨的治学态度！",
+      "sentiment_value": 2,
+      "confidence": 0.999875,
+      "positive_prob": 0.999944,
+      "negative_prob": 5.62332e-05
+    },
+    {
+      "comment_id": 2004421,
+      "content": "太喜欢老师啦！",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.50537e-05
+    },
+    {
+      "comment_id": 1983950,
+      "content": "讲的很好！很精辟！受益匪浅---------- \n不读易经，不读老子，不读孔子，就是不懂中国文化的精髓-------- \n庄文如海，孟文如潮，后代文学造诣，代代稍稍逊色------- \n做人应该：学富五车，满腹经纶。引经据典，拥有通天纬地之才，博古通今之学，才能应对这个变化的时代。\n古人修内，今人修外！我们应该拥有正确的价值观，活到老，学到老！",
+      "sentiment_value": 2,
+      "confidence": 0.99941,
+      "positive_prob": 0.999734,
+      "negative_prob": 0.0002656
+    },
+    {
+      "comment_id": 1960015,
+      "content": "老师辛苦了，简明扼要的说明中国哲学史先秦部分的发展历程。本人没有坚持学，惭愧惭愧。",
+      "sentiment_value": 2,
+      "confidence": 0.930989,
+      "positive_prob": 0.968945,
+      "negative_prob": 0.031055
+    },
+    {
+      "comment_id": 1917177,
+      "content": "维武教授的课程解决了我的许多困惑，愿做先生的弟子啊",
+      "sentiment_value": 2,
+      "confidence": 0.999391,
+      "positive_prob": 0.999726,
+      "negative_prob": 0.00027421
+    },
+    {
+      "comment_id": 1904870,
+      "content": "内容丰富又精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999819,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.12929e-05
+    },
+    {
+      "comment_id": 1896033,
+      "content": "老师讲课很认真负责，从神态还是风格都是我喜欢的类型，会持续关注这门MOOC课程，也希望老师可以讲一些哲学小故事给我们听",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.19367e-06
+    },
+    {
+      "comment_id": 1879700,
+      "content": "好听。系统的了解中国哲学起源，特别是先秦哲学。从学习强国追到了这里。",
+      "sentiment_value": 2,
+      "confidence": 0.999815,
+      "positive_prob": 0.999917,
+      "negative_prob": 8.30536e-05
+    },
+    {
+      "comment_id": 1874555,
+      "content": "老师讲得很好！哈哈，普通话有字幕不影响学习，内容全是干货。我原来在学习强国上追听了一段时间，可惜近期强国上下架了，于是追到大学慕课这个平台上来了。",
+      "sentiment_value": 2,
+      "confidence": 0.999882,
+      "positive_prob": 0.999947,
+      "negative_prob": 5.32628e-05
+    },
+    {
+      "comment_id": 1815474,
+      "content": "good！",
+      "sentiment_value": 2,
+      "confidence": 0.999712,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.00012973
+    },
+    {
+      "comment_id": 1807094,
+      "content": "      强烈推荐！李维武教授讲的这门课太好了，满满的全是干货，首先老师把先秦时期主要的哲学流派及其代表人物各自分成小节介绍，使人对先秦哲学有了一个大概的把握，再把他们的哲学主张、思想观点从本体论、宇宙论、人性论、人生哲学、政治哲学等几方面加以分门别类的详细介绍，使人对诸子百家的思想有了深入细致的了解，同时对先秦时期哲学思想的发展演变也有了清晰的脉络。\n      李教授学识渊博，讲起课来一字一顿，亲切儒雅，使人如沐春风，课件的内容简直就是一本小书，十分期待本课程的后续系列！最后想说一句李老师及本课程的其他几位老师你们辛苦了，谢谢你们的付出！愿老师们身体健康，万事如意！",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.62227e-06
+    },
+    {
+      "comment_id": 1801336,
+      "content": "学自己感兴趣的课程，去自己 想去的大学，选自己喜欢的老师，成为自己愿成为的人",
+      "sentiment_value": 2,
+      "confidence": 0.999812,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.46599e-05
+    },
+    {
+      "comment_id": 1783685,
+      "content": "李老师讲的特别好啊 明年考研先看一个打打基础 加油！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.38781e-05
+    },
+    {
+      "comment_id": 1692892,
+      "content": "锻炼了学生的自主学习能力，更加开拓了学生的视野和兴趣爱好",
+      "sentiment_value": 2,
+      "confidence": 0.975436,
+      "positive_prob": 0.988946,
+      "negative_prob": 0.0110539
+    },
+    {
+      "comment_id": 1691878,
+      "content": "与哲学家的思维碰撞",
+      "sentiment_value": 2,
+      "confidence": 0.977007,
+      "positive_prob": 0.989653,
+      "negative_prob": 0.0103467
+    },
+    {
+      "comment_id": 1672904,
+      "content": "后面三个部分老师们还会继续出课程么",
+      "sentiment_value": 2,
+      "confidence": 0.573975,
+      "positive_prob": 0.808289,
+      "negative_prob": 0.191711
+    },
+    {
+      "comment_id": 1664964,
+      "content": "网站提供的课程非常好，对我的帮助非常大。",
+      "sentiment_value": 2,
+      "confidence": 0.99823,
+      "positive_prob": 0.999203,
+      "negative_prob": 0.000796532
+    },
+    {
+      "comment_id": 1631911,
+      "content": "老师讲课认真，对于先秦思想有了更多认识",
+      "sentiment_value": 2,
+      "confidence": 0.999921,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.54547e-05
+    },
+    {
+      "comment_id": 1623813,
+      "content": "深入淺出，要點薈萃，關鍵是有意境",
+      "sentiment_value": 2,
+      "confidence": 0.980897,
+      "positive_prob": 0.991404,
+      "negative_prob": 0.0085963
+    },
+    {
+      "comment_id": 435231,
+      "content": "讲的很详细，信息量很大",
+      "sentiment_value": 2,
+      "confidence": 0.999637,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000163364
+    },
+    {
+      "comment_id": 367782,
+      "content": "强烈推荐，收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.14223e-05
+    },
+    {
+      "comment_id": 369166,
+      "content": "挺好的喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.99958,
+      "positive_prob": 0.999811,
+      "negative_prob": 0.000188853
+    },
+    {
+      "comment_id": 369101,
+      "content": "还是很不错的一个课程",
+      "sentiment_value": 2,
+      "confidence": 0.998036,
+      "positive_prob": 0.999116,
+      "negative_prob": 0.000883771
+    },
+    {
+      "comment_id": 347747,
+      "content": "原来听先秦文化这么有意思，老师讲的特好 喜欢重复重复听",
+      "sentiment_value": 2,
+      "confidence": 0.999754,
+      "positive_prob": 0.999889,
+      "negative_prob": 0.000110836
+    },
+    {
+      "comment_id": 345791,
+      "content": "课程有趣而易懂，老师讲解深入浅出，丰富了我的哲学知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.00011945
+    },
+    {
+      "comment_id": 343506,
+      "content": "讲的很清晰，能听得懂",
+      "sentiment_value": 2,
+      "confidence": 0.999863,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.16542e-05
+    },
+    {
+      "comment_id": 343403,
+      "content": "可以和同学讨论提问，很有助于自己的提高",
+      "sentiment_value": 2,
+      "confidence": 0.979149,
+      "positive_prob": 0.990617,
+      "negative_prob": 0.00938305
+    },
+    {
+      "comment_id": 342284,
+      "content": "老师博学多才",
+      "sentiment_value": 2,
+      "confidence": 0.999112,
+      "positive_prob": 0.9996,
+      "negative_prob": 0.000399689
+    },
+    {
+      "comment_id": 336952,
+      "content": "学习到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.998838,
+      "positive_prob": 0.999477,
+      "negative_prob": 0.000522843
+    },
+    {
+      "comment_id": 338410,
+      "content": "妙不可言啊",
+      "sentiment_value": 2,
+      "confidence": 0.977671,
+      "positive_prob": 0.989952,
+      "negative_prob": 0.0100478
+    },
+    {
+      "comment_id": 327869,
+      "content": "不错，很不错",
+      "sentiment_value": 2,
+      "confidence": 0.998711,
+      "positive_prob": 0.99942,
+      "negative_prob": 0.000580102
+    },
+    {
+      "comment_id": 321357,
+      "content": "很有趣，推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999925,
+      "positive_prob": 0.999966,
+      "negative_prob": 3.37319e-05
+    },
+    {
+      "comment_id": 319058,
+      "content": "使自己对中国先秦诸子之说有了进一步理解。",
+      "sentiment_value": 1,
+      "confidence": 0.732761,
+      "positive_prob": 0.486638,
+      "negative_prob": 0.513362
+    },
+    {
+      "comment_id": 315425,
+      "content": "可以了解到祖先的哲学思想与智慧，开拓眼界，增长见识，值得一选",
+      "sentiment_value": 2,
+      "confidence": 0.999854,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.58096e-05
+    },
+    {
+      "comment_id": 314453,
+      "content": "这个课很有趣，老师讲的很好，课外补充的视频很好玩",
+      "sentiment_value": 2,
+      "confidence": 0.999974,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.17196e-05
+    },
+    {
+      "comment_id": 314422,
+      "content": "喜爱哲学，增加了我的知识，随时随地能学",
+      "sentiment_value": 2,
+      "confidence": 0.999959,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.85667e-05
+    },
+    {
+      "comment_id": 312126,
+      "content": "还不错啊感觉",
+      "sentiment_value": 2,
+      "confidence": 0.990086,
+      "positive_prob": 0.995539,
+      "negative_prob": 0.00446124
+    },
+    {
+      "comment_id": 305217,
+      "content": "课程简明易懂，但课后有些问题对于非专业学生来说有些吃力",
+      "sentiment_value": 2,
+      "confidence": 0.0334391,
+      "positive_prob": 0.565048,
+      "negative_prob": 0.434952
+    },
+    {
+      "comment_id": 303918,
+      "content": "有趣生动，教育意义显著",
+      "sentiment_value": 2,
+      "confidence": 0.999262,
+      "positive_prob": 0.999668,
+      "negative_prob": 0.000332039
+    },
+    {
+      "comment_id": 303784,
+      "content": "老师讲得很好",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.58294e-05
+    },
+    {
+      "comment_id": 301171,
+      "content": "感觉还不错 \n",
+      "sentiment_value": 2,
+      "confidence": 0.991481,
+      "positive_prob": 0.996166,
+      "negative_prob": 0.00383358
+    },
+    {
+      "comment_id": 299832,
+      "content": "课程非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999805,
+      "positive_prob": 0.999912,
+      "negative_prob": 8.76999e-05
+    },
+    {
+      "comment_id": 116538,
+      "content": "好好哈好哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.999782,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.80292e-05
+    },
+    {
+      "comment_id": 265805,
+      "content": "老师讲课条理清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999533,
+      "positive_prob": 0.99979,
+      "negative_prob": 0.00021011
+    },
+    {
+      "comment_id": 261603,
+      "content": "我很喜欢这么课程，希望能学到后续部分",
+      "sentiment_value": 2,
+      "confidence": 0.999973,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.20559e-05
+    },
+    {
+      "comment_id": 260261,
+      "content": "内容逻辑性很强，思路很清晰。但授课方式有待改进。",
+      "sentiment_value": 2,
+      "confidence": 0.861781,
+      "positive_prob": 0.937801,
+      "negative_prob": 0.0621987
+    },
+    {
+      "comment_id": 257047,
+      "content": "讲者有激情，条理清晰，听者收获大！",
+      "sentiment_value": 2,
+      "confidence": 0.998855,
+      "positive_prob": 0.999485,
+      "negative_prob": 0.00051521
+    },
+    {
+      "comment_id": 249966,
+      "content": "基本知道先秦的各家发展，如何演变的。",
+      "sentiment_value": 0,
+      "confidence": 0.101354,
+      "positive_prob": 0.404391,
+      "negative_prob": 0.595609
+    },
+    {
+      "comment_id": 241829,
+      "content": "内容丰富，深入浅出，旁征博引，条理清晰，深受启蒙。",
+      "sentiment_value": 2,
+      "confidence": 0.999881,
+      "positive_prob": 0.999947,
+      "negative_prob": 5.33103e-05
+    },
+    {
+      "comment_id": 235451,
+      "content": "学习时间自由灵活，学习方式新颖独特，令人耳目一新，以后会坚持使用这种学习方式。",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.2576e-05
+    },
+    {
+      "comment_id": 225492,
+      "content": "good 好",
+      "sentiment_value": 2,
+      "confidence": 0.99969,
+      "positive_prob": 0.99986,
+      "negative_prob": 0.000139523
+    },
+    {
+      "comment_id": 216496,
+      "content": "内容不错，但是前期有点偏中国思想为砖，西方马克思为骨的意思，在核心骨架上用啦太多西方哲学的概念，后面就回归我国的思想，一直期待一种，中国思想能够很好的解释西方的能力，而不是被人解释的感觉。",
+      "sentiment_value": 2,
+      "confidence": 0.972585,
+      "positive_prob": 0.987663,
+      "negative_prob": 0.0123369
+    },
+    {
+      "comment_id": 215310,
+      "content": "课程内容很精细，老师讲的非常棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.76101e-06
+    },
+    {
+      "comment_id": 214018,
+      "content": "线路明确，内容深入浅出，让初学者很容易就学到学懂",
+      "sentiment_value": 2,
+      "confidence": 0.997601,
+      "positive_prob": 0.99892,
+      "negative_prob": 0.00107965
+    },
+    {
+      "comment_id": 203652,
+      "content": "给我的相关知识的学习带来了很大的帮助",
+      "sentiment_value": 2,
+      "confidence": 0.99941,
+      "positive_prob": 0.999735,
+      "negative_prob": 0.000265441
+    },
+    {
+      "comment_id": 191866,
+      "content": "一般般吧，可能是没学进去，没兴趣",
+      "sentiment_value": 0,
+      "confidence": 0.969766,
+      "positive_prob": 0.0136053,
+      "negative_prob": 0.986395
+    },
+    {
+      "comment_id": 191511,
+      "content": "很不错，，能学到很多东西\n",
+      "sentiment_value": 2,
+      "confidence": 0.99971,
+      "positive_prob": 0.999869,
+      "negative_prob": 0.000130751
+    },
+    {
+      "comment_id": 181623,
+      "content": "收获非常多",
+      "sentiment_value": 2,
+      "confidence": 0.997189,
+      "positive_prob": 0.998735,
+      "negative_prob": 0.00126517
+    },
+    {
+      "comment_id": 182029,
+      "content": "学到了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.886265,
+      "positive_prob": 0.948819,
+      "negative_prob": 0.0511808
+    },
+    {
+      "comment_id": 167803,
+      "content": "深刻、系统、清晰！",
+      "sentiment_value": 2,
+      "confidence": 0.999261,
+      "positive_prob": 0.999667,
+      "negative_prob": 0.000332686
+    },
+    {
+      "comment_id": 161576,
+      "content": "老师讲得很系统，便于学生整理和复习。",
+      "sentiment_value": 2,
+      "confidence": 0.991843,
+      "positive_prob": 0.996329,
+      "negative_prob": 0.00367072
+    },
+    {
+      "comment_id": 156986,
+      "content": "知识丰富，受益良多",
+      "sentiment_value": 2,
+      "confidence": 0.997437,
+      "positive_prob": 0.998847,
+      "negative_prob": 0.00115317
+    },
+    {
+      "comment_id": 153281,
+      "content": "李老师讲的特别细致",
+      "sentiment_value": 2,
+      "confidence": 0.999968,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.46048e-05
+    },
+    {
+      "comment_id": 152809,
+      "content": "对中国哲学史有了一些了解，老师讲课深入简出。",
+      "sentiment_value": 2,
+      "confidence": 0.994931,
+      "positive_prob": 0.997719,
+      "negative_prob": 0.00228082
+    },
+    {
+      "comment_id": 152657,
+      "content": "娓娓道来，深入浅出，思路清晰，结构鲜明，言简意赅。",
+      "sentiment_value": 2,
+      "confidence": 0.99972,
+      "positive_prob": 0.999874,
+      "negative_prob": 0.00012589
+    },
+    {
+      "comment_id": 140214,
+      "content": "开启智慧之旅",
+      "sentiment_value": 2,
+      "confidence": 0.985426,
+      "positive_prob": 0.993442,
+      "negative_prob": 0.00655837
+    },
+    {
+      "comment_id": 139475,
+      "content": "课程讲授的很好，拓宽了知识面，接触了在学校不能学习的领域",
+      "sentiment_value": 2,
+      "confidence": 0.999734,
+      "positive_prob": 0.99988,
+      "negative_prob": 0.000119883
+    },
+    {
+      "comment_id": 139130,
+      "content": "老师讲的好，讲的认真",
+      "sentiment_value": 2,
+      "confidence": 0.999822,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.02574e-05
+    },
+    {
+      "comment_id": 136376,
+      "content": "虽然最后得分不高，因为中途自己也有偷懒的时候，但是老师讲课很棒，感觉自己也加深了对中国哲学的理解与认识，学到了很多知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999655,
+      "positive_prob": 0.999845,
+      "negative_prob": 0.000155357
+    },
+    {
+      "comment_id": 131108,
+      "content": "传承文化，予人智慧。",
+      "sentiment_value": 2,
+      "confidence": 0.983086,
+      "positive_prob": 0.992389,
+      "negative_prob": 0.00761144
+    },
+    {
+      "comment_id": 127338,
+      "content": "老师讲课如庖丁解牛:对于某一个哲学家既讲核心,又讲发展,环环相扣;对于不同哲学家,不同哲学流派,旁征博引,相互论证.对于我认识中国古代哲学,理解现实社会的各种现象具有很大的启发意义.非常期待老师后续课程.",
+      "sentiment_value": 2,
+      "confidence": 0.999721,
+      "positive_prob": 0.999874,
+      "negative_prob": 0.000125507
+    },
+    {
+      "comment_id": 127320,
+      "content": "李维武教授讲授的中国哲学史先秦部分，大量引证，材料丰富，并融入了自己的学术见解，使我对诸子思想有了全面深刻的认识，希望能尽快推出其余内容的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.996373,
+      "positive_prob": 0.998368,
+      "negative_prob": 0.001632
+    },
+    {
+      "comment_id": 122102,
+      "content": "很好，点个赞",
+      "sentiment_value": 2,
+      "confidence": 0.999946,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.42303e-05
+    },
+    {
+      "comment_id": 121955,
+      "content": "就很喜欢啊",
+      "sentiment_value": 2,
+      "confidence": 0.999904,
+      "positive_prob": 0.999957,
+      "negative_prob": 4.3056e-05
+    },
+    {
+      "comment_id": 121341,
+      "content": "扩展知识面",
+      "sentiment_value": 2,
+      "confidence": 0.95481,
+      "positive_prob": 0.979664,
+      "negative_prob": 0.0203357
+    },
+    {
+      "comment_id": 110911,
+      "content": "很不错的一门课程",
+      "sentiment_value": 2,
+      "confidence": 0.999682,
+      "positive_prob": 0.999857,
+      "negative_prob": 0.000143211
+    },
+    {
+      "comment_id": 108177,
+      "content": "很好，讲的很详细",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.62942e-05
+    },
+    {
+      "comment_id": 107202,
+      "content": "感谢这个平台让我可以学习到非常牛的老师主讲的非常系统的历史、哲学课程。对于我们上班族来说，有一个小建议，就是希望把作业、考试题全部改为判断或选择题型，由后台系统自动判题打分，不要设置主观题。不是说主观题不好，只是因为主观题的评分是在提交后一个时限内需要做互评，互评本身没有标准答案，主观答题不排除有人网抄拼凑，再者说完成作业有一个时间限制、批改作业还有一个时间限制，时间掐不好就过了时限了，影响学科成绩。这个是影响本人在平台上持续学习取得证书的最主要原因。",
+      "sentiment_value": 2,
+      "confidence": 0.586696,
+      "positive_prob": 0.814013,
+      "negative_prob": 0.185987
+    },
+    {
+      "comment_id": 105120,
+      "content": "课程很好，很期待这门课的后续课程",
+      "sentiment_value": 2,
+      "confidence": 0.999943,
+      "positive_prob": 0.999974,
+      "negative_prob": 2.57663e-05
+    },
+    {
+      "comment_id": 103695,
+      "content": "非常非常好！\n",
+      "sentiment_value": 2,
+      "confidence": 0.999801,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.96909e-05
+    },
+    {
+      "comment_id": 100660,
+      "content": "非常深刻。专业。希望能看到下半部",
+      "sentiment_value": 2,
+      "confidence": 0.999339,
+      "positive_prob": 0.999703,
+      "negative_prob": 0.000297318
+    },
+    {
+      "comment_id": 100498,
+      "content": "非常好，很有收获\n",
+      "sentiment_value": 2,
+      "confidence": 0.999937,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.83602e-05
+    },
+    {
+      "comment_id": 98909,
+      "content": "颇有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.947055,
+      "positive_prob": 0.976175,
+      "negative_prob": 0.0238255
+    },
+    {
+      "comment_id": 99594,
+      "content": "老师的语速是有点慢，但加速放就可以了，课件的整理和讲课的水平都超出我的预期，对于这门课程我个人是非常满意的，脉络清晰，讲解注重了抽象与具象的联系，感觉学习一遍都只是走马看花，值得再学一次。",
+      "sentiment_value": 2,
+      "confidence": 0.999784,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.70656e-05
+    },
+    {
+      "comment_id": 96706,
+      "content": "课程介绍了先秦各家哲学思想，在个人提前熟读相关著作后，听李老师讲课，有融会贯通、抽丝剥茧之意，让学生从只言片语的书籍中体会中心，帮助极大。",
+      "sentiment_value": 2,
+      "confidence": 0.997967,
+      "positive_prob": 0.999085,
+      "negative_prob": 0.000914892
+    },
+    {
+      "comment_id": 97542,
+      "content": "受益匪浅，认识太晚，触动很大呢，继续专研。",
+      "sentiment_value": 2,
+      "confidence": 0.999769,
+      "positive_prob": 0.999896,
+      "negative_prob": 0.000104101
+    },
+    {
+      "comment_id": 96154,
+      "content": "受益匪浅，细致难得，期待李老师接下来的所有课程，谢谢您的潜心研究和细腻讲解！",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.28792e-05
+    },
+    {
+      "comment_id": 97057,
+      "content": "不错1111",
+      "sentiment_value": 2,
+      "confidence": 0.998722,
+      "positive_prob": 0.999425,
+      "negative_prob": 0.000574955
+    },
+    {
+      "comment_id": 96015,
+      "content": "不错 挺好 的",
+      "sentiment_value": 2,
+      "confidence": 0.996796,
+      "positive_prob": 0.998558,
+      "negative_prob": 0.00144174
+    },
+    {
+      "comment_id": 95730,
+      "content": "老师讲的不错，谢谢老师的讲授。",
+      "sentiment_value": 2,
+      "confidence": 0.999495,
+      "positive_prob": 0.999773,
+      "negative_prob": 0.000227145
+    },
+    {
+      "comment_id": 95624,
+      "content": "老师讲的特别好，但是这个课程太长，另外由于工作忙，感觉掌控不了节点，特别那个作业，应该适当拉长一点",
+      "sentiment_value": 2,
+      "confidence": 0.808303,
+      "positive_prob": 0.913736,
+      "negative_prob": 0.0862638
+    },
+    {
+      "comment_id": 94623,
+      "content": "李老师讲授严密系统，精彩纷呈。受益匪浅，希望还有中国哲学史其他部分。",
+      "sentiment_value": 2,
+      "confidence": 0.999204,
+      "positive_prob": 0.999642,
+      "negative_prob": 0.000358248
+    },
+    {
+      "comment_id": 95469,
+      "content": "真不敢相信，中国哲学史先秦部分学习起来还是有点困难",
+      "sentiment_value": 0,
+      "confidence": 0.770055,
+      "positive_prob": 0.103475,
+      "negative_prob": 0.896525
+    },
+    {
+      "comment_id": 95326,
+      "content": "师者循循教诲，学者虚心进益。先秦哲学，博学浩瀚，启迪心智，翔跃灵魂。",
+      "sentiment_value": 2,
+      "confidence": 0.989081,
+      "positive_prob": 0.995086,
+      "negative_prob": 0.00491353
+    },
+    {
+      "comment_id": 95060,
+      "content": "李老师的讲解非常细致，教学内容很系统化条理化。我认真听了本课程的全部视频，听了李老师的课后，对中国古代哲学有了初步的了解，也产生了进一步学习中国古代哲学的愿望。唯一的遗憾，由于参加这个课程晚了，不能认证了。希望有机会重新学习，并能考个证书。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.79021e-06
+    },
+    {
+      "comment_id": 93904,
+      "content": "学而知不足，博学而理智。",
+      "sentiment_value": 0,
+      "confidence": 0.919953,
+      "positive_prob": 0.0360211,
+      "negative_prob": 0.963979
+    },
+    {
+      "comment_id": 93895,
+      "content": "我是断续跟的课，很多训练和测验都没有按时完成，但由于对古代传统哲学知识的好奇和热爱，课程笔记做的比较详实，对课程感受良多。\n1、课程单元笔记不知何故未能完全上传！此乃美中不足。\n2、本课程体系庞大，MOOC的内容只能做通识课，而难以深度进行。\n3、李维武老师的授课水平值得点赞，建议设计讲义，便宜行事。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999643,
+      "positive_prob": 0.999839,
+      "negative_prob": 0.000160711
+    },
+    {
+      "comment_id": 93386,
+      "content": "好的 不得了",
+      "sentiment_value": 2,
+      "confidence": 0.99971,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.000130487
+    },
+    {
+      "comment_id": 93322,
+      "content": "老师讲课逻辑清晰，课件制作也很认真，并给出很多的参考文献，方便大家自己进一步学习，如果语速能快一点就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.999803,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.85601e-05
+    },
+    {
+      "comment_id": 93210,
+      "content": "这门课程太博大精深了，老教授神思万里，跨越千年，谈古论今，没想到国学可以从这个角度来研究探讨，给我们打开了一扇心灵的窗户。感恩老教授，我们何其有幸。",
+      "sentiment_value": 2,
+      "confidence": 0.999799,
+      "positive_prob": 0.99991,
+      "negative_prob": 9.04151e-05
+    },
+    {
+      "comment_id": 93006,
+      "content": "老师讲的很有条理也很清楚，让我对中国哲学的发展有了较为清晰的把握",
+      "sentiment_value": 2,
+      "confidence": 0.999793,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.29755e-05
+    },
+    {
+      "comment_id": 91012,
+      "content": "学到很多知识，谢谢老师!",
+      "sentiment_value": 2,
+      "confidence": 0.999945,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.48466e-05
+    },
+    {
+      "comment_id": 87434,
+      "content": "非常喜欢李老师的课，会一直听下去的 ，",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.51516e-06
+    },
+    {
+      "comment_id": 87323,
+      "content": "维武教授真威武。好，这个课程是本科生了解中国古代哲学的明灯。",
+      "sentiment_value": 2,
+      "confidence": 0.99964,
+      "positive_prob": 0.999838,
+      "negative_prob": 0.000161941
+    },
+    {
+      "comment_id": 88175,
+      "content": "我觉得使我受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.990303,
+      "positive_prob": 0.995636,
+      "negative_prob": 0.00436356
+    },
+    {
+      "comment_id": 87200,
+      "content": "中国哲学史教程，设计好，课程脉络清晰，内容重点突出，适合自学者学习和掌握相关知识内容；老师授课声情并茂，讲授课程内容认真而富有逻辑；虽然普通话带有方言音，但听起来有韵味，也听得懂。喜欢听李老师讲课。课堂测验和作业内容抓住重点，促使学生全面理解和把握重点。",
+      "sentiment_value": 2,
+      "confidence": 0.999962,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.71096e-05
+    },
+    {
+      "comment_id": 86868,
+      "content": "老师讲得非常深入，收获特别大！感谢感谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999974,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.18124e-05
+    },
+    {
+      "comment_id": 86846,
+      "content": "从内容到安排都非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.999673,
+      "positive_prob": 0.999853,
+      "negative_prob": 0.000147043
+    },
+    {
+      "comment_id": 85902,
+      "content": "非常非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.999936,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.87866e-05
+    },
+    {
+      "comment_id": 86739,
+      "content": "老师学识渊博，讲教深入浅出，传道授业教惑。",
+      "sentiment_value": 2,
+      "confidence": 0.996375,
+      "positive_prob": 0.998369,
+      "negative_prob": 0.00163108
+    },
+    {
+      "comment_id": 86643,
+      "content": "老师讲课内容很好，清晰明朗。但是网络课系统有点乱，尤其是作业的提交时间，一直变来变去，容易漏掉。",
+      "sentiment_value": 2,
+      "confidence": 0.948741,
+      "positive_prob": 0.976933,
+      "negative_prob": 0.0230665
+    },
+    {
+      "comment_id": 85615,
+      "content": "受益匪浅，如坐春风",
+      "sentiment_value": 2,
+      "confidence": 0.998152,
+      "positive_prob": 0.999168,
+      "negative_prob": 0.000831669
+    },
+    {
+      "comment_id": 85535,
+      "content": "很不错，希望永远免费下去",
+      "sentiment_value": 2,
+      "confidence": 0.999629,
+      "positive_prob": 0.999833,
+      "negative_prob": 0.000167125
+    },
+    {
+      "comment_id": 85395,
+      "content": "课程设置的很合理",
+      "sentiment_value": 2,
+      "confidence": 0.999632,
+      "positive_prob": 0.999834,
+      "negative_prob": 0.000165876
+    },
+    {
+      "comment_id": 86357,
+      "content": "内容条理清晰",
+      "sentiment_value": 2,
+      "confidence": 0.958983,
+      "positive_prob": 0.981542,
+      "negative_prob": 0.0184577
+    },
+    {
+      "comment_id": 85329,
+      "content": "老师的讲座，主题鲜明，结构清晰，一听就明白。但是记忆不牢固。",
+      "sentiment_value": 2,
+      "confidence": 0.986726,
+      "positive_prob": 0.994026,
+      "negative_prob": 0.00597351
+    },
+    {
+      "comment_id": 85231,
+      "content": "收益匪浅，最近感觉课程有些快了。担心结课时学不完。",
+      "sentiment_value": 2,
+      "confidence": 0.97976,
+      "positive_prob": 0.990892,
+      "negative_prob": 0.00910804
+    },
+    {
+      "comment_id": 85170,
+      "content": "学自己感性趣的课程，时间安排灵活，受益匪浅。喜欢mooc",
+      "sentiment_value": 2,
+      "confidence": 0.999973,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.22042e-05
+    },
+    {
+      "comment_id": 86062,
+      "content": "工作之余还有这样好的地方可以系统的学习自己喜欢的知识，都感觉时间不够用了，谢谢你们！希望老师能多给我们推荐一些相关的阅读材料",
+      "sentiment_value": 2,
+      "confidence": 0.999783,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.74058e-05
+    },
+    {
+      "comment_id": 85012,
+      "content": "老师讲得相当不错。可惜，学生提问不给回复！师者，传道授业解惑也。",
+      "sentiment_value": 2,
+      "confidence": 0.943141,
+      "positive_prob": 0.974413,
+      "negative_prob": 0.0255866
+    },
+    {
+      "comment_id": 86035,
+      "content": "第一次能那么深度的、全面的去理解先秦文化，深感先辈们的智慧，也深感今人之肤浅，这样的课程应该每个国人都该学习一遍，以获得真正的智慧。谢谢老师，谢谢平台的无私奉献。",
+      "sentiment_value": 2,
+      "confidence": 0.999951,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.21838e-05
+    },
+    {
+      "comment_id": 83964,
+      "content": "老师讲的很好！",
+      "sentiment_value": 2,
+      "confidence": 0.999814,
+      "positive_prob": 0.999916,
+      "negative_prob": 8.37558e-05
+    },
+    {
+      "comment_id": 83960,
+      "content": "有很大收获",
+      "sentiment_value": 2,
+      "confidence": 0.976552,
+      "positive_prob": 0.989448,
+      "negative_prob": 0.0105517
+    },
+    {
+      "comment_id": 84872,
+      "content": "这是我听到的最好的课程。老师的课讲得非常好。真的想与老师面对面的交流。老师对古代的哲学研究的很透彻。非常喜欢。要能设些讨论，搞些头脑风暴。搞出新观点。更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.999977,
+      "positive_prob": 0.99999,
+      "negative_prob": 1.02116e-05
+    },
+    {
+      "comment_id": 83776,
+      "content": "非常有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999609,
+      "positive_prob": 0.999824,
+      "negative_prob": 0.000176184
+    },
+    {
+      "comment_id": 84723,
+      "content": "老师声情并茂，条理清晰，很受用。",
+      "sentiment_value": 2,
+      "confidence": 0.998538,
+      "positive_prob": 0.999342,
+      "negative_prob": 0.000658044
+    },
+    {
+      "comment_id": 84668,
+      "content": "李老师很认真，上的好。这么大年纪，辛苦了！从学术角度，一些同学提出不同看法与讨论，非常好。说明这门课程的学术气氛好。当然，这门课程还没有结束，还有很多。建议有些内容可以通过图表表现，一目了然，方便快捷。团队老师辛苦了。",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.28054e-06
+    },
+    {
+      "comment_id": 83671,
+      "content": "老师讲的很好，获益匪浅\n唯一欠缺的是没有讲义或是ppt",
+      "sentiment_value": 2,
+      "confidence": 0.99126,
+      "positive_prob": 0.996067,
+      "negative_prob": 0.00393292
+    },
+    {
+      "comment_id": 84602,
+      "content": "个人觉得还是很有收获的",
+      "sentiment_value": 2,
+      "confidence": 0.996856,
+      "positive_prob": 0.998585,
+      "negative_prob": 0.00141476
+    },
+    {
+      "comment_id": 83525,
+      "content": "错过了大学教育，赶上了终身教育的大潮流，有幸认识MOOC，来到这样方便高效的课堂，随时随地，上课，下课。感谢中国大学MOOC平台",
+      "sentiment_value": 2,
+      "confidence": 0.999813,
+      "positive_prob": 0.999916,
+      "negative_prob": 8.42306e-05
+    },
+    {
+      "comment_id": 83484,
+      "content": "测验题得分选取最高分最好，",
+      "sentiment_value": 2,
+      "confidence": 0.984812,
+      "positive_prob": 0.993165,
+      "negative_prob": 0.00683447
+    },
+    {
+      "comment_id": 83422,
+      "content": "老师授课准备很充分，推荐的阅读书目很重要",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.48257e-06
+    },
+    {
+      "comment_id": 84291,
+      "content": "这门课程是把学问纵着学，效果是专科把学问横着学的数倍！",
+      "sentiment_value": 2,
+      "confidence": 0.391333,
+      "positive_prob": 0.7261,
+      "negative_prob": 0.2739
+    },
+    {
+      "comment_id": 84231,
+      "content": "内容丰富充实，老师讲解认真仔细，学到了新知识。但是，没有课件这件事真的很愁人！课后习题的客观题个别习题的给分设置不准确，使得学员无端丢分；主观题大都是课上原封不动的内容，可以考虑出题更加适合学生个体理解的发挥。谢谢老师，谢谢课程团队~",
+      "sentiment_value": 2,
+      "confidence": 0.97534,
+      "positive_prob": 0.988903,
+      "negative_prob": 0.0110969
+    },
+    {
+      "comment_id": 84184,
+      "content": "从中汲取思想营养，使自己内心更强大，勇敢地面对生活。",
+      "sentiment_value": 2,
+      "confidence": 0.996062,
+      "positive_prob": 0.998228,
+      "negative_prob": 0.00177231
+    },
+    {
+      "comment_id": 84166,
+      "content": "李维武老师的课不紧不慢，给我留下了从分的思考时间，跟随李老师的步伐我对中国哲学史及中国古代哲学兴趣日渐强烈，原来我们的古人在很早的时候就具备了马克思那样的辩证唯物主义等伟大的思想，我们中国的哲学文化一点都不属于西方哲学",
+      "sentiment_value": 2,
+      "confidence": 0.999919,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.64596e-05
+    },
+    {
+      "comment_id": 84084,
+      "content": "内容简洁，有启发力。",
+      "sentiment_value": 2,
+      "confidence": 0.999035,
+      "positive_prob": 0.999566,
+      "negative_prob": 0.000434076
+    }
+  ]
+}

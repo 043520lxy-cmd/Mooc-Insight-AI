@@ -1,0 +1,224 @@
+/* 管理员界面通用样式 */
+
+/* 页面标题样式 */
+.admin-page-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #1d1d1f;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px 0;
+}
+
+.admin-page-subtitle {
+  color: #6e6e73;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* 卡片样式 */
+.admin-card {
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.4s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.admin-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(74, 144, 226, 0.05), transparent);
+  transition: left 0.6s ease;
+}
+
+.admin-card:hover::before {
+  left: 100%;
+}
+
+.admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+  border-color: #4a90e2;
+}
+
+/* 统计卡片样式 */
+.admin-stat-card {
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.4s ease;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.admin-stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(74, 144, 226, 0.05), transparent);
+  transition: left 0.6s ease;
+}
+
+.admin-stat-card:hover::before {
+  left: 100%;
+}
+
+.admin-stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  border-color: #4a90e2;
+}
+
+/* 统计图标样式 */
+.admin-stat-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.admin-stat-icon.primary {
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+}
+
+.admin-stat-icon.success {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.admin-stat-icon.warning {
+  background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+}
+
+.admin-stat-icon.danger {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.admin-stat-icon.info {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* 统计数值样式 */
+.admin-stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1d1d1f;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.admin-stat-label {
+  font-size: 16px;
+  color: #6e6e73;
+  font-weight: 500;
+}
+
+/* 按钮样式 */
+.admin-btn-primary {
+  background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.admin-btn-primary:hover {
+  background: linear-gradient(135deg, #357abd 0%, #2968a3 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(74, 144, 226, 0.3);
+}
+
+.admin-btn-secondary {
+  border: 2px solid #4a90e2;
+  color: #4a90e2;
+  background: transparent;
+  border-radius: 12px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.admin-btn-secondary:hover {
+  background: #4a90e2;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* 表单区域样式 */
+.admin-form-section {
+  padding: 24px;
+  background: rgba(245, 247, 250, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 20px 20px 0 0;
+}
+
+/* 表格区域样式 */
+.admin-table-section {
+  padding: 0 24px;
+}
+
+/* 分页区域样式 */
+.admin-pagination-section {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(245, 247, 250, 0.5);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 0 0 20px 20px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .admin-page-title {
+    font-size: 32px;
+  }
+  
+  .admin-page-subtitle {
+    font-size: 16px;
+  }
+  
+  .admin-stat-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+  
+  .admin-stat-value {
+    font-size: 28px;
+  }
+  
+  .admin-stat-label {
+    font-size: 14px;
+  }
+  
+  .admin-form-section,
+  .admin-table-section,
+  .admin-pagination-section {
+    padding: 16px;
+  }
+}

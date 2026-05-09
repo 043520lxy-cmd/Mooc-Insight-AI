@@ -1,0 +1,526 @@
+{
+  "course_id": 10001,
+  "total_comments": 70,
+  "filtered_comments_count": 64,
+  "ignored_comments_count": 6,
+  "sentiment_distribution": {
+    "positive": 47,
+    "neutral": 1,
+    "negative": 16
+  },
+  "avg_sentiment_score": 0.7408461933671875,
+  "detailed_results": [
+    {
+      "comment_id": 7806928,
+      "content": "内容充实新颖",
+      "sentiment_value": 2,
+      "confidence": 0.999593,
+      "positive_prob": 0.999817,
+      "negative_prob": 0.000183159
+    },
+    {
+      "comment_id": 7789022,
+      "content": "请问这个课程课时有60个吗",
+      "sentiment_value": 0,
+      "confidence": 0.49953,
+      "positive_prob": 0.225211,
+      "negative_prob": 0.774789
+    },
+    {
+      "comment_id": 7661321,
+      "content": "好！我觉得特别好",
+      "sentiment_value": 2,
+      "confidence": 0.999757,
+      "positive_prob": 0.999891,
+      "negative_prob": 0.000109467
+    },
+    {
+      "comment_id": 7077791,
+      "content": "通俗易懂，适合小白的我。",
+      "sentiment_value": 2,
+      "confidence": 0.988391,
+      "positive_prob": 0.994776,
+      "negative_prob": 0.00522402
+    },
+    {
+      "comment_id": 6853764,
+      "content": "好\n受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999582,
+      "positive_prob": 0.999812,
+      "negative_prob": 0.000187975
+    },
+    {
+      "comment_id": 6636864,
+      "content": "通俗易懂，值得学习",
+      "sentiment_value": 2,
+      "confidence": 0.999401,
+      "positive_prob": 0.99973,
+      "negative_prob": 0.000269632
+    },
+    {
+      "comment_id": 6290076,
+      "content": "课程内容对我以后的学习非常有帮助！",
+      "sentiment_value": 2,
+      "confidence": 0.999903,
+      "positive_prob": 0.999956,
+      "negative_prob": 4.36805e-05
+    },
+    {
+      "comment_id": 6280680,
+      "content": "外行听不懂 谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.707548,
+      "positive_prob": 0.868397,
+      "negative_prob": 0.131603
+    },
+    {
+      "comment_id": 6224335,
+      "content": "老师讲的挺好的。整理了所有【课程视频word文稿】，更利于学习。需要的伙伴看我的名字【视频word文稿】",
+      "sentiment_value": 2,
+      "confidence": 0.999753,
+      "positive_prob": 0.999889,
+      "negative_prob": 0.000110957
+    },
+    {
+      "comment_id": 6213038,
+      "content": "把每个算法都能够讲的通俗易懂,很佩服这位老师",
+      "sentiment_value": 2,
+      "confidence": 0.805503,
+      "positive_prob": 0.912476,
+      "negative_prob": 0.0875238
+    },
+    {
+      "comment_id": 6078329,
+      "content": "非常好。。。",
+      "sentiment_value": 2,
+      "confidence": 0.999313,
+      "positive_prob": 0.999691,
+      "negative_prob": 0.000309299
+    },
+    {
+      "comment_id": 6078333,
+      "content": "。。。。。。。。。。。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.895372,
+      "positive_prob": 0.0470825,
+      "negative_prob": 0.952917
+    },
+    {
+      "comment_id": 5964801,
+      "content": "水平有待提升，干活再多一点才好。",
+      "sentiment_value": 0,
+      "confidence": 0.96409,
+      "positive_prob": 0.0161597,
+      "negative_prob": 0.98384
+    },
+    {
+      "comment_id": 5938341,
+      "content": "通俗易懂，讲得很好",
+      "sentiment_value": 2,
+      "confidence": 0.998453,
+      "positive_prob": 0.999304,
+      "negative_prob": 0.000696306
+    },
+    {
+      "comment_id": 5911237,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52236e-05
+    },
+    {
+      "comment_id": 5888765,
+      "content": "坚持就是胜利",
+      "sentiment_value": 2,
+      "confidence": 0.999336,
+      "positive_prob": 0.999701,
+      "negative_prob": 0.000298808
+    },
+    {
+      "comment_id": 5860815,
+      "content": "讲得不好，太抽象了。给已经懂了的人讲。",
+      "sentiment_value": 0,
+      "confidence": 0.999264,
+      "positive_prob": 0.000331407,
+      "negative_prob": 0.999669
+    },
+    {
+      "comment_id": 5730864,
+      "content": "希望能够配图讲课会更好些。",
+      "sentiment_value": 2,
+      "confidence": 0.0336087,
+      "positive_prob": 0.565124,
+      "negative_prob": 0.434876
+    },
+    {
+      "comment_id": 5719990,
+      "content": "老师讲的挺好的。整理了所有【课程视频word文稿】，更利于学习。需要的伙伴看我的名字【视频word文稿】",
+      "sentiment_value": 2,
+      "confidence": 0.999753,
+      "positive_prob": 0.999889,
+      "negative_prob": 0.000110957
+    },
+    {
+      "comment_id": 5646261,
+      "content": "非常好。。。。。。。。。。。",
+      "sentiment_value": 2,
+      "confidence": 0.999443,
+      "positive_prob": 0.99975,
+      "negative_prob": 0.000250459
+    },
+    {
+      "comment_id": 5630309,
+      "content": "坏了？你说话吧你的钱包",
+      "sentiment_value": 0,
+      "confidence": 0.999803,
+      "positive_prob": 8.88085e-05,
+      "negative_prob": 0.999911
+    },
+    {
+      "comment_id": 5628573,
+      "content": "好好啊好啊好",
+      "sentiment_value": 2,
+      "confidence": 0.999631,
+      "positive_prob": 0.999834,
+      "negative_prob": 0.000165981
+    },
+    {
+      "comment_id": 5369151,
+      "content": "带我打大所阿达",
+      "sentiment_value": 2,
+      "confidence": 0.975544,
+      "positive_prob": 0.988995,
+      "negative_prob": 0.0110051
+    },
+    {
+      "comment_id": 5365969,
+      "content": "啊啊啊啊啊",
+      "sentiment_value": 0,
+      "confidence": 0.744878,
+      "positive_prob": 0.114805,
+      "negative_prob": 0.885195
+    },
+    {
+      "comment_id": 5345301,
+      "content": "我记得有个公众号里面也有很多资源可以学习\n天天学习知识库\n很多课程可以提高自己的。",
+      "sentiment_value": 2,
+      "confidence": 0.937974,
+      "positive_prob": 0.972088,
+      "negative_prob": 0.0279117
+    },
+    {
+      "comment_id": 5144522,
+      "content": "老师讲的特别棒",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.24688e-05
+    },
+    {
+      "comment_id": 5022857,
+      "content": "学习了，不错。",
+      "sentiment_value": 2,
+      "confidence": 0.99861,
+      "positive_prob": 0.999375,
+      "negative_prob": 0.000625434
+    },
+    {
+      "comment_id": 4505793,
+      "content": "课程讲述了大数据相关的问题 深入浅出 非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999592,
+      "positive_prob": 0.999816,
+      "negative_prob": 0.000183592
+    },
+    {
+      "comment_id": 4408252,
+      "content": "这是一门计算机高阶专业课，而不是科普课程，没有相应的专业基础知识，不建议来学习，更不建议听不懂还来怪老师的。课程确非完美，仍有改进的空间，但是对于想要获取大数据基础知识的人来说，足够满足需求了。",
+      "sentiment_value": 0,
+      "confidence": 0.16156,
+      "positive_prob": 0.377298,
+      "negative_prob": 0.622702
+    },
+    {
+      "comment_id": 4393693,
+      "content": "让我受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.998658,
+      "positive_prob": 0.999396,
+      "negative_prob": 0.000603708
+    },
+    {
+      "comment_id": 4390301,
+      "content": "至少输入 5 个字",
+      "sentiment_value": 1,
+      "confidence": 0.227841,
+      "positive_prob": 0.538608,
+      "negative_prob": 0.461392
+    },
+    {
+      "comment_id": 4381751,
+      "content": "太过于专业，难听懂，放弃再学。照本宣科式得讲课，既不生动，也难理解。希望深入浅出，循循诱导，让专业的人认为专业，让初学者也能理解一二。",
+      "sentiment_value": 0,
+      "confidence": 0.984972,
+      "positive_prob": 0.00676273,
+      "negative_prob": 0.993237
+    },
+    {
+      "comment_id": 4380630,
+      "content": "不连续，听着累，不用点鼠标吧",
+      "sentiment_value": 0,
+      "confidence": 0.0411899,
+      "positive_prob": 0.431465,
+      "negative_prob": 0.568535
+    },
+    {
+      "comment_id": 4378524,
+      "content": "能学习到以前没接触的新知识。",
+      "sentiment_value": 2,
+      "confidence": 0.80144,
+      "positive_prob": 0.910648,
+      "negative_prob": 0.089352
+    },
+    {
+      "comment_id": 4382428,
+      "content": "课程很新颖，也很符合现在时代潮流，年轻人可以学，但是需要有一定的数学基础。",
+      "sentiment_value": 2,
+      "confidence": 0.999264,
+      "positive_prob": 0.999669,
+      "negative_prob": 0.000331302
+    },
+    {
+      "comment_id": 4374575,
+      "content": "课程整体上来说，还是比较好的。\n但是有些地方不能仅仅是语言表达，要是有图呈现就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.965368,
+      "positive_prob": 0.984416,
+      "negative_prob": 0.0155843
+    },
+    {
+      "comment_id": 4240453,
+      "content": "很好的课程，不过挺难的",
+      "sentiment_value": 2,
+      "confidence": 0.999434,
+      "positive_prob": 0.999745,
+      "negative_prob": 0.000254671
+    },
+    {
+      "comment_id": 3804370,
+      "content": "这知识太老了，很多年前的知识了！",
+      "sentiment_value": 0,
+      "confidence": 0.977955,
+      "positive_prob": 0.00992046,
+      "negative_prob": 0.99008
+    },
+    {
+      "comment_id": 3797491,
+      "content": "有的课程断的很突然，还没讲完就结束了。。。",
+      "sentiment_value": 0,
+      "confidence": 0.924066,
+      "positive_prob": 0.0341706,
+      "negative_prob": 0.965829
+    },
+    {
+      "comment_id": 2275260,
+      "content": "学习了，每节的阶数分析再详细一点就好了，乍一看不知道什么意思跟不上",
+      "sentiment_value": 2,
+      "confidence": 0.265358,
+      "positive_prob": 0.669411,
+      "negative_prob": 0.330589
+    },
+    {
+      "comment_id": 2192973,
+      "content": "可以再详细",
+      "sentiment_value": 2,
+      "confidence": 0.973751,
+      "positive_prob": 0.988188,
+      "negative_prob": 0.0118119
+    },
+    {
+      "comment_id": 2190035,
+      "content": "怎么感觉第一章的各小节的视频不连贯",
+      "sentiment_value": 0,
+      "confidence": 0.994742,
+      "positive_prob": 0.00236588,
+      "negative_prob": 0.997634
+    },
+    {
+      "comment_id": 2148130,
+      "content": "是真的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.00026133
+    },
+    {
+      "comment_id": 1658110,
+      "content": "首先非常感谢老师和课程团队的付出！但针对课程内容，有如下建议：\n1. 课程内容太笼统，对于比较难以理解的算法缺少针对性讲解，大部分数学性质没有给出具体推导方式或证明。建议可以适当减少课程范围，把核心内容讲透、讲深，达到抽丝剥茧由浅到深的教学效果。\n2. 作业设置很差，题目描述过于简单，与课堂内容联系较少，难度跨度大，时间过于密集，无法让学生产出高质量的作业内容。建议讲提交作业的次数至少减少一半，可以用随堂检测替代，详细设计题目内容和要求，贴合教学内容，适当设置难度梯度。\n3.课程没有人员进行相应的维护，学员反应的问题得不到回复，最终成绩的认定也与介绍不符。建议至少有一位助教负责跟进相关内容，保证线上课程的实时性效果。",
+      "sentiment_value": 0,
+      "confidence": 0.995343,
+      "positive_prob": 0.00209579,
+      "negative_prob": 0.997904
+    },
+    {
+      "comment_id": 1761414,
+      "content": "我理解了大数据的定义、运用及功能等。",
+      "sentiment_value": 2,
+      "confidence": 0.880993,
+      "positive_prob": 0.946447,
+      "negative_prob": 0.0535529
+    },
+    {
+      "comment_id": 1676461,
+      "content": "课程内容很好，都是干货知识，希望老师给过",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40852e-05
+    },
+    {
+      "comment_id": 1672201,
+      "content": "老师讲课非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999921,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.54448e-05
+    },
+    {
+      "comment_id": 1650117,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 1646381,
+      "content": "开拓思路，增长见识，打开了“大数据”这扇窗。",
+      "sentiment_value": 2,
+      "confidence": 0.735835,
+      "positive_prob": 0.881126,
+      "negative_prob": 0.118874
+    },
+    {
+      "comment_id": 476232,
+      "content": "课程内容有深度，能引发学习者对大数据算法内容的思考和兴趣。",
+      "sentiment_value": 2,
+      "confidence": 0.999545,
+      "positive_prob": 0.999795,
+      "negative_prob": 0.000204666
+    },
+    {
+      "comment_id": 475112,
+      "content": "没有想象中的好",
+      "sentiment_value": 0,
+      "confidence": 0.935087,
+      "positive_prob": 0.029211,
+      "negative_prob": 0.970789
+    },
+    {
+      "comment_id": 470289,
+      "content": "老师讲课逻辑清晰，内容也很多干货",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.16946e-05
+    },
+    {
+      "comment_id": 471286,
+      "content": "王老师厉害",
+      "sentiment_value": 2,
+      "confidence": 0.948667,
+      "positive_prob": 0.9769,
+      "negative_prob": 0.0230998
+    },
+    {
+      "comment_id": 457864,
+      "content": "课程从基础讲起，对初学者很友好。希望一直保持下去。",
+      "sentiment_value": 2,
+      "confidence": 0.999464,
+      "positive_prob": 0.999759,
+      "negative_prob": 0.000241277
+    },
+    {
+      "comment_id": 457683,
+      "content": "老师讲得很好呀！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999748,
+      "positive_prob": 0.999887,
+      "negative_prob": 0.000113506
+    },
+    {
+      "comment_id": 454633,
+      "content": "希望老师 多给一些算法学习过程中 心得体会，科研建议。",
+      "sentiment_value": 2,
+      "confidence": 0.96485,
+      "positive_prob": 0.984183,
+      "negative_prob": 0.0158174
+    },
+    {
+      "comment_id": 452393,
+      "content": "很好，对大数据算法有了初步认识\n",
+      "sentiment_value": 2,
+      "confidence": 0.999836,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.38147e-05
+    },
+    {
+      "comment_id": 440035,
+      "content": "大数据是时代潮流，我非专业，但有强烈学习之欲望。",
+      "sentiment_value": 2,
+      "confidence": 0.8594,
+      "positive_prob": 0.93673,
+      "negative_prob": 0.0632699
+    },
+    {
+      "comment_id": 412469,
+      "content": "要收费吗请问",
+      "sentiment_value": 0,
+      "confidence": 0.981866,
+      "positive_prob": 0.0081602,
+      "negative_prob": 0.99184
+    },
+    {
+      "comment_id": 396318,
+      "content": "什么时候开课，已经迫不及待了",
+      "sentiment_value": 2,
+      "confidence": 0.967942,
+      "positive_prob": 0.985574,
+      "negative_prob": 0.0144259
+    },
+    {
+      "comment_id": 253620,
+      "content": "很不错的课程 推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999874,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.65469e-05
+    },
+    {
+      "comment_id": 225858,
+      "content": "非常好的课程，精品课程\n",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.04813e-05
+    },
+    {
+      "comment_id": 173112,
+      "content": "我好像学了个假专业",
+      "sentiment_value": 0,
+      "confidence": 0.958828,
+      "positive_prob": 0.0185273,
+      "negative_prob": 0.981473
+    },
+    {
+      "comment_id": 150814,
+      "content": "讲得好深哇",
+      "sentiment_value": 2,
+      "confidence": 0.982993,
+      "positive_prob": 0.992347,
+      "negative_prob": 0.00765328
+    }
+  ]
+}

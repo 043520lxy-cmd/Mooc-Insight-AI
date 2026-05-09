@@ -1,0 +1,1996 @@
+{
+  "course_id": 21014,
+  "total_comments": 277,
+  "sentiment_distribution": {
+    "positive": 220,
+    "neutral": 3,
+    "negative": 25
+  },
+  "avg_sentiment_score": 0.8857226645149198,
+  "detailed_results": [
+    {
+      "comment_id": 0,
+      "content": "课程结构合理，老师讲解深入浅出，学完对马克思有了新的认识",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.02284e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好的课程，优秀。",
+      "sentiment_value": 2,
+      "confidence": 0.999497,
+      "positive_prob": 0.999774,
+      "negative_prob": 0.000226246
+    },
+    {
+      "comment_id": 0,
+      "content": "哲学还是有点难懂啊",
+      "sentiment_value": 0,
+      "confidence": 0.277095,
+      "positive_prob": 0.325307,
+      "negative_prob": 0.674693
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000106588
+    },
+    {
+      "comment_id": 0,
+      "content": "对相关概念的解释比较清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.937072,
+      "positive_prob": 0.971682,
+      "negative_prob": 0.0283177
+    },
+    {
+      "comment_id": 0,
+      "content": "课程不错，深入浅出，课件也很精致。",
+      "sentiment_value": 2,
+      "confidence": 0.999637,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000163246
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容组织紧凑，较为通俗易懂，收获颇丰。",
+      "sentiment_value": 2,
+      "confidence": 0.982427,
+      "positive_prob": 0.992092,
+      "negative_prob": 0.00790757
+    },
+    {
+      "comment_id": 0,
+      "content": "好，很好，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.4663e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒的课程！诚挚感谢各位老师的无私奉献。讲授清晰，有条有理，收获颇丰。PPT制作精美，详略得当，太棒了！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.44137e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "有些说法比较全面",
+      "sentiment_value": 2,
+      "confidence": 0.00864757,
+      "positive_prob": 0.553891,
+      "negative_prob": 0.446109
+    },
+    {
+      "comment_id": 0,
+      "content": "干货很多，讲解清晰。\n不过有些理论和概念太过抽象难懂，非文科专业的学生比较难理解，也不知道一些名词的含义。",
+      "sentiment_value": 1,
+      "confidence": 0.270199,
+      "positive_prob": 0.46351,
+      "negative_prob": 0.53649
+    },
+    {
+      "comment_id": 0,
+      "content": "跟我想的有点差距",
+      "sentiment_value": 0,
+      "confidence": 0.996081,
+      "positive_prob": 0.00176363,
+      "negative_prob": 0.998236
+    },
+    {
+      "comment_id": 0,
+      "content": "为更好理解马克思主义提供了帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.945192,
+      "positive_prob": 0.975336,
+      "negative_prob": 0.0246638
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好好好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999837,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.35461e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "以哲学的眼光看世界，结合自己的实践去了解世界，了解人与世界的关系。",
+      "sentiment_value": 2,
+      "confidence": 0.998661,
+      "positive_prob": 0.999397,
+      "negative_prob": 0.000602506
+    },
+    {
+      "comment_id": 0,
+      "content": "通过本课程学习，对哲学产生兴趣，有了继续学习和了解的想法。课程整体上逻辑性强，突出了马哲的传承和发展，给学习的人留有思考空间。希望推荐几本通俗易懂的书籍，辅助了解哲学知识。",
+      "sentiment_value": 2,
+      "confidence": 0.99995,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.26965e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "希望通过系统的学习，能有所提高。",
+      "sentiment_value": 2,
+      "confidence": 0.218889,
+      "positive_prob": 0.6485,
+      "negative_prob": 0.3515
+    },
+    {
+      "comment_id": 0,
+      "content": "对马克思哲学有了一定的认识，而且学起来并不累。",
+      "sentiment_value": 2,
+      "confidence": 0.999589,
+      "positive_prob": 0.999815,
+      "negative_prob": 0.000185018
+    },
+    {
+      "comment_id": 0,
+      "content": "马克思主义哲学这门课讲的都是精华~",
+      "sentiment_value": 2,
+      "confidence": 0.987559,
+      "positive_prob": 0.994401,
+      "negative_prob": 0.00559867
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的挺好的。",
+      "sentiment_value": 2,
+      "confidence": 0.99652,
+      "positive_prob": 0.998434,
+      "negative_prob": 0.00156602
+    },
+    {
+      "comment_id": 0,
+      "content": "国家精品！",
+      "sentiment_value": 2,
+      "confidence": 0.999128,
+      "positive_prob": 0.999608,
+      "negative_prob": 0.000392406
+    },
+    {
+      "comment_id": 0,
+      "content": "期待更多的这样精彩的课程。",
+      "sentiment_value": 2,
+      "confidence": 0.998821,
+      "positive_prob": 0.999469,
+      "negative_prob": 0.000530703
+    },
+    {
+      "comment_id": 0,
+      "content": "很开心学习了这门课程，本来就对哲学感兴趣的我，果断了选择了这门课，老师们都棒棒哒",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.86247e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很简明，过程中穿插了许多有趣的实际生活中的例子，使枯燥的哲学内容更贴近我们的生活。",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000106819
+    },
+    {
+      "comment_id": 0,
+      "content": "老师授课思路清晰，浅显易懂。",
+      "sentiment_value": 2,
+      "confidence": 0.999742,
+      "positive_prob": 0.999884,
+      "negative_prob": 0.000116326
+    },
+    {
+      "comment_id": 0,
+      "content": "是一门很好的课程，只是学的还不够认真，打算再学一遍。\n",
+      "sentiment_value": 2,
+      "confidence": 0.997115,
+      "positive_prob": 0.998702,
+      "negative_prob": 0.00129827
+    },
+    {
+      "comment_id": 0,
+      "content": "个人收获最大在于，从来没有接触过一门学科，可以如此系统精确地归纳实践的性质意义，矛盾的对立统一关系。希望老师后续在已有历史案例的基础上，可以补充一些时政案例。",
+      "sentiment_value": 2,
+      "confidence": 0.999664,
+      "positive_prob": 0.999849,
+      "negative_prob": 0.000150972
+    },
+    {
+      "comment_id": 0,
+      "content": "内容清晰丰富、组织逻辑严谨、讲解深入浅出，极度推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.27983e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "刚听，还不错，但愿能从中获得智慧",
+      "sentiment_value": 2,
+      "confidence": 0.995761,
+      "positive_prob": 0.998093,
+      "negative_prob": 0.00190748
+    },
+    {
+      "comment_id": 0,
+      "content": "我喜欢这部分内容，本身是政治教师，通过学习，可以更加加深我对学科内容的理解，在教学中更加得心应手。",
+      "sentiment_value": 2,
+      "confidence": 0.999652,
+      "positive_prob": 0.999843,
+      "negative_prob": 0.000156613
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很好啊！！！！！！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.994719,
+      "positive_prob": 0.997624,
+      "negative_prob": 0.0023764
+    },
+    {
+      "comment_id": 0,
+      "content": "好哈哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.99963,
+      "positive_prob": 0.999834,
+      "negative_prob": 0.000166504
+    },
+    {
+      "comment_id": 0,
+      "content": "醍醐灌顶啊",
+      "sentiment_value": 2,
+      "confidence": 0.500854,
+      "positive_prob": 0.775384,
+      "negative_prob": 0.224616
+    },
+    {
+      "comment_id": 0,
+      "content": "ok good\n",
+      "sentiment_value": 2,
+      "confidence": 0.994271,
+      "positive_prob": 0.997422,
+      "negative_prob": 0.002578
+    },
+    {
+      "comment_id": 0,
+      "content": "棒！强烈推荐",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.9061e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "特别好啊啊",
+      "sentiment_value": 2,
+      "confidence": 0.999688,
+      "positive_prob": 0.99986,
+      "negative_prob": 0.000140548
+    },
+    {
+      "comment_id": 0,
+      "content": "才听了3讲，以前真的不太明白，今天才知道马哲是多么重要，我们工作、生活都离不开的。",
+      "sentiment_value": 2,
+      "confidence": 0.868033,
+      "positive_prob": 0.940615,
+      "negative_prob": 0.0593852
+    },
+    {
+      "comment_id": 0,
+      "content": "物质为第一性催生了拜金主义，精神为第一性催生了理想主义。一个较为死板，一个富有创新精神。唯心主义可以为了自由二字去死；如果唯物主义为了口粮而去死，那和动物又有什么区别，有什么纯在的价值，为了活着而活着的人人生无趣。为什么非得要我们在社会主义与资本主义之间选边站？批判的精神永远值得推广，不能为了打压而压迫一切反对之声",
+      "sentiment_value": 0,
+      "confidence": 0.570512,
+      "positive_prob": 0.19327,
+      "negative_prob": 0.80673
+    },
+    {
+      "comment_id": 0,
+      "content": "学习了不少知识",
+      "sentiment_value": 2,
+      "confidence": 0.997678,
+      "positive_prob": 0.998955,
+      "negative_prob": 0.00104473
+    },
+    {
+      "comment_id": 0,
+      "content": "我的天啊！大学教授讲课都这么生硬的嘛？感觉像是念课本的机器，哎。",
+      "sentiment_value": 0,
+      "confidence": 0.999831,
+      "positive_prob": 7.59737e-05,
+      "negative_prob": 0.999924
+    },
+    {
+      "comment_id": 0,
+      "content": "学习是大有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.973006,
+      "positive_prob": 0.987853,
+      "negative_prob": 0.0121474
+    },
+    {
+      "comment_id": 0,
+      "content": "二元论就是错误的，没什么问题。",
+      "sentiment_value": 0,
+      "confidence": 0.755199,
+      "positive_prob": 0.110161,
+      "negative_prob": 0.889839
+    },
+    {
+      "comment_id": 0,
+      "content": "通俗易懂，讲解透彻",
+      "sentiment_value": 2,
+      "confidence": 0.986881,
+      "positive_prob": 0.994097,
+      "negative_prob": 0.00590337
+    },
+    {
+      "comment_id": 0,
+      "content": "课件内容和习题很不错，可以额外在课件授课视频中中多加几道习题用于一讲里面小节中的重点知识回顾",
+      "sentiment_value": 2,
+      "confidence": 0.999539,
+      "positive_prob": 0.999793,
+      "negative_prob": 0.00020731
+    },
+    {
+      "comment_id": 0,
+      "content": "教学浅显易懂，便于日常学习。",
+      "sentiment_value": 2,
+      "confidence": 0.996696,
+      "positive_prob": 0.998513,
+      "negative_prob": 0.00148679
+    },
+    {
+      "comment_id": 0,
+      "content": "课程的内容没的说，条理清楚，观念明晰，老师备课的提纲课件也能看得出来。但是能否是自然的讲课或者演讲，而不是念课呢？",
+      "sentiment_value": 2,
+      "confidence": 0.994528,
+      "positive_prob": 0.997538,
+      "negative_prob": 0.00246216
+    },
+    {
+      "comment_id": 0,
+      "content": "个人兴趣选择了马克思哲学这门课程，老师分析得很好，为我打开了得以进一步认识这位伟人的大门",
+      "sentiment_value": 2,
+      "confidence": 0.999932,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.07909e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "准确，精炼，解渴，有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.99524,
+      "positive_prob": 0.997858,
+      "negative_prob": 0.00214181
+    },
+    {
+      "comment_id": 0,
+      "content": "惊鸿一瞥。\n",
+      "sentiment_value": 2,
+      "confidence": 0.8836,
+      "positive_prob": 0.94762,
+      "negative_prob": 0.0523802
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好，仿佛又回到了中专上学时代，我一定好好学习",
+      "sentiment_value": 2,
+      "confidence": 0.999937,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.81966e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "什么是哲学？\n第一，哲学是智慧之学。\n第二，哲学是时代精神的精华。\n第三，哲学是世界观和方法论的统一。",
+      "sentiment_value": 2,
+      "confidence": 0.999105,
+      "positive_prob": 0.999597,
+      "negative_prob": 0.000402746
+    },
+    {
+      "comment_id": 0,
+      "content": "开阔视野，加深理解。",
+      "sentiment_value": 2,
+      "confidence": 0.871509,
+      "positive_prob": 0.942179,
+      "negative_prob": 0.0578208
+    },
+    {
+      "comment_id": 0,
+      "content": "念书本式的课程，很难坚持听下去以及听懂",
+      "sentiment_value": 2,
+      "confidence": 0.884846,
+      "positive_prob": 0.948181,
+      "negative_prob": 0.0518192
+    },
+    {
+      "comment_id": 0,
+      "content": "以前虽然学过，但有全新的感觉。很好！",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000102951
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的非常棒，我想好好学学，跟着学完",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.7198e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "之前学过马克思主义基本原理概论，有了一些基础，这次专门听讲马哲的课，感觉很棒，老师讲课结构严谨、内容清晰，自己受益很大。",
+      "sentiment_value": 2,
+      "confidence": 0.999861,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.25525e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉收获颇丰，希望快点更新！",
+      "sentiment_value": 2,
+      "confidence": 0.993647,
+      "positive_prob": 0.997141,
+      "negative_prob": 0.00285886
+    },
+    {
+      "comment_id": 0,
+      "content": "也有幸在mooc上学习过一些课程，但是给人的感觉是这样特意拍出来的课程，反而不如老师平时上课时讲的，平时上课比较天马行空，给人轻松，随意的感受，录制的课程反而太过于拘谨。\n",
+      "sentiment_value": 0,
+      "confidence": 0.173949,
+      "positive_prob": 0.371723,
+      "negative_prob": 0.628277
+    },
+    {
+      "comment_id": 0,
+      "content": "这是一门让人能获得智慧的科学。",
+      "sentiment_value": 2,
+      "confidence": 0.944217,
+      "positive_prob": 0.974898,
+      "negative_prob": 0.0251023
+    },
+    {
+      "comment_id": 0,
+      "content": "内容精炼，讲解清晰到位。学了后很有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.999895,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.7214e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很简要，希望能够再讲得更详细一些，",
+      "sentiment_value": 2,
+      "confidence": 0.974256,
+      "positive_prob": 0.988415,
+      "negative_prob": 0.011585
+    },
+    {
+      "comment_id": 0,
+      "content": "内容挻丰富的，值得推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999692,
+      "positive_prob": 0.999861,
+      "negative_prob": 0.00013862
+    },
+    {
+      "comment_id": 0,
+      "content": "慕课是一个很好的平台  很方便  也很实用  可以随时学习  也不影响工作",
+      "sentiment_value": 2,
+      "confidence": 0.999346,
+      "positive_prob": 0.999706,
+      "negative_prob": 0.000294227
+    },
+    {
+      "comment_id": 0,
+      "content": "总体上来说挺不错的。\n首先，从课程的内容上来说，具有较强的理论性，因此枯燥一些也是可能理解的。\n其次，本来排斥这方面的内容，但是认真去听之后，发现也不是很难，反而还会就课程内容联系自己的生活。也给自己制定计划等方面提供了不错的途径。",
+      "sentiment_value": 2,
+      "confidence": 0.999785,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.66145e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "使我感受到马克思主义哲学的无穷魅力。",
+      "sentiment_value": 2,
+      "confidence": 0.990041,
+      "positive_prob": 0.995518,
+      "negative_prob": 0.00448174
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容不错\n就是讲的方式单一了些",
+      "sentiment_value": 2,
+      "confidence": 0.996915,
+      "positive_prob": 0.998612,
+      "negative_prob": 0.00138818
+    },
+    {
+      "comment_id": 0,
+      "content": "结合实际工作，我有了不小的收受。尤其是辩证法部分。",
+      "sentiment_value": 1,
+      "confidence": 0.259521,
+      "positive_prob": 0.462976,
+      "negative_prob": 0.537024
+    },
+    {
+      "comment_id": 0,
+      "content": "还是可以的",
+      "sentiment_value": 2,
+      "confidence": 0.969172,
+      "positive_prob": 0.986127,
+      "negative_prob": 0.0138726
+    },
+    {
+      "comment_id": 0,
+      "content": "念课本式讲课很没意思",
+      "sentiment_value": 0,
+      "confidence": 0.977299,
+      "positive_prob": 0.0102153,
+      "negative_prob": 0.989785
+    },
+    {
+      "comment_id": 0,
+      "content": "真的很细致",
+      "sentiment_value": 2,
+      "confidence": 0.999759,
+      "positive_prob": 0.999892,
+      "negative_prob": 0.000108373
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很全，但不够深入。",
+      "sentiment_value": 2,
+      "confidence": 0.82139,
+      "positive_prob": 0.919626,
+      "negative_prob": 0.0803744
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，习题适当。讲课条理清晰",
+      "sentiment_value": 2,
+      "confidence": 0.998588,
+      "positive_prob": 0.999364,
+      "negative_prob": 0.000635564
+    },
+    {
+      "comment_id": 0,
+      "content": "可以，就是时间有点紧",
+      "sentiment_value": 2,
+      "confidence": 0.982598,
+      "positive_prob": 0.992169,
+      "negative_prob": 0.00783097
+    },
+    {
+      "comment_id": 0,
+      "content": "学到的知识很棒，感觉丰富了课堂知识。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999622,
+      "positive_prob": 0.99983,
+      "negative_prob": 0.000170182
+    },
+    {
+      "comment_id": 0,
+      "content": "引经据典，深入浅出；信息海量，视角生动；紧贴时代，导向鲜明。乐见这样的组织教学。一直打call.",
+      "sentiment_value": 2,
+      "confidence": 0.999644,
+      "positive_prob": 0.99984,
+      "negative_prob": 0.000160382
+    },
+    {
+      "comment_id": 0,
+      "content": "本人也是后来才参加的这门马克思主义哲学原理精髓，教授老师讲的也很好，本人确实很喜欢这门课。",
+      "sentiment_value": 2,
+      "confidence": 0.99988,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.39455e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999951,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.21253e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很精彩！但才九讲怕不全面。",
+      "sentiment_value": 2,
+      "confidence": 0.946804,
+      "positive_prob": 0.976062,
+      "negative_prob": 0.0239384
+    },
+    {
+      "comment_id": 0,
+      "content": "可以 学到很多有关哲学的知识",
+      "sentiment_value": 2,
+      "confidence": 0.999121,
+      "positive_prob": 0.999605,
+      "negative_prob": 0.000395368
+    },
+    {
+      "comment_id": 0,
+      "content": "跟着老师的思路听，感觉能听懂。",
+      "sentiment_value": 2,
+      "confidence": 0.997866,
+      "positive_prob": 0.99904,
+      "negative_prob": 0.000960278
+    },
+    {
+      "comment_id": 0,
+      "content": "太好了，正好用于面试。",
+      "sentiment_value": 2,
+      "confidence": 0.999602,
+      "positive_prob": 0.999821,
+      "negative_prob": 0.000179176
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们讲得确实挺不错的，感谢，感谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999158,
+      "positive_prob": 0.999621,
+      "negative_prob": 0.000378885
+    },
+    {
+      "comment_id": 0,
+      "content": "棒！强烈推荐",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.9061e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "主要框架有了，但是细微处体会不到。",
+      "sentiment_value": 2,
+      "confidence": 0.440254,
+      "positive_prob": 0.748115,
+      "negative_prob": 0.251886
+    },
+    {
+      "comment_id": 0,
+      "content": "优质课程，很大收获，感谢老师的辛苦付出。",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.3414e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程补充了课堂上没有的部分，而且讲解精到，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.983022,
+      "positive_prob": 0.99236,
+      "negative_prob": 0.00764033
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很好，让我深刻认识了马克思主义哲学。增长了不少见识。尤其是辩证法和唯物主义的内容。",
+      "sentiment_value": 2,
+      "confidence": 0.991359,
+      "positive_prob": 0.996111,
+      "negative_prob": 0.00388869
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.999966,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.53342e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这么多年，多次学习这门课程，这次学习感觉同以往最大的不同就是，讲解的较为深刻，理论性较强，是对马克思主义理论学习的一次提高。",
+      "sentiment_value": 2,
+      "confidence": 0.997771,
+      "positive_prob": 0.998997,
+      "negative_prob": 0.0010031
+    },
+    {
+      "comment_id": 0,
+      "content": "好。。。。。。。。。。。",
+      "sentiment_value": 2,
+      "confidence": 0.98983,
+      "positive_prob": 0.995423,
+      "negative_prob": 0.00457665
+    },
+    {
+      "comment_id": 0,
+      "content": "赵 士发老师讲的很好，那个讲师差多了\n",
+      "sentiment_value": 2,
+      "confidence": 0.865637,
+      "positive_prob": 0.939537,
+      "negative_prob": 0.0604634
+    },
+    {
+      "comment_id": 0,
+      "content": "内容对我很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999395,
+      "positive_prob": 0.999728,
+      "negative_prob": 0.00027226
+    },
+    {
+      "comment_id": 0,
+      "content": "教师的理论知识很丰富，讲解很清晰到位，也很精彩，虽然被大量专业名词绕的晕头转向，但我还是有收获的。还要继续学习。",
+      "sentiment_value": 2,
+      "confidence": 0.999818,
+      "positive_prob": 0.999918,
+      "negative_prob": 8.19987e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，讲解清晰",
+      "sentiment_value": 2,
+      "confidence": 0.99985,
+      "positive_prob": 0.999932,
+      "negative_prob": 6.75626e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好，非常好，超赞",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.18209e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解透彻，容易理解。",
+      "sentiment_value": 2,
+      "confidence": 0.641579,
+      "positive_prob": 0.838711,
+      "negative_prob": 0.161289
+    },
+    {
+      "comment_id": 0,
+      "content": "希望以后课程更加丰富和多样，成为学习的第一网络平台",
+      "sentiment_value": 2,
+      "confidence": 0.984108,
+      "positive_prob": 0.992849,
+      "negative_prob": 0.00715126
+    },
+    {
+      "comment_id": 0,
+      "content": "这门课程真的让我明白了许多人生真理。",
+      "sentiment_value": 1,
+      "confidence": 0.579384,
+      "positive_prob": 0.478969,
+      "negative_prob": 0.521031
+    },
+    {
+      "comment_id": 0,
+      "content": "唯物主义就是不管你认不认同，他就在哪里",
+      "sentiment_value": 0,
+      "confidence": 0.828825,
+      "positive_prob": 0.077029,
+      "negative_prob": 0.922971
+    },
+    {
+      "comment_id": 0,
+      "content": "我是初中生，对哲学特别感兴趣，苦于没有合适的书籍和课程。觉得教授讲的很通俗易懂",
+      "sentiment_value": 2,
+      "confidence": 0.985973,
+      "positive_prob": 0.993688,
+      "negative_prob": 0.00631196
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢马克思加油学吧",
+      "sentiment_value": 2,
+      "confidence": 0.996533,
+      "positive_prob": 0.99844,
+      "negative_prob": 0.00156011
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒，内容很精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.66085e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师课程条理清晰，内容丰富，很适合民主党派人士学习。谢谢老师。",
+      "sentiment_value": 2,
+      "confidence": 0.999934,
+      "positive_prob": 0.99997,
+      "negative_prob": 2.94433e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常详细呀",
+      "sentiment_value": 2,
+      "confidence": 0.999288,
+      "positive_prob": 0.99968,
+      "negative_prob": 0.000320236
+    },
+    {
+      "comment_id": 0,
+      "content": "通过学习我理解了什么是哲学原理，老师讲的也很详细，值得反复观看学习",
+      "sentiment_value": 2,
+      "confidence": 0.999868,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.9322e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好，系统的讲述了哲学的知识，讲的是主流的看法，个人启发很大。",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.80662e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "条例清晰，非常有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999639,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000162702
+    },
+    {
+      "comment_id": 0,
+      "content": "总体讲不错。",
+      "sentiment_value": 2,
+      "confidence": 0.992288,
+      "positive_prob": 0.996529,
+      "negative_prob": 0.0034706
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，形式多样，收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.999719,
+      "positive_prob": 0.999874,
+      "negative_prob": 0.000126297
+    },
+    {
+      "comment_id": 0,
+      "content": "内容受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.99939,
+      "positive_prob": 0.999725,
+      "negative_prob": 0.000274547
+    },
+    {
+      "comment_id": 0,
+      "content": "在课程的一些章节运用了一些诸如正反例、先行组织者等之类的策略，学习新知识时不会盲目，能更好的把所学的新知识融入自己的知识体系，太棒啦！",
+      "sentiment_value": 2,
+      "confidence": 0.999879,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.43437e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "能够继续学习马克思主义哲学相关知识，聆听专家讲课的逻辑和方法，收益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.99896,
+      "positive_prob": 0.999532,
+      "negative_prob": 0.000468007
+    },
+    {
+      "comment_id": 0,
+      "content": "将所有视频课程都学完了，当然没有听懂全部内容，但还是增加了许多知识和认识，非常感谢两位老师的讲解。",
+      "sentiment_value": 2,
+      "confidence": 0.999918,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.70431e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "开设这门课就是最好的感受",
+      "sentiment_value": 2,
+      "confidence": 0.99685,
+      "positive_prob": 0.998582,
+      "negative_prob": 0.00141768
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很详细，很有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999929,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.20819e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习内容精练，讲解透彻，很喜欢。",
+      "sentiment_value": 2,
+      "confidence": 0.999822,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.02165e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "生动具体，将理论性问题具体讲述，最容易让学生抓住重点，思维开阔，，产生浓厚的兴趣。",
+      "sentiment_value": 2,
+      "confidence": 0.835131,
+      "positive_prob": 0.925809,
+      "negative_prob": 0.0741913
+    },
+    {
+      "comment_id": 0,
+      "content": "马克思主义对每一个中国人都影响很大，该课程能让我们更加了解哲学与人",
+      "sentiment_value": 2,
+      "confidence": 0.941429,
+      "positive_prob": 0.973643,
+      "negative_prob": 0.0263568
+    },
+    {
+      "comment_id": 0,
+      "content": "可以学到很多新知识，补充自己的知识盲区",
+      "sentiment_value": 2,
+      "confidence": 0.96843,
+      "positive_prob": 0.985793,
+      "negative_prob": 0.0142067
+    },
+    {
+      "comment_id": 0,
+      "content": "脱离马克思哲学的2000多年的西方哲学背景，上百万字的马哲原著来讲发展的，全面的，科学的马哲是不是本身就是一种片面的，孤立的，形而上学的",
+      "sentiment_value": 2,
+      "confidence": 0.973131,
+      "positive_prob": 0.987909,
+      "negative_prob": 0.0120911
+    },
+    {
+      "comment_id": 0,
+      "content": "介绍的很系统，逻辑性强，对从整体上了解马哲很有帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.99894,
+      "positive_prob": 0.999523,
+      "negative_prob": 0.000476841
+    },
+    {
+      "comment_id": 0,
+      "content": "开启了一个全新的世界，让自身对于很多事物的认知进入了一个新的层面，有种相见恨晚的感觉，不愧是智慧之学！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40622e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错，对马克思主义基本理论的哲学部分掌握很好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103164
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解深入浅出，条理清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.983428,
+      "positive_prob": 0.992542,
+      "negative_prob": 0.00745759
+    },
+    {
+      "comment_id": 0,
+      "content": "内容充实，感触深刻",
+      "sentiment_value": 2,
+      "confidence": 0.999939,
+      "positive_prob": 0.999973,
+      "negative_prob": 2.75037e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲课只讲书面原理，不结合生活实际，没有具体例子，让人期末复习背背还可以，无法将马克思主义哲学对生活的巨大指导意义表现出来，不能让人提起对该丰富的原理的兴趣。",
+      "sentiment_value": 0,
+      "confidence": 0.770586,
+      "positive_prob": 0.103236,
+      "negative_prob": 0.896764
+    },
+    {
+      "comment_id": 0,
+      "content": "it is very good",
+      "sentiment_value": 2,
+      "confidence": 0.95745,
+      "positive_prob": 0.980853,
+      "negative_prob": 0.0191474
+    },
+    {
+      "comment_id": 0,
+      "content": "这不就是在念知识点",
+      "sentiment_value": 2,
+      "confidence": 0.388758,
+      "positive_prob": 0.724941,
+      "negative_prob": 0.275059
+    },
+    {
+      "comment_id": 0,
+      "content": "感谢老师的讲解",
+      "sentiment_value": 2,
+      "confidence": 0.999767,
+      "positive_prob": 0.999895,
+      "negative_prob": 0.000104921
+    },
+    {
+      "comment_id": 0,
+      "content": "看出来老师在很认真的念ppt 如果能结合实际举个例子啥的就更好了",
+      "sentiment_value": 2,
+      "confidence": 0.8732,
+      "positive_prob": 0.94294,
+      "negative_prob": 0.0570599
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒的课！看完觉得长智慧。老师的讲解循循善诱，环环相扣，逻辑线清楚，细节注重，几乎是做了完全的摘抄笔记。听了一半，大开的纸正反面写了十几张。每天醒来第一件事就是学习马克思主义。老师讲得很深入。让我明白了哲学的发展历程和马克思哲学的特点和先进性。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.40078e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很多专业术语听不懂，分不清哪些是专业术语和老师描述的词语，希望讲解的能具体一点，可以用现实的例子通俗地来举例说明，而不是自说自话，如果说天资不聪慧的人没资格学哲学的话，那这门课是不是还要筛选学生？每当一个专业术语出现我就在网上查其含义，但是鱼龙混杂的解释让人摸不到头脑，很希望老师能用自己的语言而不是教科书式的复读来传授知识。本人比较喜欢李永乐老师，因为无论怎样的问题，他都能用很具体的现实的例子加以通俗地说明，这样学生们更能通俗地理解，我真的不懂老师这样背书有什么教育的意义？或许我最烦的就是这种背书似的教学，我觉得一个问题你几句话就能说明白了，为什么要大幅篇章地说一些难懂的词汇？思维和存在，这个问题你还没解释清楚呢，我觉得我要是理解了，我能把一个小白能讲的明明白白，而且不需要花什么时间，课堂必须要这样有板有眼的上么？不能举几个有趣的例子来说明么？老师能认识到这方面吗？我发现很多老师都这样，他们为什么不能“轻松”上课呢？学生也能轻松理解知识，而不是自己上网查找，查的答案也不知道对不对，也不懂自己到底理解没理解，背书式教育这是现代教育通病，我看好李永乐老师。虽然他不教哲学。",
+      "sentiment_value": 0,
+      "confidence": 0.849425,
+      "positive_prob": 0.0677589,
+      "negative_prob": 0.932241
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得\n很棒\n",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.93547e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "怎么下载不了",
+      "sentiment_value": 0,
+      "confidence": 0.987686,
+      "positive_prob": 0.00554109,
+      "negative_prob": 0.994459
+    },
+    {
+      "comment_id": 0,
+      "content": "很好质量很过硬",
+      "sentiment_value": 2,
+      "confidence": 0.999788,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.55677e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "比较系统讲解，学习了。",
+      "sentiment_value": 2,
+      "confidence": 0.669798,
+      "positive_prob": 0.851409,
+      "negative_prob": 0.148591
+    },
+    {
+      "comment_id": 0,
+      "content": "\n1.1 哲学的对象和历史演变\n\n1.2  哲学的性质、特点与功能\n\n1.3  哲学的基本问题和派别",
+      "sentiment_value": 2,
+      "confidence": 0.92785,
+      "positive_prob": 0.967533,
+      "negative_prob": 0.0324674
+    },
+    {
+      "comment_id": 0,
+      "content": "教授讲的非常好！共产党员都要经常学习哲学课，普通老百姓也要学！",
+      "sentiment_value": 2,
+      "confidence": 0.999553,
+      "positive_prob": 0.999799,
+      "negative_prob": 0.000201417
+    },
+    {
+      "comment_id": 0,
+      "content": "层次结构清晰",
+      "sentiment_value": 2,
+      "confidence": 0.998091,
+      "positive_prob": 0.999141,
+      "negative_prob": 0.000858866
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的verygood\n            ",
+      "sentiment_value": 2,
+      "confidence": 0.999779,
+      "positive_prob": 0.9999,
+      "negative_prob": 9.95965e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "系统、全面、协调",
+      "sentiment_value": 2,
+      "confidence": 0.999017,
+      "positive_prob": 0.999558,
+      "negative_prob": 0.000442406
+    },
+    {
+      "comment_id": 0,
+      "content": "谢谢老师们的艰苦付出，马克思哲学是一门能够指导生活的学科。",
+      "sentiment_value": 2,
+      "confidence": 0.999498,
+      "positive_prob": 0.999774,
+      "negative_prob": 0.000225944
+    },
+    {
+      "comment_id": 0,
+      "content": "还可以，讲的很清楚",
+      "sentiment_value": 2,
+      "confidence": 0.962481,
+      "positive_prob": 0.983117,
+      "negative_prob": 0.0168833
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52235e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好好哈哈哈哈哈\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.99975,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000112308
+    },
+    {
+      "comment_id": 0,
+      "content": "经历学习和工作越久越明白哲学的价值，感谢慕课让我再次回归经典哲学",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.93147e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "有很强的借鉴意义",
+      "sentiment_value": 2,
+      "confidence": 0.990606,
+      "positive_prob": 0.995773,
+      "negative_prob": 0.00422708
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的真好。",
+      "sentiment_value": 2,
+      "confidence": 0.997873,
+      "positive_prob": 0.999043,
+      "negative_prob": 0.000957272
+    },
+    {
+      "comment_id": 0,
+      "content": "每门课最好有配套教材！！",
+      "sentiment_value": 2,
+      "confidence": 0.998313,
+      "positive_prob": 0.999241,
+      "negative_prob": 0.000759108
+    },
+    {
+      "comment_id": 0,
+      "content": "赵老师讲的太好了",
+      "sentiment_value": 2,
+      "confidence": 0.999749,
+      "positive_prob": 0.999887,
+      "negative_prob": 0.00011308
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅啊",
+      "sentiment_value": 2,
+      "confidence": 0.997755,
+      "positive_prob": 0.99899,
+      "negative_prob": 0.00101036
+    },
+    {
+      "comment_id": 0,
+      "content": "很多评论就是马克思哲学所需要的最好的例子。值得细品。",
+      "sentiment_value": 2,
+      "confidence": 0.992359,
+      "positive_prob": 0.996562,
+      "negative_prob": 0.00343825
+    },
+    {
+      "comment_id": 0,
+      "content": "好的大学没有围墙",
+      "sentiment_value": 2,
+      "confidence": 0.932755,
+      "positive_prob": 0.96974,
+      "negative_prob": 0.0302602
+    },
+    {
+      "comment_id": 0,
+      "content": "更深的认识了哲学，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.5219e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "马克思主义中国化的必要途径。是实现马克思主义时代根本要求就是反映时代精神、回答时代课题、引领时代潮流，推动马克思主义与时俱进。",
+      "sentiment_value": 2,
+      "confidence": 0.96197,
+      "positive_prob": 0.982886,
+      "negative_prob": 0.0171137
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常精彩，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.45586e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "我就是怼热评关于物质为第一性催生了拜金主义，精神为第一性催生了理想主义。\n可笑，说的过于绝对，有逻辑上的错误",
+      "sentiment_value": 0,
+      "confidence": 0.979776,
+      "positive_prob": 0.00910084,
+      "negative_prob": 0.990899
+    },
+    {
+      "comment_id": 0,
+      "content": "真的非常棒\n",
+      "sentiment_value": 2,
+      "confidence": 0.999826,
+      "positive_prob": 0.999922,
+      "negative_prob": 7.83555e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "我就知道评论区又要蹦出来一堆人，以动力来源的问题攻击马克思主义。没事啊，目的论也一样可以攻击马克思主义。尽管开腔～",
+      "sentiment_value": 0,
+      "confidence": 0.705509,
+      "positive_prob": 0.132521,
+      "negative_prob": 0.867479
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很好啊",
+      "sentiment_value": 2,
+      "confidence": 0.99904,
+      "positive_prob": 0.999568,
+      "negative_prob": 0.000431884
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉挺好的，个别内容少点。",
+      "sentiment_value": 2,
+      "confidence": 0.992761,
+      "positive_prob": 0.996743,
+      "negative_prob": 0.00325736
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多。",
+      "sentiment_value": 2,
+      "confidence": 0.882185,
+      "positive_prob": 0.946983,
+      "negative_prob": 0.0530168
+    },
+    {
+      "comment_id": 0,
+      "content": "henhao\n",
+      "sentiment_value": 2,
+      "confidence": 0.995281,
+      "positive_prob": 0.997876,
+      "negative_prob": 0.00212354
+    },
+    {
+      "comment_id": 0,
+      "content": "对人性本质，马克思的理解是两个维度的：\n1、从理想的角度看，马克思认为未来实现人类解放的人是扬弃了异化的、从事自由自觉活动的人，也是实现了人与自然、人与社会、人与人全面统一的人，是实现了自己全面本质的总体的人。\n2、从现实角度看，马克思认为人是“一切社会关系的总和”。",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132465
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很适合学习",
+      "sentiment_value": 2,
+      "confidence": 0.999874,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.68839e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "视频不能重复看。",
+      "sentiment_value": 0,
+      "confidence": 0.992208,
+      "positive_prob": 0.00350614,
+      "negative_prob": 0.996494
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，赞赞",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.96053e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "用官方的角度讨论哲学，注定角度只有一个，那就是官方角度，那民间角度会不会被同化，同化了，不就是变成规矩的小孩子，没有创造性思维，那样该如何和国家的创新力对接，又如何更好的为实现社会主义中国梦添砖加瓦！这是一个问题！",
+      "sentiment_value": 0,
+      "confidence": 0.75415,
+      "positive_prob": 0.110633,
+      "negative_prob": 0.889367
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉念书成分比较多",
+      "sentiment_value": 2,
+      "confidence": 0.907243,
+      "positive_prob": 0.958259,
+      "negative_prob": 0.0417407
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999845,
+      "positive_prob": 0.99993,
+      "negative_prob": 6.96593e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "授课方式新颖，内容优质",
+      "sentiment_value": 2,
+      "confidence": 0.999864,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.13158e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "现在的社会上刮起了一股‘妖风’，民间的思想开始‘尊孔复古’，打着‘弘扬传统’的旗号去‘反马’。就传统文化方面，我们国家一贯奉行批判继承，只有台美豢养的那些汉奸学者才会尊孔复古。有些国学群宣扬西方自由民主，甚至攻击国家，究竟是什么人在指使，一目了然。",
+      "sentiment_value": 0,
+      "confidence": 0.287984,
+      "positive_prob": 0.320407,
+      "negative_prob": 0.679593
+    },
+    {
+      "comment_id": 0,
+      "content": "逻辑清晰，讲解有力！",
+      "sentiment_value": 2,
+      "confidence": 0.999907,
+      "positive_prob": 0.999958,
+      "negative_prob": 4.19279e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "怼热评，你真的了解马克思主义哲学吗？这都是什么小学生发言啊，书你都没看完吧？竟然还这么高赞，就离谱。",
+      "sentiment_value": 0,
+      "confidence": 0.983051,
+      "positive_prob": 0.00762706,
+      "negative_prob": 0.992373
+    },
+    {
+      "comment_id": 0,
+      "content": "无论内容组织还是授课方式，我都受益匪浅，对马克思主义哲学有了更深的认识。",
+      "sentiment_value": 2,
+      "confidence": 0.999613,
+      "positive_prob": 0.999826,
+      "negative_prob": 0.000174098
+    },
+    {
+      "comment_id": 0,
+      "content": "照本宣科，国家精品课的要求下线低的超出想象。",
+      "sentiment_value": 0,
+      "confidence": 0.225073,
+      "positive_prob": 0.348717,
+      "negative_prob": 0.651283
+    },
+    {
+      "comment_id": 0,
+      "content": "课程讲的很详细，值得学习",
+      "sentiment_value": 2,
+      "confidence": 0.999899,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.52047e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好，懂得了很多",
+      "sentiment_value": 2,
+      "confidence": 0.999891,
+      "positive_prob": 0.999951,
+      "negative_prob": 4.88666e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，对自己很好帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999755,
+      "positive_prob": 0.99989,
+      "negative_prob": 0.000110081
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52236e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师教的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999929,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.1877e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52236e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的详细",
+      "sentiment_value": 2,
+      "confidence": 0.999546,
+      "positive_prob": 0.999796,
+      "negative_prob": 0.000204247
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好！很有启发性！讲的很有条理！",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.09253e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常棒，让我学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.25602e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "此课程讲的太好了",
+      "sentiment_value": 2,
+      "confidence": 0.999116,
+      "positive_prob": 0.999602,
+      "negative_prob": 0.000397719
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 0,
+      "content": "实践是人类最为熟悉的活动唯物主义就真的正确吗，不可认识论与二元论就是完全错误的吗，老师的观点很官方政治正确，但总觉得少了点什么，我们在时代的影响下的确会有思维的偏向，哲学本就是自由之学，不应该如此断定某种思想正确与错误。",
+      "sentiment_value": 0,
+      "confidence": 0.282213,
+      "positive_prob": 0.323004,
+      "negative_prob": 0.676996
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，很棒，很nice",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.3205e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "学习MOOC《马克思主义哲学原理精粹九讲》受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999317,
+      "positive_prob": 0.999693,
+      "negative_prob": 0.000307189
+    },
+    {
+      "comment_id": 0,
+      "content": "课程讲述逻辑清晰，结构明确，受益良多！",
+      "sentiment_value": 2,
+      "confidence": 0.999932,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.06912e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "明明说的很好，却被批判，比如前面的热评在怼这个课，很有可能就是第五纵队。更加说明反动分子害怕了。",
+      "sentiment_value": 0,
+      "confidence": 0.99323,
+      "positive_prob": 0.00304662,
+      "negative_prob": 0.996953
+    },
+    {
+      "comment_id": 0,
+      "content": "哲学也是门生活艺术",
+      "sentiment_value": 2,
+      "confidence": 0.99917,
+      "positive_prob": 0.999626,
+      "negative_prob": 0.000373566
+    },
+    {
+      "comment_id": 0,
+      "content": "很充实，收获很多。",
+      "sentiment_value": 2,
+      "confidence": 0.999485,
+      "positive_prob": 0.999768,
+      "negative_prob": 0.000231964
+    },
+    {
+      "comment_id": 0,
+      "content": "太棒了，老师讲课看似很多专业名词，但是听下来都能听懂，算是深入浅出了",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.28103e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "有主题，有脉络，很清晰直观地接触到马克思主义，并能从最核心的实践去理解马克思主义",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.58628e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "清楚明白，引经据典，很有启发",
+      "sentiment_value": 2,
+      "confidence": 0.99406,
+      "positive_prob": 0.997327,
+      "negative_prob": 0.00267307
+    },
+    {
+      "comment_id": 0,
+      "content": "相当详实，讲解的也很透彻。马克思主义是实践哲学，这也就意味者一些问题上的选择具有现实性而背离永恒，这看似降了格调，实际上确实马克思真正伟大的地方。扣一分，主要是这位老师在判断上的随意，令我感觉像是小孩儿的方法……实际可能是教条主义的一种表现。一位哲学家在一两句话中就将柏拉图，休谟，笛卡尔这些伟大的哲学家丢进了垃圾桶，实在是对自己的不负责呀。还有多次讲到形而上学，那至少应该要将形而上学唯物主义（机械唯物主义）和形而上学（哲学中的一个门类）做一下区别解释的。",
+      "sentiment_value": 2,
+      "confidence": 0.833688,
+      "positive_prob": 0.925159,
+      "negative_prob": 0.0748405
+    },
+    {
+      "comment_id": 0,
+      "content": "对马克思主义哲学原理有了新的认识和理解，特别是哲学的涵义",
+      "sentiment_value": 2,
+      "confidence": 0.999293,
+      "positive_prob": 0.999682,
+      "negative_prob": 0.00031831
+    },
+    {
+      "comment_id": 0,
+      "content": "好唔好超出预期\n",
+      "sentiment_value": 0,
+      "confidence": 0.979641,
+      "positive_prob": 0.00916157,
+      "negative_prob": 0.990838
+    },
+    {
+      "comment_id": 0,
+      "content": "第一次参加慕课，不知道不参加互评就没有分数。。。唉。。。",
+      "sentiment_value": 0,
+      "confidence": 0.970893,
+      "positive_prob": 0.0130981,
+      "negative_prob": 0.986902
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，就是忘记申请证书了\n",
+      "sentiment_value": 2,
+      "confidence": 0.999888,
+      "positive_prob": 0.99995,
+      "negative_prob": 5.02121e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多，厘清了很多以前不知道的概念\n",
+      "sentiment_value": 2,
+      "confidence": 0.884446,
+      "positive_prob": 0.948001,
+      "negative_prob": 0.0519994
+    },
+    {
+      "comment_id": 0,
+      "content": "讲授认真，严谨，内容准备易于理解，逻辑清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.999305,
+      "positive_prob": 0.999687,
+      "negative_prob": 0.000312731
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999782,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.82547e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解精炼，通俗易懂，体现了马克思主义哲学原理的精粹内容。",
+      "sentiment_value": 2,
+      "confidence": 0.984075,
+      "positive_prob": 0.992834,
+      "negative_prob": 0.00716609
+    },
+    {
+      "comment_id": 0,
+      "content": "老师简单但深入的讲解，如果PPT再丰富一点就好了。",
+      "sentiment_value": 2,
+      "confidence": 0.941415,
+      "positive_prob": 0.973637,
+      "negative_prob": 0.0263633
+    },
+    {
+      "comment_id": 0,
+      "content": "授课方式单一，但内容体系建构的很好",
+      "sentiment_value": 2,
+      "confidence": 0.989763,
+      "positive_prob": 0.995393,
+      "negative_prob": 0.00460668
+    },
+    {
+      "comment_id": 0,
+      "content": "赵教授您好，您能多发点讲理论与举实例相结合的教学视频么？ 理论性强，很多地方理解不了或者不到位。谢谢！",
+      "sentiment_value": 2,
+      "confidence": 0.162081,
+      "positive_prob": 0.622936,
+      "negative_prob": 0.377064
+    },
+    {
+      "comment_id": 0,
+      "content": "较系统建立马克思主义原理的基本框架",
+      "sentiment_value": 2,
+      "confidence": 0.691992,
+      "positive_prob": 0.861397,
+      "negative_prob": 0.138603
+    },
+    {
+      "comment_id": 0,
+      "content": "醍醐灌顶，收获颇丰！",
+      "sentiment_value": 2,
+      "confidence": 0.999381,
+      "positive_prob": 0.999722,
+      "negative_prob": 0.000278506
+    },
+    {
+      "comment_id": 0,
+      "content": "老师逻辑清晰、内容精干，娓娓道来，感觉如浴春风，学到了以前不敢学的内容，提升了自己看待事物的层次和深度。",
+      "sentiment_value": 2,
+      "confidence": 0.999945,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.45821e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 0,
+      "content": "太书面语了，不如自己读书。听着想睡觉。",
+      "sentiment_value": 0,
+      "confidence": 0.990335,
+      "positive_prob": 0.00434907,
+      "negative_prob": 0.995651
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20568e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "系统的学习了马克思主义哲学原理，让我受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999595,
+      "positive_prob": 0.999818,
+      "negative_prob": 0.000182279
+    },
+    {
+      "comment_id": 0,
+      "content": "能更启发我对现实生活进行深入的思考。",
+      "sentiment_value": 2,
+      "confidence": 0.98856,
+      "positive_prob": 0.994852,
+      "negative_prob": 0.00514804
+    },
+    {
+      "comment_id": 0,
+      "content": "非常清楚！",
+      "sentiment_value": 2,
+      "confidence": 0.983703,
+      "positive_prob": 0.992666,
+      "negative_prob": 0.00733369
+    },
+    {
+      "comment_id": 0,
+      "content": "赵老师讲得很好，有水平！强，点赞，",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.0991e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很好，学习方法也不错",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.06021e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了非常多的马克思主义哲学知识，以后一定要把其他的几期课程学完！",
+      "sentiment_value": 2,
+      "confidence": 0.999123,
+      "positive_prob": 0.999605,
+      "negative_prob": 0.00039456
+    },
+    {
+      "comment_id": 0,
+      "content": "比较受用。",
+      "sentiment_value": 2,
+      "confidence": 0.129635,
+      "positive_prob": 0.608336,
+      "negative_prob": 0.391664
+    },
+    {
+      "comment_id": 0,
+      "content": "引人思考，很好。\n课程有点快，知识点之间没有过渡。\nAPP方面，如果上课和看PPT可以同一个窗口打开就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.982887,
+      "positive_prob": 0.992299,
+      "negative_prob": 0.00770097
+    },
+    {
+      "comment_id": 0,
+      "content": "评论里纠结唯物唯心的同学有两种错误的思想1.只肯定唯物主义太片面2.唯物主义是拜金主义。这两种思想显然是曲解唯物主义的。首先唯物唯心的是本体论问题上的差异，关注的仅仅是何者为第一性的问题，即世界上先有物质还是先有精神，超出这个范畴谈论唯物唯心毫无意义。其次说唯物主义就只关注物质，是拜金主义的说法更是赤裸裸地污蔑，断章取义地理解为“唯物质主义”，完全是无知愚昧的看法，其错误还是将“唯物”肤浅地理解为“唯有物质”的庸俗论断。偏见是进步最大的敌人，断章取义自以为则是浅薄的体现。\n",
+      "sentiment_value": 0,
+      "confidence": 0.998734,
+      "positive_prob": 0.000569506,
+      "negative_prob": 0.99943
+    },
+    {
+      "comment_id": 0,
+      "content": "更加系统的认识到马克思主义哲学的意义。",
+      "sentiment_value": 2,
+      "confidence": 0.93071,
+      "positive_prob": 0.968819,
+      "negative_prob": 0.0311807
+    },
+    {
+      "comment_id": 0,
+      "content": "赵士发教授的哲学课很棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999827,
+      "positive_prob": 0.999922,
+      "negative_prob": 7.76895e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解深入浅出，让我深受启发",
+      "sentiment_value": 2,
+      "confidence": 0.99924,
+      "positive_prob": 0.999658,
+      "negative_prob": 0.000341876
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.923002,
+      "positive_prob": 0.965351,
+      "negative_prob": 0.0346493
+    },
+    {
+      "comment_id": 0,
+      "content": "哈哈哈哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.974361,
+      "positive_prob": 0.988462,
+      "negative_prob": 0.0115377
+    },
+    {
+      "comment_id": 0,
+      "content": "没有实例，很空。",
+      "sentiment_value": 0,
+      "confidence": 0.868351,
+      "positive_prob": 0.059242,
+      "negative_prob": 0.940758
+    },
+    {
+      "comment_id": 0,
+      "content": "照本宣科，朗读课件",
+      "sentiment_value": 2,
+      "confidence": 0.466409,
+      "positive_prob": 0.759884,
+      "negative_prob": 0.240116
+    },
+    {
+      "comment_id": 0,
+      "content": "好，老师讲得挺好的，通俗易懂",
+      "sentiment_value": 2,
+      "confidence": 0.999896,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.67563e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "让我更准确地把握马哲",
+      "sentiment_value": 2,
+      "confidence": 0.914715,
+      "positive_prob": 0.961622,
+      "negative_prob": 0.0383781
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很细致，感触非常深",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.00085e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "我收获了很多！",
+      "sentiment_value": 2,
+      "confidence": 0.994685,
+      "positive_prob": 0.997608,
+      "negative_prob": 0.00239173
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，条理清晰",
+      "sentiment_value": 2,
+      "confidence": 0.998178,
+      "positive_prob": 0.99918,
+      "negative_prob": 0.000819683
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得老师讲的特别好 内容也很到位 很易于理解",
+      "sentiment_value": 2,
+      "confidence": 0.999945,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.4648e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容充实易懂",
+      "sentiment_value": 2,
+      "confidence": 0.996976,
+      "positive_prob": 0.998639,
+      "negative_prob": 0.00136085
+    },
+    {
+      "comment_id": 0,
+      "content": "内容生动，讲课有趣",
+      "sentiment_value": 2,
+      "confidence": 0.994312,
+      "positive_prob": 0.99744,
+      "negative_prob": 0.00255983
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排紧凑，老师授课水平高，内容精彩！",
+      "sentiment_value": 2,
+      "confidence": 0.999461,
+      "positive_prob": 0.999758,
+      "negative_prob": 0.000242355
+    },
+    {
+      "comment_id": 0,
+      "content": "让我们更加深入了解了马克思主义的更多内容！",
+      "sentiment_value": 2,
+      "confidence": 0.976477,
+      "positive_prob": 0.989415,
+      "negative_prob": 0.0105854
+    },
+    {
+      "comment_id": 0,
+      "content": "可以学习到不一样的知识\n",
+      "sentiment_value": 2,
+      "confidence": 0.998599,
+      "positive_prob": 0.99937,
+      "negative_prob": 0.00063035
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒很有逻辑体系的一次课程！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.75965e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "太棒了也是\n",
+      "sentiment_value": 2,
+      "confidence": 0.99963,
+      "positive_prob": 0.999834,
+      "negative_prob": 0.000166316
+    },
+    {
+      "comment_id": 0,
+      "content": "名校课程资源非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999815,
+      "positive_prob": 0.999917,
+      "negative_prob": 8.32283e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很有用，学习到了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.999762,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000106971
+    },
+    {
+      "comment_id": 0,
+      "content": "授课内容清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999705,
+      "positive_prob": 0.999867,
+      "negative_prob": 0.000132665
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很丰富，讲解也很通俗，我一个外专业的收获也非常多",
+      "sentiment_value": 2,
+      "confidence": 0.99982,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.08242e-05
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+requests==2.31.0
+chardet==5.2.0
+jieba==0.42.1
+wordcloud==1.8.2.2
+matplotlib==3.7.1
+numpy==1.24.3
+pandas==2.0.1
+scikit-learn==1.2.2
+pymysql==1.1.0
+mysql-connector-python==8.0.33
+tqdm==4.65.0

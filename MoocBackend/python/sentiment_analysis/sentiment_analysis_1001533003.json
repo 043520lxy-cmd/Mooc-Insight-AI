@@ -1,0 +1,12 @@
+{
+  "course_id": 1001533003,
+  "total_comments": 0,
+  "sentiment_distribution": {
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0
+  },
+  "avg_sentiment_score": 0.0,
+  "detailed_results": [],
+  "error": "找不到评论数据文件: D:\\MoocProject\\MoocBackend\\python\\data\\comments_1001533003.json"
+}

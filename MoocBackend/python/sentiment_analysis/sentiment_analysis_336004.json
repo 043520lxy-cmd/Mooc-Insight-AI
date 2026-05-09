@@ -1,0 +1,3342 @@
+{
+  "course_id": 336004,
+  "total_comments": 425,
+  "filtered_comments_count": 416,
+  "ignored_comments_count": 9,
+  "sentiment_distribution": {
+    "positive": 370,
+    "neutral": 3,
+    "negative": 43
+  },
+  "avg_sentiment_score": 0.8842401896943017,
+  "detailed_results": [
+    {
+      "comment_id": 7916976,
+      "content": "内容全面且形式多样有深度，很受益",
+      "sentiment_value": 2,
+      "confidence": 0.999949,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.31495e-05
+    },
+    {
+      "comment_id": 6427833,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 6333873,
+      "content": "学会了如何 从高中生成为大学生所应当做的事情，",
+      "sentiment_value": 2,
+      "confidence": 0.125478,
+      "positive_prob": 0.606465,
+      "negative_prob": 0.393535
+    },
+    {
+      "comment_id": 6133220,
+      "content": "非常非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999794,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.28829e-05
+    },
+    {
+      "comment_id": 6130875,
+      "content": "是一节非常有用的课",
+      "sentiment_value": 2,
+      "confidence": 0.999342,
+      "positive_prob": 0.999704,
+      "negative_prob": 0.000295999
+    },
+    {
+      "comment_id": 6026707,
+      "content": "简易好懂，棒",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999815,
+      "negative_prob": 0.000184562
+    },
+    {
+      "comment_id": 6017568,
+      "content": "非常棒学了很多",
+      "sentiment_value": 2,
+      "confidence": 0.999936,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.88451e-05
+    },
+    {
+      "comment_id": 6019582,
+      "content": "让我清楚得知道如何过好大学生活。",
+      "sentiment_value": 2,
+      "confidence": 0.355435,
+      "positive_prob": 0.709946,
+      "negative_prob": 0.290054
+    },
+    {
+      "comment_id": 6018571,
+      "content": "还可以更红",
+      "sentiment_value": 2,
+      "confidence": 0.898816,
+      "positive_prob": 0.954467,
+      "negative_prob": 0.0455329
+    },
+    {
+      "comment_id": 6019453,
+      "content": "好！！！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.998192,
+      "positive_prob": 0.999186,
+      "negative_prob": 0.00081376
+    },
+    {
+      "comment_id": 6008131,
+      "content": "号好啊后哈哈哈哈哈\n",
+      "sentiment_value": 2,
+      "confidence": 0.99953,
+      "positive_prob": 0.999789,
+      "negative_prob": 0.000211388
+    },
+    {
+      "comment_id": 6007951,
+      "content": "也许还不错吧",
+      "sentiment_value": 0,
+      "confidence": 0.469628,
+      "positive_prob": 0.238667,
+      "negative_prob": 0.761333
+    },
+    {
+      "comment_id": 6007705,
+      "content": "非常好的课",
+      "sentiment_value": 2,
+      "confidence": 0.999871,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.81687e-05
+    },
+    {
+      "comment_id": 6011571,
+      "content": "内容有点多",
+      "sentiment_value": 0,
+      "confidence": 0.990098,
+      "positive_prob": 0.0044559,
+      "negative_prob": 0.995544
+    },
+    {
+      "comment_id": 6005550,
+      "content": "听起来容易，做起来难",
+      "sentiment_value": 0,
+      "confidence": 0.80603,
+      "positive_prob": 0.0872864,
+      "negative_prob": 0.912714
+    },
+    {
+      "comment_id": 6009479,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 6006488,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52236e-05
+    },
+    {
+      "comment_id": 6007392,
+      "content": "很好的课程，但是每次测验很容易就错过了，希望可以设置补交",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.48952e-05
+    },
+    {
+      "comment_id": 5986375,
+      "content": "哈哈本来打算按照惯例打个满分就走的，结果看评论区大家都说形式主义，我只能说，说得对。",
+      "sentiment_value": 0,
+      "confidence": 0.812416,
+      "positive_prob": 0.0844128,
+      "negative_prob": 0.915587
+    },
+    {
+      "comment_id": 5982184,
+      "content": "对大学生活进行了规划很好",
+      "sentiment_value": 2,
+      "confidence": 0.995345,
+      "positive_prob": 0.997905,
+      "negative_prob": 0.00209473
+    },
+    {
+      "comment_id": 5987221,
+      "content": "怎么说呢，不好说",
+      "sentiment_value": 0,
+      "confidence": 0.995273,
+      "positive_prob": 0.00212691,
+      "negative_prob": 0.997873
+    },
+    {
+      "comment_id": 5982061,
+      "content": "增强了我对于本专业的认识，也解决了我进入大学的一些焦虑，也明了了我的未来发展方向，使我受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.998637,
+      "positive_prob": 0.999387,
+      "negative_prob": 0.000613106
+    },
+    {
+      "comment_id": 5985253,
+      "content": "这个mooc有什么意义 形式主义",
+      "sentiment_value": 0,
+      "confidence": 0.972552,
+      "positive_prob": 0.0123515,
+      "negative_prob": 0.987648
+    },
+    {
+      "comment_id": 5720009,
+      "content": "很适合大一才入学的新生，从心理到行动上都考虑到了，很喜欢这门课，学到很多，很有帮助。赞，我的评价是五星满分。",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.81139e-06
+    },
+    {
+      "comment_id": 5979488,
+      "content": "讲的很好很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999744,
+      "positive_prob": 0.999885,
+      "negative_prob": 0.000115274
+    },
+    {
+      "comment_id": 5974736,
+      "content": "这个课收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.972062,
+      "positive_prob": 0.987428,
+      "negative_prob": 0.0125722
+    },
+    {
+      "comment_id": 5976370,
+      "content": "很好，学到很多",
+      "sentiment_value": 2,
+      "confidence": 0.999914,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.89495e-05
+    },
+    {
+      "comment_id": 5978276,
+      "content": "教的很好，很6\n",
+      "sentiment_value": 2,
+      "confidence": 0.99973,
+      "positive_prob": 0.999878,
+      "negative_prob": 0.000121585
+    },
+    {
+      "comment_id": 5968647,
+      "content": "很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.00010114
+    },
+    {
+      "comment_id": 5908837,
+      "content": "以前别人说我很好，我觉得证据不足，看了智力这部分后，我发现我真的是一个很棒的人呢",
+      "sentiment_value": 2,
+      "confidence": 0.999846,
+      "positive_prob": 0.999931,
+      "negative_prob": 6.92584e-05
+    },
+    {
+      "comment_id": 5907696,
+      "content": "超出预期的好",
+      "sentiment_value": 2,
+      "confidence": 0.998833,
+      "positive_prob": 0.999475,
+      "negative_prob": 0.000525085
+    },
+    {
+      "comment_id": 5892444,
+      "content": "非常好非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999841,
+      "positive_prob": 0.999929,
+      "negative_prob": 7.13419e-05
+    },
+    {
+      "comment_id": 5885030,
+      "content": "题目做不了",
+      "sentiment_value": 0,
+      "confidence": 0.99383,
+      "positive_prob": 0.00277664,
+      "negative_prob": 0.997223
+    },
+    {
+      "comment_id": 5880574,
+      "content": "非常好课程",
+      "sentiment_value": 2,
+      "confidence": 0.999719,
+      "positive_prob": 0.999874,
+      "negative_prob": 0.000126246
+    },
+    {
+      "comment_id": 5843827,
+      "content": "我受益匪浅，很喜欢这门课\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999956,
+      "positive_prob": 0.99998,
+      "negative_prob": 1.98256e-05
+    },
+    {
+      "comment_id": 5835395,
+      "content": "我觉得很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999857,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.4515e-05
+    },
+    {
+      "comment_id": 5828197,
+      "content": "学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.923002,
+      "positive_prob": 0.965351,
+      "negative_prob": 0.0346493
+    },
+    {
+      "comment_id": 5823543,
+      "content": "新生教育更好地帮助我了解大学生活",
+      "sentiment_value": 2,
+      "confidence": 0.995833,
+      "positive_prob": 0.998125,
+      "negative_prob": 0.00187503
+    },
+    {
+      "comment_id": 5791936,
+      "content": "学到很多有用的知识，对我终生受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.999787,
+      "positive_prob": 0.999904,
+      "negative_prob": 9.5752e-05
+    },
+    {
+      "comment_id": 5789873,
+      "content": "课程非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.99992,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.59905e-05
+    },
+    {
+      "comment_id": 5776236,
+      "content": "很棒，体验很好",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.24586e-05
+    },
+    {
+      "comment_id": 5765183,
+      "content": "很好很好很好",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000119217
+    },
+    {
+      "comment_id": 5769558,
+      "content": "很有收获，大学生活有安排",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132234
+    },
+    {
+      "comment_id": 5769351,
+      "content": "课程很好从各个方面教我大学该怎么做",
+      "sentiment_value": 2,
+      "confidence": 0.996079,
+      "positive_prob": 0.998235,
+      "negative_prob": 0.00176462
+    },
+    {
+      "comment_id": 5759986,
+      "content": "好！好！好！",
+      "sentiment_value": 2,
+      "confidence": 0.99972,
+      "positive_prob": 0.999874,
+      "negative_prob": 0.000126113
+    },
+    {
+      "comment_id": 5753880,
+      "content": "我谢谢你，新生研讨课。",
+      "sentiment_value": 2,
+      "confidence": 0.953896,
+      "positive_prob": 0.979253,
+      "negative_prob": 0.020747
+    },
+    {
+      "comment_id": 5739391,
+      "content": "学习到了知识",
+      "sentiment_value": 2,
+      "confidence": 0.99794,
+      "positive_prob": 0.999073,
+      "negative_prob": 0.000926922
+    },
+    {
+      "comment_id": 5738343,
+      "content": "呜呜呜，搞忘了三次的单元测试\n",
+      "sentiment_value": 2,
+      "confidence": 0.100096,
+      "positive_prob": 0.595043,
+      "negative_prob": 0.404957
+    },
+    {
+      "comment_id": 5735786,
+      "content": "给人动力的课程",
+      "sentiment_value": 2,
+      "confidence": 0.991686,
+      "positive_prob": 0.996259,
+      "negative_prob": 0.00374142
+    },
+    {
+      "comment_id": 5724089,
+      "content": "很好玩，有趣",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.67077e-05
+    },
+    {
+      "comment_id": 5726927,
+      "content": "很不错，值得继续",
+      "sentiment_value": 2,
+      "confidence": 0.999759,
+      "positive_prob": 0.999892,
+      "negative_prob": 0.000108466
+    },
+    {
+      "comment_id": 5717069,
+      "content": "超出我预期了",
+      "sentiment_value": 2,
+      "confidence": 0.884473,
+      "positive_prob": 0.948013,
+      "negative_prob": 0.0519872
+    },
+    {
+      "comment_id": 5717415,
+      "content": "感觉很好喵！",
+      "sentiment_value": 2,
+      "confidence": 0.999803,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.85033e-05
+    },
+    {
+      "comment_id": 5714400,
+      "content": "我了解了中学与大学的本质区别并且能够为未来几年的大学生活做好规划",
+      "sentiment_value": 2,
+      "confidence": 0.961834,
+      "positive_prob": 0.982825,
+      "negative_prob": 0.0171748
+    },
+    {
+      "comment_id": 5705971,
+      "content": "受益匪浅呢",
+      "sentiment_value": 2,
+      "confidence": 0.995521,
+      "positive_prob": 0.997984,
+      "negative_prob": 0.00201576
+    },
+    {
+      "comment_id": 5706938,
+      "content": "我的效率太低",
+      "sentiment_value": 0,
+      "confidence": 0.998989,
+      "positive_prob": 0.000455163,
+      "negative_prob": 0.999545
+    },
+    {
+      "comment_id": 5706893,
+      "content": "答案让人难以理解",
+      "sentiment_value": 0,
+      "confidence": 0.993199,
+      "positive_prob": 0.00306068,
+      "negative_prob": 0.996939
+    },
+    {
+      "comment_id": 5711909,
+      "content": "测验答案抽象，选项模糊，表意不明",
+      "sentiment_value": 0,
+      "confidence": 0.996979,
+      "positive_prob": 0.00135959,
+      "negative_prob": 0.99864
+    },
+    {
+      "comment_id": 5709895,
+      "content": "非常有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999609,
+      "positive_prob": 0.999824,
+      "negative_prob": 0.000176184
+    },
+    {
+      "comment_id": 5619775,
+      "content": "学以致用 学习导向",
+      "sentiment_value": 2,
+      "confidence": 0.991314,
+      "positive_prob": 0.996091,
+      "negative_prob": 0.00390857
+    },
+    {
+      "comment_id": 5545976,
+      "content": "学会了好多使用的知识",
+      "sentiment_value": 2,
+      "confidence": 0.997716,
+      "positive_prob": 0.998972,
+      "negative_prob": 0.0010279
+    },
+    {
+      "comment_id": 5469780,
+      "content": "未来智能会更加的方便快捷，担忧是人们的就业可能会遇到问题\n",
+      "sentiment_value": 2,
+      "confidence": 0.996774,
+      "positive_prob": 0.998548,
+      "negative_prob": 0.0014516
+    },
+    {
+      "comment_id": 5468302,
+      "content": "内容丰富充实",
+      "sentiment_value": 2,
+      "confidence": 0.998577,
+      "positive_prob": 0.999359,
+      "negative_prob": 0.000640557
+    },
+    {
+      "comment_id": 5462565,
+      "content": "哇！超出预期了",
+      "sentiment_value": 2,
+      "confidence": 0.901165,
+      "positive_prob": 0.955524,
+      "negative_prob": 0.0444756
+    },
+    {
+      "comment_id": 5458127,
+      "content": "非常不错啊",
+      "sentiment_value": 2,
+      "confidence": 0.999611,
+      "positive_prob": 0.999825,
+      "negative_prob": 0.000175145
+    },
+    {
+      "comment_id": 5439154,
+      "content": "学习到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.998838,
+      "positive_prob": 0.999477,
+      "negative_prob": 0.000522843
+    },
+    {
+      "comment_id": 5435386,
+      "content": "课程觉得很不错，想要多学习几遍",
+      "sentiment_value": 2,
+      "confidence": 0.999933,
+      "positive_prob": 0.99997,
+      "negative_prob": 3.02719e-05
+    },
+    {
+      "comment_id": 5392315,
+      "content": "开阔了我的认识\n",
+      "sentiment_value": 2,
+      "confidence": 0.998143,
+      "positive_prob": 0.999164,
+      "negative_prob": 0.000835578
+    },
+    {
+      "comment_id": 5355666,
+      "content": "感觉非常棒\n",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.35421e-05
+    },
+    {
+      "comment_id": 5347336,
+      "content": "做笔记也做不对题",
+      "sentiment_value": 0,
+      "confidence": 0.968698,
+      "positive_prob": 0.0140859,
+      "negative_prob": 0.985914
+    },
+    {
+      "comment_id": 5299369,
+      "content": "课程真的收获颇多。让我知道从哪里去认识自己，如何发挥长处，增强短处。",
+      "sentiment_value": 2,
+      "confidence": 0.917996,
+      "positive_prob": 0.963098,
+      "negative_prob": 0.0369018
+    },
+    {
+      "comment_id": 5292884,
+      "content": "很好，从中学到了很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.3509e-05
+    },
+    {
+      "comment_id": 5294482,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20568e-05
+    },
+    {
+      "comment_id": 5284540,
+      "content": "老师说的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999854,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.58909e-05
+    },
+    {
+      "comment_id": 5276307,
+      "content": "做为一名新生，这个研讨课真的特别重要，但最重要的是要用实际行动去做",
+      "sentiment_value": 2,
+      "confidence": 0.87383,
+      "positive_prob": 0.943223,
+      "negative_prob": 0.0567765
+    },
+    {
+      "comment_id": 5268383,
+      "content": "课程内容对于大学新生来说很有启发",
+      "sentiment_value": 2,
+      "confidence": 0.999644,
+      "positive_prob": 0.99984,
+      "negative_prob": 0.000160352
+    },
+    {
+      "comment_id": 5257883,
+      "content": "非常的完美！",
+      "sentiment_value": 2,
+      "confidence": 0.999772,
+      "positive_prob": 0.999898,
+      "negative_prob": 0.000102449
+    },
+    {
+      "comment_id": 5240422,
+      "content": "很好的一节课",
+      "sentiment_value": 2,
+      "confidence": 0.99987,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.83565e-05
+    },
+    {
+      "comment_id": 5221976,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20568e-05
+    },
+    {
+      "comment_id": 5205496,
+      "content": "让我了解了如何在大学学习，生活，以及自己的人生规划",
+      "sentiment_value": 2,
+      "confidence": 0.99641,
+      "positive_prob": 0.998384,
+      "negative_prob": 0.00161568
+    },
+    {
+      "comment_id": 5208321,
+      "content": "有所收获，对思维的扩展比较大",
+      "sentiment_value": 2,
+      "confidence": 0.984275,
+      "positive_prob": 0.992924,
+      "negative_prob": 0.00707624
+    },
+    {
+      "comment_id": 5178192,
+      "content": "课程很有启发性。",
+      "sentiment_value": 2,
+      "confidence": 0.995215,
+      "positive_prob": 0.997847,
+      "negative_prob": 0.00215342
+    },
+    {
+      "comment_id": 5174975,
+      "content": "很好，值得学习",
+      "sentiment_value": 2,
+      "confidence": 0.99993,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.14877e-05
+    },
+    {
+      "comment_id": 5174797,
+      "content": "《新生研讨课》真好！",
+      "sentiment_value": 2,
+      "confidence": 0.999513,
+      "positive_prob": 0.999781,
+      "negative_prob": 0.000219225
+    },
+    {
+      "comment_id": 5154721,
+      "content": "真的学到了很多。",
+      "sentiment_value": 2,
+      "confidence": 0.787862,
+      "positive_prob": 0.904538,
+      "negative_prob": 0.0954622
+    },
+    {
+      "comment_id": 5059427,
+      "content": "挺好的，六星",
+      "sentiment_value": 2,
+      "confidence": 0.999707,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000131695
+    },
+    {
+      "comment_id": 5040289,
+      "content": "课程很好，测验垃圾（多选答案是单选；大学生上学目的，一会是提高社会阶级一会又不是，还有好多）扭曲三观，建议好好整改测验，\n",
+      "sentiment_value": 0,
+      "confidence": 0.457993,
+      "positive_prob": 0.243903,
+      "negative_prob": 0.756097
+    },
+    {
+      "comment_id": 5041204,
+      "content": "在管理，规划方面有很大启发，改进自己的平时习惯\n",
+      "sentiment_value": 1,
+      "confidence": 0.337494,
+      "positive_prob": 0.466875,
+      "negative_prob": 0.533125
+    },
+    {
+      "comment_id": 5035385,
+      "content": "很好的一节课",
+      "sentiment_value": 2,
+      "confidence": 0.99987,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.83566e-05
+    },
+    {
+      "comment_id": 4996217,
+      "content": "全是形式，感觉没用，而且出得题目十分让人无语。",
+      "sentiment_value": 0,
+      "confidence": 0.999868,
+      "positive_prob": 5.92565e-05,
+      "negative_prob": 0.999941
+    },
+    {
+      "comment_id": 4977250,
+      "content": "有些题目真让我怀疑三观？\n就挺匪夷所思的",
+      "sentiment_value": 0,
+      "confidence": 0.99888,
+      "positive_prob": 0.00050403,
+      "negative_prob": 0.999496
+    },
+    {
+      "comment_id": 4961924,
+      "content": "还蛮不错的",
+      "sentiment_value": 2,
+      "confidence": 0.991398,
+      "positive_prob": 0.996129,
+      "negative_prob": 0.00387083
+    },
+    {
+      "comment_id": 4956818,
+      "content": "可以学到很多东西，感觉很好。",
+      "sentiment_value": 2,
+      "confidence": 0.998917,
+      "positive_prob": 0.999513,
+      "negative_prob": 0.000487438
+    },
+    {
+      "comment_id": 4959785,
+      "content": "mooc很方便，课时设计精巧，适合课余时间学习",
+      "sentiment_value": 2,
+      "confidence": 0.999618,
+      "positive_prob": 0.999828,
+      "negative_prob": 0.000172096
+    },
+    {
+      "comment_id": 4958716,
+      "content": "和前置教育差不多",
+      "sentiment_value": 2,
+      "confidence": 0.668004,
+      "positive_prob": 0.850602,
+      "negative_prob": 0.149398
+    },
+    {
+      "comment_id": 4956721,
+      "content": "老师连念稿子都念不流畅\n稿子只有点没有举例展开\n特别死板",
+      "sentiment_value": 0,
+      "confidence": 0.945843,
+      "positive_prob": 0.0243709,
+      "negative_prob": 0.975629
+    },
+    {
+      "comment_id": 4960604,
+      "content": "方便线上学习",
+      "sentiment_value": 2,
+      "confidence": 0.99377,
+      "positive_prob": 0.997196,
+      "negative_prob": 0.00280361
+    },
+    {
+      "comment_id": 4959597,
+      "content": "学校老师让看的，**",
+      "sentiment_value": 2,
+      "confidence": 0.979167,
+      "positive_prob": 0.990625,
+      "negative_prob": 0.009375
+    },
+    {
+      "comment_id": 4959533,
+      "content": "挺好的，，，",
+      "sentiment_value": 2,
+      "confidence": 0.996381,
+      "positive_prob": 0.998371,
+      "negative_prob": 0.00162867
+    },
+    {
+      "comment_id": 4963506,
+      "content": "生动形象，激发了我对未来大学生活的向往",
+      "sentiment_value": 2,
+      "confidence": 0.99939,
+      "positive_prob": 0.999725,
+      "negative_prob": 0.000274742
+    },
+    {
+      "comment_id": 4963457,
+      "content": "好   北方的的风格非得",
+      "sentiment_value": 2,
+      "confidence": 0.906598,
+      "positive_prob": 0.957969,
+      "negative_prob": 0.0420308
+    },
+    {
+      "comment_id": 4958328,
+      "content": "不错非常不错",
+      "sentiment_value": 2,
+      "confidence": 0.998182,
+      "positive_prob": 0.999182,
+      "negative_prob": 0.000818096
+    },
+    {
+      "comment_id": 4954776,
+      "content": "好啊啊啊啊啊",
+      "sentiment_value": 2,
+      "confidence": 0.987208,
+      "positive_prob": 0.994244,
+      "negative_prob": 0.00575619
+    },
+    {
+      "comment_id": 4953802,
+      "content": "好得很 xswl",
+      "sentiment_value": 2,
+      "confidence": 0.991278,
+      "positive_prob": 0.996075,
+      "negative_prob": 0.00392488
+    },
+    {
+      "comment_id": 4952652,
+      "content": "视频简短，逻辑清晰，利于学生学习",
+      "sentiment_value": 2,
+      "confidence": 0.998121,
+      "positive_prob": 0.999155,
+      "negative_prob": 0.000845354
+    },
+    {
+      "comment_id": 4952641,
+      "content": "找到了通向大学精彩的钥匙，感谢老师系统的给我们进行这种新生研讨的教育",
+      "sentiment_value": 2,
+      "confidence": 0.999696,
+      "positive_prob": 0.999863,
+      "negative_prob": 0.000136804
+    },
+    {
+      "comment_id": 4950561,
+      "content": "收益匪浅，我认识到了我大学的使命与含金量，我一定会在今后大学四年努力学习，和舍友互帮互助，共度难关\n",
+      "sentiment_value": 2,
+      "confidence": 0.999835,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.40473e-05
+    },
+    {
+      "comment_id": 4952536,
+      "content": "不懂在讲什么",
+      "sentiment_value": 0,
+      "confidence": 0.990391,
+      "positive_prob": 0.00432416,
+      "negative_prob": 0.995676
+    },
+    {
+      "comment_id": 4949422,
+      "content": "很棒很棒很棒",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.01805e-06
+    },
+    {
+      "comment_id": 4952362,
+      "content": "收获很多。",
+      "sentiment_value": 2,
+      "confidence": 0.96473,
+      "positive_prob": 0.984129,
+      "negative_prob": 0.0158714
+    },
+    {
+      "comment_id": 4951345,
+      "content": "非常的不错",
+      "sentiment_value": 2,
+      "confidence": 0.999761,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000107435
+    },
+    {
+      "comment_id": 4951295,
+      "content": "老师讲的好",
+      "sentiment_value": 2,
+      "confidence": 0.99973,
+      "positive_prob": 0.999879,
+      "negative_prob": 0.000121313
+    },
+    {
+      "comment_id": 4339797,
+      "content": "题目过于僵硬，作业改成开放式题目。\n半年后来追评: 无语了，这些题非要有个标准答案是吧？离谱离谱离谱。",
+      "sentiment_value": 0,
+      "confidence": 0.999985,
+      "positive_prob": 7.00953e-06,
+      "negative_prob": 0.999993
+    },
+    {
+      "comment_id": 4777774,
+      "content": "老师非常非常好，必须选。",
+      "sentiment_value": 2,
+      "confidence": 0.99996,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.80839e-05
+    },
+    {
+      "comment_id": 4720907,
+      "content": "这门课非常好，对于刚入学的新生来说，让其更了解自己及未来大学的四年，对于新入职要当新生的班主任老师来说，通过这门课的学习能更好的指导学生。\n看了往年后半年的开课和结课时间，希望下学期开课时间、结课时间都早一点，因为我们12月一开始要结课证书，我看到这门课好多时候都是12月底才结课，所以就这一点点要求。希望老师能采纳！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999657,
+      "positive_prob": 0.999846,
+      "negative_prob": 0.000154191
+    },
+    {
+      "comment_id": 4624193,
+      "content": "很好的课程。受益匪浅。值得推荐。",
+      "sentiment_value": 2,
+      "confidence": 0.999926,
+      "positive_prob": 0.999967,
+      "negative_prob": 3.34225e-05
+    },
+    {
+      "comment_id": 4606989,
+      "content": "对学生还是有一定程度的提升",
+      "sentiment_value": 0,
+      "confidence": 0.104168,
+      "positive_prob": 0.403124,
+      "negative_prob": 0.596876
+    },
+    {
+      "comment_id": 4509261,
+      "content": "这是正经答案？？",
+      "sentiment_value": 0,
+      "confidence": 0.999319,
+      "positive_prob": 0.000306422,
+      "negative_prob": 0.999694
+    },
+    {
+      "comment_id": 4478969,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 4482346,
+      "content": "老师的教学很有意义",
+      "sentiment_value": 2,
+      "confidence": 0.999865,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.09631e-05
+    },
+    {
+      "comment_id": 4475572,
+      "content": "怀念2020年的春天",
+      "sentiment_value": 2,
+      "confidence": 0.916955,
+      "positive_prob": 0.96263,
+      "negative_prob": 0.0373703
+    },
+    {
+      "comment_id": 4419690,
+      "content": "有一点形式主义，而且看了课件也不会做很多题",
+      "sentiment_value": 0,
+      "confidence": 0.636441,
+      "positive_prob": 0.163601,
+      "negative_prob": 0.836399
+    },
+    {
+      "comment_id": 4376640,
+      "content": "这门课教给了我很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.301201,
+      "positive_prob": 0.68554,
+      "negative_prob": 0.314459
+    },
+    {
+      "comment_id": 4339868,
+      "content": "五星好评！",
+      "sentiment_value": 2,
+      "confidence": 0.999857,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.41363e-05
+    },
+    {
+      "comment_id": 4264211,
+      "content": "课程内容讲解包括 ：中学到大学的生活、学习方法、交流沟通及思想转变等各个方面，可以把学到的，运用到自己的生活学习中；增进相互之间的学习与交流，相互提高自己的综合质量。",
+      "sentiment_value": 2,
+      "confidence": 0.995164,
+      "positive_prob": 0.997824,
+      "negative_prob": 0.00217633
+    },
+    {
+      "comment_id": 4247210,
+      "content": "好呀好呀好呀好呀",
+      "sentiment_value": 2,
+      "confidence": 0.999554,
+      "positive_prob": 0.999799,
+      "negative_prob": 0.000200757
+    },
+    {
+      "comment_id": 4235107,
+      "content": "学习过程很愉快，学习到了很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.999757,
+      "positive_prob": 0.999891,
+      "negative_prob": 0.000109272
+    },
+    {
+      "comment_id": 4234727,
+      "content": "无聊，烦人，头疼",
+      "sentiment_value": 0,
+      "confidence": 0.999778,
+      "positive_prob": 0.000100004,
+      "negative_prob": 0.9999
+    },
+    {
+      "comment_id": 4234582,
+      "content": "收获很多，很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999669,
+      "positive_prob": 0.999851,
+      "negative_prob": 0.000148903
+    },
+    {
+      "comment_id": 4211154,
+      "content": "好，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999888,
+      "positive_prob": 0.99995,
+      "negative_prob": 5.02822e-05
+    },
+    {
+      "comment_id": 4195457,
+      "content": "超级有用！",
+      "sentiment_value": 2,
+      "confidence": 0.999486,
+      "positive_prob": 0.999769,
+      "negative_prob": 0.00023149
+    },
+    {
+      "comment_id": 4182126,
+      "content": "通过课程学习，对大学生生活有了更深入的认识",
+      "sentiment_value": 2,
+      "confidence": 0.999374,
+      "positive_prob": 0.999718,
+      "negative_prob": 0.000281738
+    },
+    {
+      "comment_id": 4165135,
+      "content": "很不错，有很大的收获",
+      "sentiment_value": 2,
+      "confidence": 0.999746,
+      "positive_prob": 0.999886,
+      "negative_prob": 0.000114384
+    },
+    {
+      "comment_id": 4155588,
+      "content": "编排有序，有趣生动！",
+      "sentiment_value": 2,
+      "confidence": 0.999401,
+      "positive_prob": 0.99973,
+      "negative_prob": 0.000269647
+    },
+    {
+      "comment_id": 4143730,
+      "content": "很实用，适合我们现阶段的需求",
+      "sentiment_value": 2,
+      "confidence": 0.999275,
+      "positive_prob": 0.999674,
+      "negative_prob": 0.000326337
+    },
+    {
+      "comment_id": 4143539,
+      "content": "学习后感觉收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.998712,
+      "positive_prob": 0.99942,
+      "negative_prob": 0.000579742
+    },
+    {
+      "comment_id": 4122984,
+      "content": "课堂内容比较有效\n",
+      "sentiment_value": 2,
+      "confidence": 0.944547,
+      "positive_prob": 0.975046,
+      "negative_prob": 0.0249539
+    },
+    {
+      "comment_id": 4112295,
+      "content": "教授的知识十分的常用，能切身体会到益处",
+      "sentiment_value": 2,
+      "confidence": 0.996652,
+      "positive_prob": 0.998493,
+      "negative_prob": 0.00150668
+    },
+    {
+      "comment_id": 4096630,
+      "content": "内容非常全。",
+      "sentiment_value": 2,
+      "confidence": 0.998892,
+      "positive_prob": 0.999502,
+      "negative_prob": 0.000498441
+    },
+    {
+      "comment_id": 4097332,
+      "content": "老师讲的东西很有用，给了我很大启发。但有一点就是测验那些感觉不好做，明明感觉自己选的是对的，但其实并不对",
+      "sentiment_value": 2,
+      "confidence": 0.846962,
+      "positive_prob": 0.931133,
+      "negative_prob": 0.068867
+    },
+    {
+      "comment_id": 4094030,
+      "content": "这课太好了",
+      "sentiment_value": 2,
+      "confidence": 0.999501,
+      "positive_prob": 0.999776,
+      "negative_prob": 0.000224343
+    },
+    {
+      "comment_id": 4092070,
+      "content": "很好，很值得学习。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999773,
+      "positive_prob": 0.999898,
+      "negative_prob": 0.000102181
+    },
+    {
+      "comment_id": 4090038,
+      "content": "学的到了好多有用的\n",
+      "sentiment_value": 2,
+      "confidence": 0.967289,
+      "positive_prob": 0.98528,
+      "negative_prob": 0.0147201
+    },
+    {
+      "comment_id": 4088061,
+      "content": "学的到了好多有用的\n",
+      "sentiment_value": 2,
+      "confidence": 0.967289,
+      "positive_prob": 0.98528,
+      "negative_prob": 0.0147201
+    },
+    {
+      "comment_id": 4089829,
+      "content": "课程内容很很好，解决了我很多问题",
+      "sentiment_value": 2,
+      "confidence": 0.999865,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.08861e-05
+    },
+    {
+      "comment_id": 4091628,
+      "content": "可以做的更好\n",
+      "sentiment_value": 2,
+      "confidence": 0.960942,
+      "positive_prob": 0.982424,
+      "negative_prob": 0.0175761
+    },
+    {
+      "comment_id": 4079969,
+      "content": "新生研讨课棒棒\n",
+      "sentiment_value": 2,
+      "confidence": 0.994551,
+      "positive_prob": 0.997548,
+      "negative_prob": 0.00245208
+    },
+    {
+      "comment_id": 4071082,
+      "content": "非常有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999141,
+      "positive_prob": 0.999614,
+      "negative_prob": 0.000386352
+    },
+    {
+      "comment_id": 4073954,
+      "content": "非常好，解决了我的很多问题",
+      "sentiment_value": 2,
+      "confidence": 0.999605,
+      "positive_prob": 0.999822,
+      "negative_prob": 0.000177534
+    },
+    {
+      "comment_id": 4073779,
+      "content": "很好！很有收获！",
+      "sentiment_value": 2,
+      "confidence": 0.999895,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.72077e-05
+    },
+    {
+      "comment_id": 4070466,
+      "content": "课程让我对大学生活有了全新的认识",
+      "sentiment_value": 2,
+      "confidence": 0.998755,
+      "positive_prob": 0.99944,
+      "negative_prob": 0.000560177
+    },
+    {
+      "comment_id": 4073326,
+      "content": "收获非常丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999675,
+      "positive_prob": 0.999854,
+      "negative_prob": 0.000146104
+    },
+    {
+      "comment_id": 4071225,
+      "content": "这门课对我很有启发\n",
+      "sentiment_value": 2,
+      "confidence": 0.995675,
+      "positive_prob": 0.998054,
+      "negative_prob": 0.00194616
+    },
+    {
+      "comment_id": 4063708,
+      "content": "内容非常好，解决了我的许多疑惑，很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.8983e-05
+    },
+    {
+      "comment_id": 4064473,
+      "content": "真是太强了",
+      "sentiment_value": 0,
+      "confidence": 0.95691,
+      "positive_prob": 0.0193904,
+      "negative_prob": 0.98061
+    },
+    {
+      "comment_id": 4066478,
+      "content": "好   感受很多",
+      "sentiment_value": 2,
+      "confidence": 0.999071,
+      "positive_prob": 0.999582,
+      "negative_prob": 0.000418108
+    },
+    {
+      "comment_id": 4064427,
+      "content": "给予了作为大学新生的我一定的指导，让我对未来四年的学习和生活有了方向和信心。",
+      "sentiment_value": 2,
+      "confidence": 0.996469,
+      "positive_prob": 0.998411,
+      "negative_prob": 0.00158911
+    },
+    {
+      "comment_id": 4058603,
+      "content": "上大学就是为了上新生研讨课",
+      "sentiment_value": 2,
+      "confidence": 0.952516,
+      "positive_prob": 0.978632,
+      "negative_prob": 0.0213677
+    },
+    {
+      "comment_id": 4054267,
+      "content": "很好，很有用",
+      "sentiment_value": 2,
+      "confidence": 0.999901,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.45183e-05
+    },
+    {
+      "comment_id": 4054255,
+      "content": "对新生有很大帮助",
+      "sentiment_value": 2,
+      "confidence": 0.991394,
+      "positive_prob": 0.996127,
+      "negative_prob": 0.00387263
+    },
+    {
+      "comment_id": 4051495,
+      "content": "非常好，希望自己继续努力\n",
+      "sentiment_value": 2,
+      "confidence": 0.999784,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.74166e-05
+    },
+    {
+      "comment_id": 4046581,
+      "content": "真的很不错",
+      "sentiment_value": 2,
+      "confidence": 0.99947,
+      "positive_prob": 0.999762,
+      "negative_prob": 0.000238378
+    },
+    {
+      "comment_id": 4050407,
+      "content": "真棒啊啊啊啊\n",
+      "sentiment_value": 2,
+      "confidence": 0.999736,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000118938
+    },
+    {
+      "comment_id": 4049343,
+      "content": "讲得很好呀！",
+      "sentiment_value": 2,
+      "confidence": 0.999395,
+      "positive_prob": 0.999728,
+      "negative_prob": 0.000272046
+    },
+    {
+      "comment_id": 4042939,
+      "content": "这堂课很好\n",
+      "sentiment_value": 2,
+      "confidence": 0.998752,
+      "positive_prob": 0.999438,
+      "negative_prob": 0.00056163
+    },
+    {
+      "comment_id": 4042522,
+      "content": "对大学生活有了进一步的认识",
+      "sentiment_value": 2,
+      "confidence": 0.981747,
+      "positive_prob": 0.991786,
+      "negative_prob": 0.0082137
+    },
+    {
+      "comment_id": 4033787,
+      "content": "真不错，学到很多\n",
+      "sentiment_value": 2,
+      "confidence": 0.999695,
+      "positive_prob": 0.999863,
+      "negative_prob": 0.000137186
+    },
+    {
+      "comment_id": 4033336,
+      "content": "该课程给初入大学的我们，一个不错的可参考方向",
+      "sentiment_value": 2,
+      "confidence": 0.956342,
+      "positive_prob": 0.980354,
+      "negative_prob": 0.0196462
+    },
+    {
+      "comment_id": 4023853,
+      "content": "之前由于消息不及时没有跟上进度，现在赶上进度感觉还不错吧",
+      "sentiment_value": 2,
+      "confidence": 0.909186,
+      "positive_prob": 0.959134,
+      "negative_prob": 0.0408661
+    },
+    {
+      "comment_id": 4026697,
+      "content": "挺棒的，从指导思想到内容板块很贴近学生需要。",
+      "sentiment_value": 2,
+      "confidence": 0.999145,
+      "positive_prob": 0.999615,
+      "negative_prob": 0.000384836
+    },
+    {
+      "comment_id": 4022610,
+      "content": "真是太棒了！",
+      "sentiment_value": 2,
+      "confidence": 0.999457,
+      "positive_prob": 0.999756,
+      "negative_prob": 0.000244518
+    },
+    {
+      "comment_id": 4028497,
+      "content": "测验？？？？答案不是很认可。",
+      "sentiment_value": 0,
+      "confidence": 0.997959,
+      "positive_prob": 0.000918543,
+      "negative_prob": 0.999081
+    },
+    {
+      "comment_id": 4022340,
+      "content": "挺实用的，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999654,
+      "positive_prob": 0.999844,
+      "negative_prob": 0.000155665
+    },
+    {
+      "comment_id": 3998361,
+      "content": "我认为挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.999304,
+      "positive_prob": 0.999687,
+      "negative_prob": 0.000313258
+    },
+    {
+      "comment_id": 3995674,
+      "content": "刚好处在迷茫期，给了我一些有用的启示",
+      "sentiment_value": 2,
+      "confidence": 0.818596,
+      "positive_prob": 0.918368,
+      "negative_prob": 0.0816316
+    },
+    {
+      "comment_id": 3983791,
+      "content": "非常非常非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999806,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.74196e-05
+    },
+    {
+      "comment_id": 3989697,
+      "content": "对大学生活很有帮助\n",
+      "sentiment_value": 2,
+      "confidence": 0.998517,
+      "positive_prob": 0.999333,
+      "negative_prob": 0.00066709
+    },
+    {
+      "comment_id": 3970085,
+      "content": "自己对人生的思考中的一些困惑得到了指点",
+      "sentiment_value": 2,
+      "confidence": 0.997386,
+      "positive_prob": 0.998824,
+      "negative_prob": 0.0011765
+    },
+    {
+      "comment_id": 3971919,
+      "content": "令我懂得如何面对大学生活",
+      "sentiment_value": 2,
+      "confidence": 0.956833,
+      "positive_prob": 0.980575,
+      "negative_prob": 0.019425
+    },
+    {
+      "comment_id": 3966840,
+      "content": "收获真的很大",
+      "sentiment_value": 2,
+      "confidence": 0.996758,
+      "positive_prob": 0.998541,
+      "negative_prob": 0.00145907
+    },
+    {
+      "comment_id": 3966090,
+      "content": "我觉得非常好！",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000106588
+    },
+    {
+      "comment_id": 3965816,
+      "content": "感觉自己还可以做的更好",
+      "sentiment_value": 2,
+      "confidence": 0.880934,
+      "positive_prob": 0.94642,
+      "negative_prob": 0.0535796
+    },
+    {
+      "comment_id": 3959782,
+      "content": "我可以在这门课学到很多东西\n",
+      "sentiment_value": 2,
+      "confidence": 0.855336,
+      "positive_prob": 0.934901,
+      "negative_prob": 0.0650989
+    },
+    {
+      "comment_id": 3959500,
+      "content": "不够生动。",
+      "sentiment_value": 0,
+      "confidence": 0.98278,
+      "positive_prob": 0.00774887,
+      "negative_prob": 0.992251
+    },
+    {
+      "comment_id": 3963354,
+      "content": "课程内容很好",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.99316e-05
+    },
+    {
+      "comment_id": 3961209,
+      "content": " 老师讲课的方式很新颖\n",
+      "sentiment_value": 2,
+      "confidence": 0.999668,
+      "positive_prob": 0.999851,
+      "negative_prob": 0.000149301
+    },
+    {
+      "comment_id": 3954437,
+      "content": "很受用，讲的非常好。",
+      "sentiment_value": 2,
+      "confidence": 0.999171,
+      "positive_prob": 0.999627,
+      "negative_prob": 0.000373192
+    },
+    {
+      "comment_id": 3946848,
+      "content": "真不错很好",
+      "sentiment_value": 2,
+      "confidence": 0.999465,
+      "positive_prob": 0.999759,
+      "negative_prob": 0.000240541
+    },
+    {
+      "comment_id": 3946503,
+      "content": "课程内容很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999657,
+      "positive_prob": 0.999846,
+      "negative_prob": 0.00015442
+    },
+    {
+      "comment_id": 3946270,
+      "content": "十分好\n希望继续\n",
+      "sentiment_value": 2,
+      "confidence": 0.999798,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.06839e-05
+    },
+    {
+      "comment_id": 3949245,
+      "content": "\n。。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.819272,
+      "positive_prob": 0.0813278,
+      "negative_prob": 0.918672
+    },
+    {
+      "comment_id": 3934335,
+      "content": "让我更好地适应",
+      "sentiment_value": 2,
+      "confidence": 0.894892,
+      "positive_prob": 0.952701,
+      "negative_prob": 0.0472988
+    },
+    {
+      "comment_id": 3933962,
+      "content": "哇哇哇阿哇塞",
+      "sentiment_value": 2,
+      "confidence": 0.971454,
+      "positive_prob": 0.987154,
+      "negative_prob": 0.0128459
+    },
+    {
+      "comment_id": 3929885,
+      "content": "讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999782,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.82547e-05
+    },
+    {
+      "comment_id": 3933842,
+      "content": "很方便简洁",
+      "sentiment_value": 2,
+      "confidence": 0.997993,
+      "positive_prob": 0.999097,
+      "negative_prob": 0.00090314
+    },
+    {
+      "comment_id": 3926630,
+      "content": "好，很有精神",
+      "sentiment_value": 2,
+      "confidence": 0.99987,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.83697e-05
+    },
+    {
+      "comment_id": 3912191,
+      "content": "没想到是从实践中获得真知的过程",
+      "sentiment_value": 2,
+      "confidence": 0.845102,
+      "positive_prob": 0.930296,
+      "negative_prob": 0.0697043
+    },
+    {
+      "comment_id": 3916892,
+      "content": "课程方便，简洁，好看",
+      "sentiment_value": 2,
+      "confidence": 0.999946,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.41315e-05
+    },
+    {
+      "comment_id": 3914853,
+      "content": "老师讲得很好 配合文档分析也到位 ",
+      "sentiment_value": 2,
+      "confidence": 0.999798,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.08072e-05
+    },
+    {
+      "comment_id": 3913722,
+      "content": "挺好的，自主学习",
+      "sentiment_value": 2,
+      "confidence": 0.999053,
+      "positive_prob": 0.999574,
+      "negative_prob": 0.00042606
+    },
+    {
+      "comment_id": 3912672,
+      "content": "非常不错的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132115
+    },
+    {
+      "comment_id": 3918398,
+      "content": "为我的大学生活规划提供了参考",
+      "sentiment_value": 2,
+      "confidence": 0.912348,
+      "positive_prob": 0.960557,
+      "negative_prob": 0.0394435
+    },
+    {
+      "comment_id": 3915412,
+      "content": "给予很高的评价",
+      "sentiment_value": 2,
+      "confidence": 0.979243,
+      "positive_prob": 0.990659,
+      "negative_prob": 0.00934075
+    },
+    {
+      "comment_id": 3914284,
+      "content": "非常非常棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999913,
+      "positive_prob": 0.999961,
+      "negative_prob": 3.90534e-05
+    },
+    {
+      "comment_id": 3914203,
+      "content": "都挺好的吧",
+      "sentiment_value": 2,
+      "confidence": 0.99865,
+      "positive_prob": 0.999393,
+      "negative_prob": 0.000607372
+    },
+    {
+      "comment_id": 3903428,
+      "content": "学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.923001,
+      "positive_prob": 0.965351,
+      "negative_prob": 0.0346494
+    },
+    {
+      "comment_id": 3903047,
+      "content": "我感觉我学得挺好的，但题错好多。",
+      "sentiment_value": 2,
+      "confidence": 0.992035,
+      "positive_prob": 0.996416,
+      "negative_prob": 0.00358417
+    },
+    {
+      "comment_id": 3897949,
+      "content": "题目太嚼字眼，全国各地的学生不能说是学生不同吗？多选题少选就全错也太坑了吧。",
+      "sentiment_value": 0,
+      "confidence": 0.999363,
+      "positive_prob": 0.000286481,
+      "negative_prob": 0.999714
+    },
+    {
+      "comment_id": 3900779,
+      "content": "很好，收获满满",
+      "sentiment_value": 2,
+      "confidence": 0.999921,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.53654e-05
+    },
+    {
+      "comment_id": 3900644,
+      "content": "没有深入学习\n",
+      "sentiment_value": 0,
+      "confidence": 0.961619,
+      "positive_prob": 0.0172712,
+      "negative_prob": 0.982729
+    },
+    {
+      "comment_id": 3896668,
+      "content": "很好，很棒。",
+      "sentiment_value": 2,
+      "confidence": 0.999824,
+      "positive_prob": 0.999921,
+      "negative_prob": 7.94233e-05
+    },
+    {
+      "comment_id": 3897322,
+      "content": "感觉对大学有了全新的认识！！！",
+      "sentiment_value": 2,
+      "confidence": 0.996536,
+      "positive_prob": 0.998441,
+      "negative_prob": 0.00155896
+    },
+    {
+      "comment_id": 3889151,
+      "content": "………………",
+      "sentiment_value": 0,
+      "confidence": 0.634334,
+      "positive_prob": 0.16455,
+      "negative_prob": 0.83545
+    },
+    {
+      "comment_id": 3892091,
+      "content": "大学的时间宝贵且重要",
+      "sentiment_value": 2,
+      "confidence": 0.950434,
+      "positive_prob": 0.977695,
+      "negative_prob": 0.0223046
+    },
+    {
+      "comment_id": 3745535,
+      "content": "期末啥时候考试？怎么拿证书",
+      "sentiment_value": 1,
+      "confidence": 0.835614,
+      "positive_prob": 0.491781,
+      "negative_prob": 0.508219
+    },
+    {
+      "comment_id": 3713659,
+      "content": "这门课程让我知道了如何过好大学生活，非常好。",
+      "sentiment_value": 2,
+      "confidence": 0.997694,
+      "positive_prob": 0.998962,
+      "negative_prob": 0.00103761
+    },
+    {
+      "comment_id": 3654640,
+      "content": "受益匪浅提高认识",
+      "sentiment_value": 2,
+      "confidence": 0.986883,
+      "positive_prob": 0.994097,
+      "negative_prob": 0.00590279
+    },
+    {
+      "comment_id": 3587198,
+      "content": "老师的课程非常不错",
+      "sentiment_value": 2,
+      "confidence": 0.999876,
+      "positive_prob": 0.999944,
+      "negative_prob": 5.59148e-05
+    },
+    {
+      "comment_id": 3524343,
+      "content": "怎么拿证书",
+      "sentiment_value": 0,
+      "confidence": 0.99195,
+      "positive_prob": 0.00362239,
+      "negative_prob": 0.996378
+    },
+    {
+      "comment_id": 3509818,
+      "content": "很棒，深有启发",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.23039e-06
+    },
+    {
+      "comment_id": 3467093,
+      "content": "课程内容丰富，对于大学生活很有用。",
+      "sentiment_value": 2,
+      "confidence": 0.999615,
+      "positive_prob": 0.999827,
+      "negative_prob": 0.000173058
+    },
+    {
+      "comment_id": 3427402,
+      "content": "对于大一的学生非常的合适，避免了很多的弯路",
+      "sentiment_value": 2,
+      "confidence": 0.999095,
+      "positive_prob": 0.999593,
+      "negative_prob": 0.000407387
+    },
+    {
+      "comment_id": 3373608,
+      "content": "对大学生活与学习很有引导与指向作用",
+      "sentiment_value": 2,
+      "confidence": 0.996805,
+      "positive_prob": 0.998562,
+      "negative_prob": 0.0014379
+    },
+    {
+      "comment_id": 3360066,
+      "content": "阅读理解能力着实提高了~~",
+      "sentiment_value": 2,
+      "confidence": 0.126833,
+      "positive_prob": 0.607075,
+      "negative_prob": 0.392925
+    },
+    {
+      "comment_id": 3313163,
+      "content": "课程内容很实用，体系也很完整",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.14825e-05
+    },
+    {
+      "comment_id": 3209523,
+      "content": "好！特别的好！",
+      "sentiment_value": 2,
+      "confidence": 0.999807,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.67729e-05
+    },
+    {
+      "comment_id": 3207223,
+      "content": "学到了许多对学习有益的方法.",
+      "sentiment_value": 2,
+      "confidence": 0.978226,
+      "positive_prob": 0.990202,
+      "negative_prob": 0.00979823
+    },
+    {
+      "comment_id": 3195005,
+      "content": "很适合大一学习\n",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.000101144
+    },
+    {
+      "comment_id": 3175011,
+      "content": "新生研讨课课程节奏和容量都很不错",
+      "sentiment_value": 2,
+      "confidence": 0.998915,
+      "positive_prob": 0.999512,
+      "negative_prob": 0.000488394
+    },
+    {
+      "comment_id": 3116299,
+      "content": "蛮不错的，学习重新找到了方向和动力以及方法\n",
+      "sentiment_value": 2,
+      "confidence": 0.999562,
+      "positive_prob": 0.999803,
+      "negative_prob": 0.000196926
+    },
+    {
+      "comment_id": 3102938,
+      "content": "这门课真的让我学到很多实用的技能，不是应付考试，而是教我学会自律、学会学习。",
+      "sentiment_value": 2,
+      "confidence": 0.964701,
+      "positive_prob": 0.984116,
+      "negative_prob": 0.0158843
+    },
+    {
+      "comment_id": 3042536,
+      "content": "审视自己，改善自己",
+      "sentiment_value": 0,
+      "confidence": 0.896895,
+      "positive_prob": 0.0463971,
+      "negative_prob": 0.953603
+    },
+    {
+      "comment_id": 3037598,
+      "content": "课程很新颖，可以学到很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.999794,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.2789e-05
+    },
+    {
+      "comment_id": 3014298,
+      "content": "我觉得太多了啊",
+      "sentiment_value": 2,
+      "confidence": 0.306464,
+      "positive_prob": 0.687909,
+      "negative_prob": 0.312091
+    },
+    {
+      "comment_id": 2907592,
+      "content": "对迷茫的大一新生来说确实有帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.961136,
+      "positive_prob": 0.982511,
+      "negative_prob": 0.0174886
+    },
+    {
+      "comment_id": 2745030,
+      "content": "懂得了更多专业知识，了解到了许多跟我们的生活市级相关的\n",
+      "sentiment_value": 2,
+      "confidence": 0.991805,
+      "positive_prob": 0.996312,
+      "negative_prob": 0.00368796
+    },
+    {
+      "comment_id": 2680438,
+      "content": "老师讲的挺好",
+      "sentiment_value": 2,
+      "confidence": 0.999561,
+      "positive_prob": 0.999802,
+      "negative_prob": 0.000197502
+    },
+    {
+      "comment_id": 2620470,
+      "content": "棒！棒！棒！棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.46881e-06
+    },
+    {
+      "comment_id": 2573455,
+      "content": "就是讲解的时候可以生动一点",
+      "sentiment_value": 2,
+      "confidence": 0.910132,
+      "positive_prob": 0.95956,
+      "negative_prob": 0.0404404
+    },
+    {
+      "comment_id": 2531234,
+      "content": "很好非常不错\n",
+      "sentiment_value": 2,
+      "confidence": 0.999733,
+      "positive_prob": 0.99988,
+      "negative_prob": 0.000120364
+    },
+    {
+      "comment_id": 2452668,
+      "content": "明白了许多",
+      "sentiment_value": 0,
+      "confidence": 0.684976,
+      "positive_prob": 0.141761,
+      "negative_prob": 0.858239
+    },
+    {
+      "comment_id": 2444729,
+      "content": "课程很全面，就是题有点鬼畜",
+      "sentiment_value": 2,
+      "confidence": 0.999525,
+      "positive_prob": 0.999786,
+      "negative_prob": 0.000213927
+    },
+    {
+      "comment_id": 2421943,
+      "content": "课程内容充实，对大学生活、学习重要问题指导性强。",
+      "sentiment_value": 2,
+      "confidence": 0.999195,
+      "positive_prob": 0.999638,
+      "negative_prob": 0.000362178
+    },
+    {
+      "comment_id": 2401788,
+      "content": "虽然已本科毕业，但仍在读研。并不是每个经历过的人都能知道再来一次该怎么度过大学，有很多的问题和困境也许我们根本就没有认识到。这门课让我重新回顾和审视了本科的生活，对于我适应研究生生活也很有帮助，非常感谢！",
+      "sentiment_value": 2,
+      "confidence": 0.99963,
+      "positive_prob": 0.999834,
+      "negative_prob": 0.00016633
+    },
+    {
+      "comment_id": 2375179,
+      "content": "如果只是听的话什么都学不到，运用到实践当中去这门课才有意义。",
+      "sentiment_value": 0,
+      "confidence": 0.252714,
+      "positive_prob": 0.336279,
+      "negative_prob": 0.663721
+    },
+    {
+      "comment_id": 2360026,
+      "content": "懂得如何学校，如何成为一个优秀的大学生",
+      "sentiment_value": 2,
+      "confidence": 0.00456982,
+      "positive_prob": 0.552056,
+      "negative_prob": 0.447944
+    },
+    {
+      "comment_id": 2356453,
+      "content": "对与新入学的大学生十分有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.995159,
+      "positive_prob": 0.997822,
+      "negative_prob": 0.00217847
+    },
+    {
+      "comment_id": 2342310,
+      "content": "很好，很有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999909,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.07988e-05
+    },
+    {
+      "comment_id": 2318747,
+      "content": "形式新颖，内容吸引人",
+      "sentiment_value": 2,
+      "confidence": 0.999456,
+      "positive_prob": 0.999755,
+      "negative_prob": 0.000244953
+    },
+    {
+      "comment_id": 2318713,
+      "content": "a'da'DA",
+      "sentiment_value": 2,
+      "confidence": 0.976011,
+      "positive_prob": 0.989205,
+      "negative_prob": 0.0107951
+    },
+    {
+      "comment_id": 2312740,
+      "content": "对于我的大学生活还是有一定的指导意义",
+      "sentiment_value": 2,
+      "confidence": 0.997189,
+      "positive_prob": 0.998735,
+      "negative_prob": 0.001265
+    },
+    {
+      "comment_id": 2312387,
+      "content": "有用，但又不是那么的有用",
+      "sentiment_value": 0,
+      "confidence": 0.889696,
+      "positive_prob": 0.0496368,
+      "negative_prob": 0.950363
+    },
+    {
+      "comment_id": 2300176,
+      "content": "解决了很多疑惑，让我更好的适应大学生活",
+      "sentiment_value": 2,
+      "confidence": 0.825945,
+      "positive_prob": 0.921675,
+      "negative_prob": 0.0783248
+    },
+    {
+      "comment_id": 2293350,
+      "content": "给我很多方法\n",
+      "sentiment_value": 2,
+      "confidence": 0.971614,
+      "positive_prob": 0.987226,
+      "negative_prob": 0.0127736
+    },
+    {
+      "comment_id": 2287393,
+      "content": "有比较大的帮助\n",
+      "sentiment_value": 2,
+      "confidence": 0.884874,
+      "positive_prob": 0.948193,
+      "negative_prob": 0.0518066
+    },
+    {
+      "comment_id": 2269890,
+      "content": "老师讲解生动，教学内容详实有趣，涉及面广，进度合理。",
+      "sentiment_value": 2,
+      "confidence": 0.99926,
+      "positive_prob": 0.999667,
+      "negative_prob": 0.000332822
+    },
+    {
+      "comment_id": 2260433,
+      "content": "很好用。。。",
+      "sentiment_value": 2,
+      "confidence": 0.999123,
+      "positive_prob": 0.999605,
+      "negative_prob": 0.000394799
+    },
+    {
+      "comment_id": 2246223,
+      "content": "我觉得这些专题对我的人生规划和能力上的提升有很大的帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.983064,
+      "positive_prob": 0.992379,
+      "negative_prob": 0.00762104
+    },
+    {
+      "comment_id": 2244534,
+      "content": "课程讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999412,
+      "positive_prob": 0.999735,
+      "negative_prob": 0.000264744
+    },
+    {
+      "comment_id": 2242562,
+      "content": "讲得好，非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 1.00078e-05
+    },
+    {
+      "comment_id": 2235657,
+      "content": "课程内容很好，值得学习，能够把问题的重点解释清楚并给予方法和建议！",
+      "sentiment_value": 2,
+      "confidence": 0.999568,
+      "positive_prob": 0.999806,
+      "negative_prob": 0.000194337
+    },
+    {
+      "comment_id": 2208186,
+      "content": "通过近阶段的学习，让我更了解了如何珍惜自己的大学生活，合理的安排时间，不让光阴虚度",
+      "sentiment_value": 2,
+      "confidence": 0.985027,
+      "positive_prob": 0.993262,
+      "negative_prob": 0.00673804
+    },
+    {
+      "comment_id": 2182962,
+      "content": "课好人也好",
+      "sentiment_value": 2,
+      "confidence": 0.999565,
+      "positive_prob": 0.999804,
+      "negative_prob": 0.000195892
+    },
+    {
+      "comment_id": 2165893,
+      "content": "帮助了很多",
+      "sentiment_value": 2,
+      "confidence": 0.95338,
+      "positive_prob": 0.979021,
+      "negative_prob": 0.0209792
+    },
+    {
+      "comment_id": 2151489,
+      "content": "让我们从零开始一步步的迈入大学生活，一点点的了解自己，接纳自己",
+      "sentiment_value": 2,
+      "confidence": 0.997482,
+      "positive_prob": 0.998867,
+      "negative_prob": 0.0011333
+    },
+    {
+      "comment_id": 2148864,
+      "content": "受益良多！",
+      "sentiment_value": 2,
+      "confidence": 0.977704,
+      "positive_prob": 0.989967,
+      "negative_prob": 0.010033
+    },
+    {
+      "comment_id": 2146062,
+      "content": "很详细，有启发",
+      "sentiment_value": 2,
+      "confidence": 0.999754,
+      "positive_prob": 0.999889,
+      "negative_prob": 0.00011061
+    },
+    {
+      "comment_id": 2145850,
+      "content": "内容丰富精彩\n",
+      "sentiment_value": 2,
+      "confidence": 0.999679,
+      "positive_prob": 0.999856,
+      "negative_prob": 0.000144485
+    },
+    {
+      "comment_id": 2142274,
+      "content": "课程设计极为优秀。在视频中老师循循然善诱人，三言两句就足以传授人生的奥秘，再辅佐以课件中丰富的扩展，令人深深地感受到前辈们悉心地教诲。测验试题也极为精妙，若不仔细阅完课件，难以洞察命题人出题的精巧绝伦之处，每次测验出现错题之时，我都会懊恼为何自己没有认真听课，致使未和命题老师产生思想上的共鸣。",
+      "sentiment_value": 2,
+      "confidence": 0.999936,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.86551e-05
+    },
+    {
+      "comment_id": 2130480,
+      "content": "我是真的受益匪浅。现在刚进校，无比迷茫。这堂课算是给我开了一扇窗。",
+      "sentiment_value": 2,
+      "confidence": 0.953007,
+      "positive_prob": 0.978853,
+      "negative_prob": 0.0211469
+    },
+    {
+      "comment_id": 2122566,
+      "content": "让我明白了一个优秀大学生应该的样子，并让我为之不断努力",
+      "sentiment_value": 2,
+      "confidence": 0.428021,
+      "positive_prob": 0.742609,
+      "negative_prob": 0.257391
+    },
+    {
+      "comment_id": 2120157,
+      "content": "内容活泼，主题明确，我学到很多",
+      "sentiment_value": 2,
+      "confidence": 0.999848,
+      "positive_prob": 0.999932,
+      "negative_prob": 6.84181e-05
+    },
+    {
+      "comment_id": 2121039,
+      "content": "收获很大，学会怎样融入大学生活",
+      "sentiment_value": 2,
+      "confidence": 0.999751,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000111979
+    },
+    {
+      "comment_id": 2121786,
+      "content": "很好，很受教",
+      "sentiment_value": 2,
+      "confidence": 0.999707,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000131976
+    },
+    {
+      "comment_id": 2114896,
+      "content": "了解了如何从中学到大学的转变",
+      "sentiment_value": 2,
+      "confidence": 0.68062,
+      "positive_prob": 0.856279,
+      "negative_prob": 0.143721
+    },
+    {
+      "comment_id": 2111807,
+      "content": "该课程能很好地将我们从高中过渡到大学",
+      "sentiment_value": 2,
+      "confidence": 0.986064,
+      "positive_prob": 0.993729,
+      "negative_prob": 0.00627136
+    },
+    {
+      "comment_id": 2112602,
+      "content": "学到了许多东西",
+      "sentiment_value": 2,
+      "confidence": 0.853444,
+      "positive_prob": 0.93405,
+      "negative_prob": 0.0659501
+    },
+    {
+      "comment_id": 2107956,
+      "content": "非常有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999141,
+      "positive_prob": 0.999614,
+      "negative_prob": 0.000386352
+    },
+    {
+      "comment_id": 2109513,
+      "content": "挺好的，对于刚刚进入大学的我来说，刚好解决了我的一系列困惑，希望老师能多出一些类似的课程，帮助我更好地适应大学的学习生活，开心o(*￣▽￣*)ブ",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.67851e-05
+    },
+    {
+      "comment_id": 2109492,
+      "content": "课程全面，涉及方面广，能很好的给大一新生指引，让大一新生更快地完成从高中到大学的转变。",
+      "sentiment_value": 2,
+      "confidence": 0.999584,
+      "positive_prob": 0.999813,
+      "negative_prob": 0.000187115
+    },
+    {
+      "comment_id": 2108494,
+      "content": "可以让学生很快的就深入的了解到高中跟大学的学习的不同，学生学起来非常的方便，老师讲课也没有多余的语言，",
+      "sentiment_value": 2,
+      "confidence": 0.999901,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.47779e-05
+    },
+    {
+      "comment_id": 2108479,
+      "content": "作业啦几真的",
+      "sentiment_value": 2,
+      "confidence": 0.0151197,
+      "positive_prob": 0.556804,
+      "negative_prob": 0.443196
+    },
+    {
+      "comment_id": 2109402,
+      "content": "很棒，我对大学有了新的认识\n",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.09943e-05
+    },
+    {
+      "comment_id": 2108425,
+      "content": "这课好的很\n",
+      "sentiment_value": 2,
+      "confidence": 0.997855,
+      "positive_prob": 0.999035,
+      "negative_prob": 0.000965286
+    },
+    {
+      "comment_id": 2107371,
+      "content": "了解了作为一个大学生应具备的素质和大概的学习方式，给了我尚且懵懂的认知很大帮助",
+      "sentiment_value": 2,
+      "confidence": 0.961821,
+      "positive_prob": 0.98282,
+      "negative_prob": 0.0171804
+    },
+    {
+      "comment_id": 2108256,
+      "content": "内容很多，老师讲的很快，有点跟不上",
+      "sentiment_value": 2,
+      "confidence": 0.971268,
+      "positive_prob": 0.987071,
+      "negative_prob": 0.0129294
+    },
+    {
+      "comment_id": 2016240,
+      "content": "1.教学内容\n建议：加上学校社交和工作的社交和穿打扮，可以不用具体，但是请推荐一些，书籍由学生自行学习，老师负责布置作业，审阅打分。\n好处：加上这些整本书，就比较完善了。\n",
+      "sentiment_value": 2,
+      "confidence": 0.937258,
+      "positive_prob": 0.971766,
+      "negative_prob": 0.0282338
+    },
+    {
+      "comment_id": 1999026,
+      "content": "受益匪浅，有很多启发",
+      "sentiment_value": 2,
+      "confidence": 0.999687,
+      "positive_prob": 0.999859,
+      "negative_prob": 0.000140992
+    },
+    {
+      "comment_id": 1904126,
+      "content": "内容很贴近大学生生活，对我很有帮助，老师讲课也讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.93491e-05
+    },
+    {
+      "comment_id": 1895173,
+      "content": "很有指导意义的课程，特别实用，值得新生学习与实践！\n一点建议：做了两个测验，发现多选题很多答案是值得商榷的。建议把问题与答案再梳理与确认一遍：）",
+      "sentiment_value": 2,
+      "confidence": 0.994935,
+      "positive_prob": 0.997721,
+      "negative_prob": 0.00227916
+    },
+    {
+      "comment_id": 1893686,
+      "content": "课程内容很好",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.99316e-05
+    },
+    {
+      "comment_id": 1861730,
+      "content": "红红火火恍恍惚惚",
+      "sentiment_value": 2,
+      "confidence": 0.98364,
+      "positive_prob": 0.992638,
+      "negative_prob": 0.00736216
+    },
+    {
+      "comment_id": 1807040,
+      "content": "虽然内容以往都认为自己清楚，但是通过这门课可以系统的梳理一遍，谢谢各位老师.",
+      "sentiment_value": 2,
+      "confidence": 0.995952,
+      "positive_prob": 0.998178,
+      "negative_prob": 0.00182164
+    },
+    {
+      "comment_id": 1770242,
+      "content": "十分棒 这个很好",
+      "sentiment_value": 2,
+      "confidence": 0.999866,
+      "positive_prob": 0.99994,
+      "negative_prob": 6.05664e-05
+    },
+    {
+      "comment_id": 1735549,
+      "content": "老师认真负责，同学友爱，能帮助我认识认清自己。",
+      "sentiment_value": 2,
+      "confidence": 0.999571,
+      "positive_prob": 0.999807,
+      "negative_prob": 0.000192914
+    },
+    {
+      "comment_id": 1712553,
+      "content": "帮助大学新生适应",
+      "sentiment_value": 2,
+      "confidence": 0.798973,
+      "positive_prob": 0.909538,
+      "negative_prob": 0.0904622
+    },
+    {
+      "comment_id": 1686051,
+      "content": "老师们都很认真负责，认真听加上自己的反思和平日生活的体会肯定是会有很好的效果的！",
+      "sentiment_value": 2,
+      "confidence": 0.999842,
+      "positive_prob": 0.999929,
+      "negative_prob": 7.1003e-05
+    },
+    {
+      "comment_id": 1679461,
+      "content": "不错值得学习",
+      "sentiment_value": 2,
+      "confidence": 0.998922,
+      "positive_prob": 0.999515,
+      "negative_prob": 0.000485146
+    },
+    {
+      "comment_id": 1649946,
+      "content": "非常实用，像一个引路灯，让走向目标的路清晰可见",
+      "sentiment_value": 2,
+      "confidence": 0.99993,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.12805e-05
+    },
+    {
+      "comment_id": 1626854,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 1625430,
+      "content": "收获了很多，希望有些老师的普通话能好一点，听着更舒服。",
+      "sentiment_value": 2,
+      "confidence": 0.981442,
+      "positive_prob": 0.991649,
+      "negative_prob": 0.00835108
+    },
+    {
+      "comment_id": 1609259,
+      "content": "感觉还可以\n",
+      "sentiment_value": 2,
+      "confidence": 0.966282,
+      "positive_prob": 0.984827,
+      "negative_prob": 0.0151731
+    },
+    {
+      "comment_id": 498018,
+      "content": "hao........",
+      "sentiment_value": 2,
+      "confidence": 0.0804173,
+      "positive_prob": 0.586188,
+      "negative_prob": 0.413812
+    },
+    {
+      "comment_id": 483197,
+      "content": "学习到很多方法",
+      "sentiment_value": 2,
+      "confidence": 0.991847,
+      "positive_prob": 0.996331,
+      "negative_prob": 0.0036687
+    },
+    {
+      "comment_id": 470793,
+      "content": "当我尝试把课程介绍的方法，真实地运用到学习中的时候，给我的routine学习模式带来了很大的冲击。虽然我学了这门课程，可能还是无法成为优秀的大学生，但我确实是成为了更优秀的自己。\n在学习过程中，我有这些感受：\n总成绩是每次小测的平均分，所以每次做测试的时候都特别紧张。有时候遇到的题目，答案可能有些问题，值得斟酌，就会比较揪心。\n如果只是在mooc上做测试的话，这门课程可能就只成了死记硬背了。既然这是一门让我们成为优秀大学生的课程，学生应该put it to work，也就是在线下的学习生活中运用它。\n所以我建议：\n1、可以增加一些线下的测试方法。\n比如，阅读的方法的那一章，就可以通过这种形式来考核：\n学生展示：用学到的方法读了某一本书的心得、读书笔记，或者写下一本教材的提纲、要点。做这样的测试，不只是得到某次成绩，更切实有益于学生。\n2、更改测试的形式，拒绝”一刀切“\n比如在有效沟通的那一节，可以将测试题改为在某一对话情景下，选择最恰当的回答方式。\n四个选项对应不同的分值，最恰当的是满分，这样可以避免出现线上考试中最令考生诟病的“选对满分错选零分\"情况。也可以避免答案出现争议的情况。",
+      "sentiment_value": 2,
+      "confidence": 0.984144,
+      "positive_prob": 0.992865,
+      "negative_prob": 0.00713513
+    },
+    {
+      "comment_id": 471230,
+      "content": "很有用，指点了大一新生学习的方向。\n",
+      "sentiment_value": 2,
+      "confidence": 0.998649,
+      "positive_prob": 0.999392,
+      "negative_prob": 0.000607896
+    },
+    {
+      "comment_id": 437999,
+      "content": "真好！！！！！！！！！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999493,
+      "positive_prob": 0.999772,
+      "negative_prob": 0.000228344
+    },
+    {
+      "comment_id": 435237,
+      "content": "很不错\n收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.99955,
+      "positive_prob": 0.999798,
+      "negative_prob": 0.000202456
+    },
+    {
+      "comment_id": 424174,
+      "content": "我觉得很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999857,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.4515e-05
+    },
+    {
+      "comment_id": 415477,
+      "content": "nice!\n",
+      "sentiment_value": 2,
+      "confidence": 0.999765,
+      "positive_prob": 0.999894,
+      "negative_prob": 0.000105825
+    },
+    {
+      "comment_id": 413304,
+      "content": "课件视频的制作都很精致",
+      "sentiment_value": 2,
+      "confidence": 0.999718,
+      "positive_prob": 0.999873,
+      "negative_prob": 0.000126944
+    },
+    {
+      "comment_id": 404770,
+      "content": "课程内容十分丰富，讲解的角度也很全面。我最大的收获是学习了很多阅读和记笔记的方法，以及考试的技巧。",
+      "sentiment_value": 2,
+      "confidence": 0.999928,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.22999e-05
+    },
+    {
+      "comment_id": 403464,
+      "content": "让我很快从初入学的迷茫中走了出来\n",
+      "sentiment_value": 2,
+      "confidence": 0.993946,
+      "positive_prob": 0.997276,
+      "negative_prob": 0.00272429
+    },
+    {
+      "comment_id": 396672,
+      "content": "测试题还是存在许多一刀切的题目，题目本身就违反了研讨课上所提倡的东西，这种矛盾令人疑惑。而且，网课是一种全新的授课方式，难免出现忘记交作业的情况，再加上老师和助教前期并没有着重提醒（虽然后面提醒了），导致大家没有养成按时上网课的习惯，新生研讨课指出了培养习惯的方法，值得学习，但是习惯需要逐渐养成，人难免会忘，我们也不例外，但是作业也没有补交的机会，这又是一种一刀切的体现，课程句句在理，给了我很大的帮助，但是作业的设定实在是不合理，令人遗憾，希望老师能加大作业的改革力度，引导学生，帮助学生适应大学生活，鼓励学生积极面对各种困难与挑战，必要时给予一定的宽容与理解（非原则问题上）。",
+      "sentiment_value": 0,
+      "confidence": 0.539918,
+      "positive_prob": 0.207037,
+      "negative_prob": 0.792963
+    },
+    {
+      "comment_id": 392727,
+      "content": "看见看见了",
+      "sentiment_value": 2,
+      "confidence": 0.827061,
+      "positive_prob": 0.922177,
+      "negative_prob": 0.0778225
+    },
+    {
+      "comment_id": 392295,
+      "content": "还行吧。。。",
+      "sentiment_value": 2,
+      "confidence": 0.464305,
+      "positive_prob": 0.758937,
+      "negative_prob": 0.241063
+    },
+    {
+      "comment_id": 390736,
+      "content": "检测的题真的烦，一点都不想做",
+      "sentiment_value": 0,
+      "confidence": 0.999342,
+      "positive_prob": 0.00029624,
+      "negative_prob": 0.999704
+    },
+    {
+      "comment_id": 376591,
+      "content": "学到了很多，老师讲的还可以",
+      "sentiment_value": 2,
+      "confidence": 0.975396,
+      "positive_prob": 0.988928,
+      "negative_prob": 0.0110718
+    },
+    {
+      "comment_id": 375753,
+      "content": "让人有着一种醒悟的感觉",
+      "sentiment_value": 0,
+      "confidence": 0.36091,
+      "positive_prob": 0.287591,
+      "negative_prob": 0.712409
+    },
+    {
+      "comment_id": 367071,
+      "content": "强烈推荐!",
+      "sentiment_value": 2,
+      "confidence": 0.999803,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.8864e-05
+    },
+    {
+      "comment_id": 369052,
+      "content": "非常适合对大学比较迷茫的同学",
+      "sentiment_value": 2,
+      "confidence": 0.999804,
+      "positive_prob": 0.999912,
+      "negative_prob": 8.84227e-05
+    },
+    {
+      "comment_id": 357317,
+      "content": "内容很好，值得去思考",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.39664e-05
+    },
+    {
+      "comment_id": 355270,
+      "content": "这个题太垃圾了 ",
+      "sentiment_value": 0,
+      "confidence": 0.999875,
+      "positive_prob": 5.63708e-05,
+      "negative_prob": 0.999944
+    },
+    {
+      "comment_id": 352160,
+      "content": "分析深刻详尽",
+      "sentiment_value": 2,
+      "confidence": 0.988393,
+      "positive_prob": 0.994777,
+      "negative_prob": 0.0052231
+    },
+    {
+      "comment_id": 343906,
+      "content": "老师的教学内容非常实用，给了我极大的帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999911,
+      "positive_prob": 0.99996,
+      "negative_prob": 3.99023e-05
+    },
+    {
+      "comment_id": 335702,
+      "content": "感觉挺不错的",
+      "sentiment_value": 2,
+      "confidence": 0.998016,
+      "positive_prob": 0.999107,
+      "negative_prob": 0.000892984
+    },
+    {
+      "comment_id": 334584,
+      "content": "不错  深有感悟",
+      "sentiment_value": 2,
+      "confidence": 0.999544,
+      "positive_prob": 0.999795,
+      "negative_prob": 0.000205072
+    },
+    {
+      "comment_id": 334241,
+      "content": "课程的内容很充实",
+      "sentiment_value": 2,
+      "confidence": 0.999634,
+      "positive_prob": 0.999835,
+      "negative_prob": 0.00016465
+    },
+    {
+      "comment_id": 322876,
+      "content": "该门课程能让刚入学的大学生不再迷茫，能够正确的找到自己的定位，获得很好的学习定位，了解什么才是一个大学生应该做的，和拒绝那些不该做的事情。",
+      "sentiment_value": 2,
+      "confidence": 0.869974,
+      "positive_prob": 0.941489,
+      "negative_prob": 0.0585115
+    },
+    {
+      "comment_id": 321186,
+      "content": "zhenghao\n",
+      "sentiment_value": 1,
+      "confidence": 1,
+      "positive_prob": 1,
+      "negative_prob": 0
+    },
+    {
+      "comment_id": 316510,
+      "content": "设计 用心，不错",
+      "sentiment_value": 2,
+      "confidence": 0.999646,
+      "positive_prob": 0.999841,
+      "negative_prob": 0.000159168
+    },
+    {
+      "comment_id": 314434,
+      "content": "我觉得内容分得很细，讲解不错，如果要认真学习的话建议拣选要点做笔记",
+      "sentiment_value": 2,
+      "confidence": 0.984465,
+      "positive_prob": 0.993009,
+      "negative_prob": 0.00699066
+    },
+    {
+      "comment_id": 312945,
+      "content": "老师讲的很好，很有重点，非常受用",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.78902e-05
+    },
+    {
+      "comment_id": 313760,
+      "content": "非常具有指导意义，建议大学新生，都来看一下。",
+      "sentiment_value": 2,
+      "confidence": 0.992448,
+      "positive_prob": 0.996602,
+      "negative_prob": 0.0033983
+    },
+    {
+      "comment_id": 313535,
+      "content": "视野 方法 主动",
+      "sentiment_value": 2,
+      "confidence": 0.982118,
+      "positive_prob": 0.991953,
+      "negative_prob": 0.00804691
+    },
+    {
+      "comment_id": 310670,
+      "content": "挺好的，虽然我不是大学生，我是一名教师，带的也不是大学生，但这对我也有一些指导意义。",
+      "sentiment_value": 2,
+      "confidence": 0.99872,
+      "positive_prob": 0.999424,
+      "negative_prob": 0.000575752
+    },
+    {
+      "comment_id": 309622,
+      "content": "给迷茫的我指了一条正确的路\n",
+      "sentiment_value": 2,
+      "confidence": 0.147811,
+      "positive_prob": 0.616515,
+      "negative_prob": 0.383485
+    },
+    {
+      "comment_id": 307972,
+      "content": "学到很多知识\n",
+      "sentiment_value": 2,
+      "confidence": 0.991034,
+      "positive_prob": 0.995965,
+      "negative_prob": 0.00403468
+    },
+    {
+      "comment_id": 307890,
+      "content": "大学生活与中学生活差别太大，很是迷惘，老师提前的告诫很有效的。中学有老师、学校、家长等有规律的约束、执行度、测验等等，虽然累、埋怨，但像是被人推着朝前走；而大学的导员只给我指导、要求，一切靠自己的自律，周围的陌生人、事、物等感觉太强，需很大力度的适应调整，真正发现自己的不足和改进学习方法、态度、价值观，课上老师讲的内容多、笼统，课下需去阅览室查资料补充、自习室复习老师的讲课内容，确实促使自己得以成长。",
+      "sentiment_value": 2,
+      "confidence": 0.897568,
+      "positive_prob": 0.953906,
+      "negative_prob": 0.0460943
+    },
+    {
+      "comment_id": 302438,
+      "content": "感到颇有收获",
+      "sentiment_value": 2,
+      "confidence": 0.992851,
+      "positive_prob": 0.996783,
+      "negative_prob": 0.00321697
+    },
+    {
+      "comment_id": 294797,
+      "content": "新生研讨课的内容非常丰富，视频取材新颖，教学生动形象",
+      "sentiment_value": 2,
+      "confidence": 0.999281,
+      "positive_prob": 0.999676,
+      "negative_prob": 0.000323762
+    },
+    {
+      "comment_id": 295745,
+      "content": "内容丰富，全面排解大学生活的各种困难",
+      "sentiment_value": 2,
+      "confidence": 0.999484,
+      "positive_prob": 0.999768,
+      "negative_prob": 0.000232065
+    },
+    {
+      "comment_id": 294303,
+      "content": "课程是非常不错的哦！",
+      "sentiment_value": 2,
+      "confidence": 0.999548,
+      "positive_prob": 0.999797,
+      "negative_prob": 0.000203238
+    },
+    {
+      "comment_id": 295155,
+      "content": "内容挺详细的",
+      "sentiment_value": 2,
+      "confidence": 0.998711,
+      "positive_prob": 0.99942,
+      "negative_prob": 0.000580202
+    },
+    {
+      "comment_id": 293287,
+      "content": "了解了很多关于大学的东西，对我很有帮助\n",
+      "sentiment_value": 2,
+      "confidence": 0.999468,
+      "positive_prob": 0.99976,
+      "negative_prob": 0.000239608
+    },
+    {
+      "comment_id": 292145,
+      "content": "这门课能全面提升大学生的素质，点个赞！",
+      "sentiment_value": 2,
+      "confidence": 0.993865,
+      "positive_prob": 0.997239,
+      "negative_prob": 0.00276056
+    },
+    {
+      "comment_id": 293035,
+      "content": "很有价值，尤其对新入学的大一新生来说，可以是全面的引导",
+      "sentiment_value": 2,
+      "confidence": 0.999833,
+      "positive_prob": 0.999925,
+      "negative_prob": 7.50945e-05
+    },
+    {
+      "comment_id": 289777,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 289771,
+      "content": "gdb njsgbz",
+      "sentiment_value": 2,
+      "confidence": 0.89524,
+      "positive_prob": 0.952858,
+      "negative_prob": 0.0471419
+    },
+    {
+      "comment_id": 289678,
+      "content": "学习了这么久，让我懂得了如何缓解从高中到大学的转变，如何尽快适应新的大学生活，如何正确调整心态步入大学生活",
+      "sentiment_value": 2,
+      "confidence": 0.988189,
+      "positive_prob": 0.994685,
+      "negative_prob": 0.00531491
+    },
+    {
+      "comment_id": 289591,
+      "content": "课程内容太空洞，好多都听不懂，没有实例说明",
+      "sentiment_value": 0,
+      "confidence": 0.999349,
+      "positive_prob": 0.00029296,
+      "negative_prob": 0.999707
+    },
+    {
+      "comment_id": 288485,
+      "content": "内容丰富，多方面的提供指导；课件认真，图文结合很贴心；个人认为，对新生进入大学的适应有很大的帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.999708,
+      "positive_prob": 0.999869,
+      "negative_prob": 0.000131473
+    },
+    {
+      "comment_id": 288446,
+      "content": "给我提供了很多的帮助",
+      "sentiment_value": 2,
+      "confidence": 0.986715,
+      "positive_prob": 0.994022,
+      "negative_prob": 0.00597812
+    },
+    {
+      "comment_id": 289481,
+      "content": "我感觉学的还行",
+      "sentiment_value": 2,
+      "confidence": 0.938741,
+      "positive_prob": 0.972433,
+      "negative_prob": 0.0275666
+    },
+    {
+      "comment_id": 289283,
+      "content": "可以学到 的知识很多",
+      "sentiment_value": 2,
+      "confidence": 0.995069,
+      "positive_prob": 0.997781,
+      "negative_prob": 0.00221908
+    },
+    {
+      "comment_id": 286533,
+      "content": "懂了很多。",
+      "sentiment_value": 2,
+      "confidence": 0.752016,
+      "positive_prob": 0.888407,
+      "negative_prob": 0.111593
+    },
+    {
+      "comment_id": 285315,
+      "content": "还不错，从中学到很多",
+      "sentiment_value": 2,
+      "confidence": 0.989861,
+      "positive_prob": 0.995437,
+      "negative_prob": 0.00456263
+    },
+    {
+      "comment_id": 285270,
+      "content": "对于一个新生来说有不少的帮助",
+      "sentiment_value": 2,
+      "confidence": 0.979768,
+      "positive_prob": 0.990896,
+      "negative_prob": 0.00910423
+    },
+    {
+      "comment_id": 285231,
+      "content": "有很多好处\n",
+      "sentiment_value": 2,
+      "confidence": 0.979007,
+      "positive_prob": 0.990553,
+      "negative_prob": 0.00944701
+    },
+    {
+      "comment_id": 285221,
+      "content": "授课方式容易接受，教授内容容易理解",
+      "sentiment_value": 2,
+      "confidence": 0.863299,
+      "positive_prob": 0.938485,
+      "negative_prob": 0.0615154
+    },
+    {
+      "comment_id": 285209,
+      "content": "学习到了关于大学的很多东西，这将会对我未来的大学生活受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999225,
+      "positive_prob": 0.999651,
+      "negative_prob": 0.000348695
+    },
+    {
+      "comment_id": 285070,
+      "content": "“文学是一辈子的事，是一辈子值得守卫和探索的事业，随时可以拿起，随时可以放下，最可贵的是，它是一个人人都可以做的梦。”这是我在一本杂志上看过的关于文学的一句话，当时我被它所震撼，也曾几次跟同学说过。而这学期的文学理论课，更是让我真切地感受到文学在生命里的流动。",
+      "sentiment_value": 2,
+      "confidence": 0.99995,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.26739e-05
+    },
+    {
+      "comment_id": 283723,
+      "content": "课程很有用",
+      "sentiment_value": 2,
+      "confidence": 0.999568,
+      "positive_prob": 0.999805,
+      "negative_prob": 0.000194622
+    },
+    {
+      "comment_id": 283713,
+      "content": "课程安排合理，很实用。",
+      "sentiment_value": 2,
+      "confidence": 0.993976,
+      "positive_prob": 0.997289,
+      "negative_prob": 0.00271061
+    },
+    {
+      "comment_id": 283592,
+      "content": "非常好的一门课！",
+      "sentiment_value": 2,
+      "confidence": 0.999916,
+      "positive_prob": 0.999962,
+      "negative_prob": 3.7724e-05
+    },
+    {
+      "comment_id": 283544,
+      "content": "内容很全面，很实用",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.39432e-05
+    },
+    {
+      "comment_id": 284297,
+      "content": "讲的非常好.",
+      "sentiment_value": 2,
+      "confidence": 0.998919,
+      "positive_prob": 0.999513,
+      "negative_prob": 0.000486693
+    },
+    {
+      "comment_id": 283107,
+      "content": "不错，可以学到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999662,
+      "positive_prob": 0.999848,
+      "negative_prob": 0.000152177
+    },
+    {
+      "comment_id": 282032,
+      "content": "内容详实，讲解丰富。就是作业有点多。有两个没来得及做。",
+      "sentiment_value": 2,
+      "confidence": 0.943365,
+      "positive_prob": 0.974514,
+      "negative_prob": 0.0254857
+    },
+    {
+      "comment_id": 280812,
+      "content": "对新生尽早清楚大学目标、自我探索、规划学习和生活有指导作用。",
+      "sentiment_value": 2,
+      "confidence": 0.972006,
+      "positive_prob": 0.987403,
+      "negative_prob": 0.0125974
+    },
+    {
+      "comment_id": 280687,
+      "content": "收益匪浅，课程设置的作业很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999746,
+      "positive_prob": 0.999886,
+      "negative_prob": 0.000114211
+    },
+    {
+      "comment_id": 280538,
+      "content": "·而不是北京科技表示今年教师节你今年",
+      "sentiment_value": 0,
+      "confidence": 0.448669,
+      "positive_prob": 0.248099,
+      "negative_prob": 0.751901
+    },
+    {
+      "comment_id": 280435,
+      "content": "非常好受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999781,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.84935e-05
+    },
+    {
+      "comment_id": 279252,
+      "content": "超级好的一门课，我开学后是大二了，虽然很遗憾没有在大一入学前就学到这门课，所以我的大一过得浑浑噩噩的。希望在学了这一门几位老师精心编制的课程后，在剩下的不多的大学时光里，能够更好地度过。感谢几位老师的认真教授和MOOC平台让我能够接触到好课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.65603e-06
+    },
+    {
+      "comment_id": 279198,
+      "content": "讲的很好，通过学习我学到了很多知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999806,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.73883e-05
+    },
+    {
+      "comment_id": 280185,
+      "content": "挺不错的，这在新生适应教育中非常受益。",
+      "sentiment_value": 2,
+      "confidence": 0.997771,
+      "positive_prob": 0.998997,
+      "negative_prob": 0.00100291
+    },
+    {
+      "comment_id": 280011,
+      "content": "好好好好还好",
+      "sentiment_value": 2,
+      "confidence": 0.99359,
+      "positive_prob": 0.997115,
+      "negative_prob": 0.00288468
+    },
+    {
+      "comment_id": 279006,
+      "content": "实在一般。",
+      "sentiment_value": 0,
+      "confidence": 0.998615,
+      "positive_prob": 0.000623353,
+      "negative_prob": 0.999377
+    },
+    {
+      "comment_id": 278781,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 278768,
+      "content": "内容很有启发，部分作业与实际相差较远，总体很好",
+      "sentiment_value": 2,
+      "confidence": 0.969943,
+      "positive_prob": 0.986474,
+      "negative_prob": 0.0135259
+    },
+    {
+      "comment_id": 278724,
+      "content": "收获多多，获益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.989061,
+      "positive_prob": 0.995077,
+      "negative_prob": 0.0049228
+    },
+    {
+      "comment_id": 277562,
+      "content": "简单，有用",
+      "sentiment_value": 2,
+      "confidence": 0.996298,
+      "positive_prob": 0.998334,
+      "negative_prob": 0.00166576
+    },
+    {
+      "comment_id": 277553,
+      "content": "内容组织的既有实用性，授课方法很灵活。",
+      "sentiment_value": 2,
+      "confidence": 0.998702,
+      "positive_prob": 0.999416,
+      "negative_prob": 0.000584103
+    },
+    {
+      "comment_id": 278364,
+      "content": "从课件中可以学习到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.999043,
+      "positive_prob": 0.99957,
+      "negative_prob": 0.000430466
+    },
+    {
+      "comment_id": 278328,
+      "content": "通过慕课的学习，为我们打开了一扇学习的新大门。",
+      "sentiment_value": 2,
+      "confidence": 0.982924,
+      "positive_prob": 0.992316,
+      "negative_prob": 0.00768424
+    },
+    {
+      "comment_id": 277249,
+      "content": "很好，为我的大学生活提供了一个奋斗方向",
+      "sentiment_value": 2,
+      "confidence": 0.999801,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.95369e-05
+    },
+    {
+      "comment_id": 278063,
+      "content": "在跟着老师学习了几节课之后，使自己豁然开朗，虽然自己已经是大学二年级的学生了，但是内心却如同一个刚踏进大学校门的新同学。",
+      "sentiment_value": 2,
+      "confidence": 0.999849,
+      "positive_prob": 0.999932,
+      "negative_prob": 6.80181e-05
+    },
+    {
+      "comment_id": 277022,
+      "content": "能引导我有明确的目标，有自己的想法，有更多管理学习生活的方法！",
+      "sentiment_value": 2,
+      "confidence": 0.995166,
+      "positive_prob": 0.997825,
+      "negative_prob": 0.00217524
+    },
+    {
+      "comment_id": 275090,
+      "content": "内容很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.99964,
+      "positive_prob": 0.999838,
+      "negative_prob": 0.000162229
+    },
+    {
+      "comment_id": 275053,
+      "content": "可以说基本上是假大空...完全是形而上学",
+      "sentiment_value": 0,
+      "confidence": 0.997398,
+      "positive_prob": 0.00117114,
+      "negative_prob": 0.998829
+    },
+    {
+      "comment_id": 267184,
+      "content": "充满人生的洞见。",
+      "sentiment_value": 2,
+      "confidence": 0.997,
+      "positive_prob": 0.99865,
+      "negative_prob": 0.00134992
+    },
+    {
+      "comment_id": 266945,
+      "content": "求学之路，理想之路需要知识的铺垫，因而便需要读书，读书使人宁静，使人充实。读一本好书，便是要遥听一个孤独的灵魂对你一个人窃窃私语。他在不同的时间对不同的人说过相同的话，但你此时只感觉她为你一人唱歌。空闲时别忘了读几本好书，那是一颗心灵对另一颗心灵的捶击。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999314,
+      "positive_prob": 0.999691,
+      "negative_prob": 0.000308738
+    },
+    {
+      "comment_id": 266836,
+      "content": "课程非常好，也很给力，可以从中学到很多知识",
+      "sentiment_value": 2,
+      "confidence": 0.99996,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.79464e-05
+    },
+    {
+      "comment_id": 265892,
+      "content": "受益匪浅，感谢老师\n",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.3814e-05
+    },
+    {
+      "comment_id": 265688,
+      "content": "通过学习慕课，让我学到了很多知识，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999917,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.72458e-05
+    },
+    {
+      "comment_id": 266345,
+      "content": "好极了！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999083,
+      "positive_prob": 0.999587,
+      "negative_prob": 0.000412495
+    },
+    {
+      "comment_id": 264991,
+      "content": "生动有趣，内容再详细些会更好。",
+      "sentiment_value": 2,
+      "confidence": 0.875473,
+      "positive_prob": 0.943963,
+      "negative_prob": 0.0560371
+    },
+    {
+      "comment_id": 264559,
+      "content": "课程内容实用，授课方式新颖。",
+      "sentiment_value": 2,
+      "confidence": 0.999847,
+      "positive_prob": 0.999931,
+      "negative_prob": 6.87618e-05
+    },
+    {
+      "comment_id": 264505,
+      "content": "能够学到很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.962595,
+      "positive_prob": 0.983168,
+      "negative_prob": 0.0168323
+    },
+    {
+      "comment_id": 264477,
+      "content": "现在的学生越来越难教，原来是这样啊",
+      "sentiment_value": 0,
+      "confidence": 0.686021,
+      "positive_prob": 0.14129,
+      "negative_prob": 0.85871
+    },
+    {
+      "comment_id": 263436,
+      "content": "感受颇多，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999816,
+      "positive_prob": 0.999917,
+      "negative_prob": 8.26211e-05
+    },
+    {
+      "comment_id": 264396,
+      "content": "通过学习，收获很大。",
+      "sentiment_value": 2,
+      "confidence": 0.992627,
+      "positive_prob": 0.996682,
+      "negative_prob": 0.00331777
+    },
+    {
+      "comment_id": 264377,
+      "content": "受益匪浅，认真学习",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132208
+    },
+    {
+      "comment_id": 263239,
+      "content": "非常棒！不错的一次学习！",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.63672e-05
+    },
+    {
+      "comment_id": 263238,
+      "content": "真的很棒，学到了很多东西！",
+      "sentiment_value": 2,
+      "confidence": 0.999936,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.8746e-05
+    },
+    {
+      "comment_id": 263236,
+      "content": "这次学习不仅适用于大学生，对于大学的老师而言通过学习也可反思自己的教学！真的很棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999781,
+      "positive_prob": 0.999901,
+      "negative_prob": 9.85806e-05
+    },
+    {
+      "comment_id": 264227,
+      "content": "课程很好~",
+      "sentiment_value": 2,
+      "confidence": 0.999756,
+      "positive_prob": 0.99989,
+      "negative_prob": 0.000109706
+    },
+    {
+      "comment_id": 264144,
+      "content": "课程内容很丰富，课程设置很新颖",
+      "sentiment_value": 2,
+      "confidence": 0.999928,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.22481e-05
+    },
+    {
+      "comment_id": 263021,
+      "content": "我自己虽然年纪大了，但我的孩子正在上大学，我教的学生也将会上大学，学习这门课，对大学的理解更深入更具体，受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999307,
+      "positive_prob": 0.999688,
+      "negative_prob": 0.000312
+    },
+    {
+      "comment_id": 262658,
+      "content": "课程讲授还可以",
+      "sentiment_value": 2,
+      "confidence": 0.896559,
+      "positive_prob": 0.953452,
+      "negative_prob": 0.0465483
+    },
+    {
+      "comment_id": 261511,
+      "content": "很棒！老师给的指导意见很实用！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.68623e-06
+    },
+    {
+      "comment_id": 262471,
+      "content": "受益匪浅！",
+      "sentiment_value": 2,
+      "confidence": 0.998648,
+      "positive_prob": 0.999392,
+      "negative_prob": 0.00060828
+    },
+    {
+      "comment_id": 258081,
+      "content": "我没太弄懂\n",
+      "sentiment_value": 0,
+      "confidence": 0.393456,
+      "positive_prob": 0.272945,
+      "negative_prob": 0.727055
+    },
+    {
+      "comment_id": 234134,
+      "content": "我觉得作业有挑战，课程内容很好！",
+      "sentiment_value": 2,
+      "confidence": 0.99987,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.86734e-05
+    },
+    {
+      "comment_id": 97669,
+      "content": " wxzrhsdyqdnc,lsmyby,xkl.",
+      "sentiment_value": 2,
+      "confidence": 0.630082,
+      "positive_prob": 0.833537,
+      "negative_prob": 0.166463
+    },
+    {
+      "comment_id": 95341,
+      "content": "好歹期末考试得了94，给个五星好评吧",
+      "sentiment_value": 2,
+      "confidence": 0.863662,
+      "positive_prob": 0.938648,
+      "negative_prob": 0.0613522
+    }
+  ]
+}

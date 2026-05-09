@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.RkMajorRankMapper">
+
+    <!-- 查询所有专业排名 -->
+    <select id="findAll" resultType="com.mooc.entity.RkMajorRank">
+        SELECT * FROM major_ranks ORDER BY major_name ASC
+    </select>
+
+    <!-- 根据学校ID查询该学校的所有专业排名 -->
+    <select id="findBySchoolId" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkMajorRank">
+        SELECT * FROM major_ranks WHERE school_id = #{schoolId} ORDER BY major_name ASC
+    </select>
+
+    <!-- 根据学校ID查询该学校的前N个专业排名 -->
+    <select id="findTopMajorsBySchoolId" resultType="com.mooc.entity.RkMajorRank">
+        SELECT * FROM major_ranks WHERE school_id = #{schoolId} ORDER BY major_name ASC LIMIT #{limit}
+    </select>
+
+    <!-- 查询某个学校的A+专业数量 -->
+    <select id="countAPlusMajorsBySchoolId" parameterType="java.lang.Integer" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM major_ranks WHERE school_id = #{schoolId} AND major_level = 'A+'
+    </select>
+
+    <!-- 查询某个学校各等级专业的统计信息 -->
+    <select id="getMajorLevelStatsBySchoolId" parameterType="java.lang.Integer" resultType="java.util.Map">
+        SELECT major_level as level, COUNT(*) as count 
+        FROM major_ranks 
+        WHERE school_id = #{schoolId} 
+        GROUP BY major_level 
+        ORDER BY major_level DESC
+    </select>
+
+</mapper>

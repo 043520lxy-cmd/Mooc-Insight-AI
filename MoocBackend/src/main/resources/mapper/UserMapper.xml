@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.UserMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="UserResultMap" type="com.mooc.entity.User">
+        <id property="userId" column="user_id"/>
+        <result property="userAccount" column="user_account"/>
+        <result property="userName" column="user_name"/>
+        <result property="userPwd" column="user_pwd"/>
+        <result property="userAvatar" column="user_avatar"/>
+        <result property="userEmail" column="user_email"/>
+        <result property="userRole" column="user_role"/>
+        <result property="userStatus" column="user_status"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 查询所有用户 -->
+    <select id="findAll" resultMap="UserResultMap">
+        SELECT * FROM user ORDER BY create_time DESC
+    </select>
+
+    <!-- 根据用户ID查询用户 -->
+    <select id="findById" resultMap="UserResultMap">
+        SELECT * FROM user WHERE user_id = #{userId}
+    </select>
+
+    <!-- 根据用户账号查询用户 -->
+    <select id="findByAccount" resultMap="UserResultMap">
+        SELECT * FROM user WHERE user_account = #{userAccount}
+    </select>
+
+    <!-- 根据邮箱查询用户 -->
+    <select id="findByEmail" resultMap="UserResultMap">
+        SELECT * FROM user WHERE user_email = #{userEmail}
+    </select>
+
+    <!-- 插入新用户 -->
+    <insert id="insert" parameterType="com.mooc.entity.User" useGeneratedKeys="true" keyProperty="userId">
+        INSERT INTO user (
+            user_account, user_name, user_pwd, user_avatar, 
+            user_email, user_role, user_status
+        ) VALUES (
+            #{userAccount}, #{userName}, #{userPwd}, #{userAvatar}, 
+            #{userEmail}, #{userRole}, #{userStatus}
+        )
+    </insert>
+
+    <!-- 更新用户信息 -->
+    <update id="update" parameterType="com.mooc.entity.User">
+        UPDATE user
+        <set>
+            <if test="userName != null">
+                user_name = #{userName},
+            </if>
+            <if test="userPwd != null">
+                user_pwd = #{userPwd},
+            </if>
+            <if test="userAvatar != null">
+                user_avatar = #{userAvatar},
+            </if>
+            <if test="userEmail != null">
+                user_email = #{userEmail},
+            </if>
+            <if test="userRole != null">
+                user_role = #{userRole},
+            </if>
+            <if test="userStatus != null">
+                user_status = #{userStatus},
+            </if>
+        </set>
+        WHERE user_id = #{userId}
+    </update>
+
+    <!-- 根据用户ID删除用户 -->
+    <delete id="deleteById">
+        DELETE FROM user WHERE user_id = #{userId}
+    </delete>
+
+    <!-- 根据角色查询用户列表 -->
+    <select id="findByRole" resultMap="UserResultMap">
+        SELECT * FROM user WHERE user_role = #{userRole} ORDER BY create_time DESC
+    </select>
+
+    <!-- 根据状态查询用户列表 -->
+    <select id="findByStatus" resultMap="UserResultMap">
+        SELECT * FROM user WHERE user_status = #{userStatus} ORDER BY create_time DESC
+    </select>
+
+</mapper>

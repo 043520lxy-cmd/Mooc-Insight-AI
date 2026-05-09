@@ -1,0 +1,820 @@
+{
+  "course_id": 212005,
+  "total_comments": 101,
+  "sentiment_distribution": {
+    "positive": 87,
+    "neutral": 2,
+    "negative": 12
+  },
+  "avg_sentiment_score": 0.8709467054009898,
+  "detailed_results": [
+    {
+      "comment_id": 0,
+      "content": "嗯嗯好的好的",
+      "sentiment_value": 2,
+      "confidence": 0.98619,
+      "positive_prob": 0.993785,
+      "negative_prob": 0.0062146
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的好快啊",
+      "sentiment_value": 2,
+      "confidence": 0.999576,
+      "positive_prob": 0.999809,
+      "negative_prob": 0.000190654
+    },
+    {
+      "comment_id": 0,
+      "content": "课程设置很简洁，不会很冗杂。很不错的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999864,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.11294e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "保持学习的信仰精神，助力永久的向上力量，为爱前进，为自己进攻。",
+      "sentiment_value": 2,
+      "confidence": 0.999941,
+      "positive_prob": 0.999973,
+      "negative_prob": 2.67069e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "本课程有些案例不够新颖。建议讲述一些最新并具有代表性的案例",
+      "sentiment_value": 2,
+      "confidence": 0.301282,
+      "positive_prob": 0.685577,
+      "negative_prob": 0.314423
+    },
+    {
+      "comment_id": 0,
+      "content": "授课内容新，有收获！",
+      "sentiment_value": 2,
+      "confidence": 0.998763,
+      "positive_prob": 0.999443,
+      "negative_prob": 0.000556501
+    },
+    {
+      "comment_id": 0,
+      "content": "饥饿感非常强，无知。",
+      "sentiment_value": 1,
+      "confidence": 0.661495,
+      "positive_prob": 0.516925,
+      "negative_prob": 0.483075
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，很好，老师讲课非常不错！",
+      "sentiment_value": 2,
+      "confidence": 0.999802,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.89496e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "行政法是一部控权法，学好行政法，有利于我们了解行政行为，更好的监督行政机关依法行政",
+      "sentiment_value": 2,
+      "confidence": 0.949532,
+      "positive_prob": 0.977289,
+      "negative_prob": 0.0227105
+    },
+    {
+      "comment_id": 0,
+      "content": "学习使人进步",
+      "sentiment_value": 2,
+      "confidence": 0.997563,
+      "positive_prob": 0.998903,
+      "negative_prob": 0.00109662
+    },
+    {
+      "comment_id": 0,
+      "content": "好好学习，天天向上",
+      "sentiment_value": 2,
+      "confidence": 0.994222,
+      "positive_prob": 0.9974,
+      "negative_prob": 0.00260019
+    },
+    {
+      "comment_id": 0,
+      "content": "很有收获。也挺枯燥。",
+      "sentiment_value": 2,
+      "confidence": 0.956665,
+      "positive_prob": 0.980499,
+      "negative_prob": 0.0195008
+    },
+    {
+      "comment_id": 0,
+      "content": "还不错啊啊啊",
+      "sentiment_value": 2,
+      "confidence": 0.98294,
+      "positive_prob": 0.992323,
+      "negative_prob": 0.00767691
+    },
+    {
+      "comment_id": 0,
+      "content": "很好！很受益！谢谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999943,
+      "positive_prob": 0.999974,
+      "negative_prob": 2.56044e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程挺吸引人的，对于行政专业还有法学专业的学生有很大帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.984495,
+      "positive_prob": 0.993023,
+      "negative_prob": 0.00697707
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很详细\n",
+      "sentiment_value": 2,
+      "confidence": 0.999349,
+      "positive_prob": 0.999707,
+      "negative_prob": 0.000292835
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的特别好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999749,
+      "positive_prob": 0.999887,
+      "negative_prob": 0.00011291
+    },
+    {
+      "comment_id": 0,
+      "content": "不错的  不错的 ",
+      "sentiment_value": 2,
+      "confidence": 0.99751,
+      "positive_prob": 0.99888,
+      "negative_prob": 0.00112035
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很到位，就是PPT粗糙了点，另外如果能从学生自主学习的角度入手考虑课程，可能会更好。",
+      "sentiment_value": 2,
+      "confidence": 0.350061,
+      "positive_prob": 0.707527,
+      "negative_prob": 0.292473
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，值得学习",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999816,
+      "negative_prob": 0.000184371
+    },
+    {
+      "comment_id": 0,
+      "content": "授人以渔，有收获。",
+      "sentiment_value": 2,
+      "confidence": 0.823372,
+      "positive_prob": 0.920518,
+      "negative_prob": 0.0794825
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富。",
+      "sentiment_value": 2,
+      "confidence": 0.981967,
+      "positive_prob": 0.991885,
+      "negative_prob": 0.0081147
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲授内容很好",
+      "sentiment_value": 2,
+      "confidence": 0.999905,
+      "positive_prob": 0.999957,
+      "negative_prob": 4.2661e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999075,
+      "positive_prob": 0.999584,
+      "negative_prob": 0.000416423
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉很好啊\n",
+      "sentiment_value": 2,
+      "confidence": 0.999651,
+      "positive_prob": 0.999843,
+      "negative_prob": 0.000157127
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得非常好",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 8.98205e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，很受益",
+      "sentiment_value": 2,
+      "confidence": 0.999776,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.000100818
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，喜欢啊",
+      "sentiment_value": 2,
+      "confidence": 0.999968,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.4189e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "有很大收获",
+      "sentiment_value": 2,
+      "confidence": 0.976552,
+      "positive_prob": 0.989448,
+      "negative_prob": 0.0105517
+    },
+    {
+      "comment_id": 0,
+      "content": "ppt和视频都挺好，都是干货",
+      "sentiment_value": 2,
+      "confidence": 0.978955,
+      "positive_prob": 0.99053,
+      "negative_prob": 0.00947052
+    },
+    {
+      "comment_id": 0,
+      "content": "非非常常棒",
+      "sentiment_value": 2,
+      "confidence": 0.996672,
+      "positive_prob": 0.998502,
+      "negative_prob": 0.00149778
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的好。",
+      "sentiment_value": 2,
+      "confidence": 0.999411,
+      "positive_prob": 0.999735,
+      "negative_prob": 0.000264995
+    },
+    {
+      "comment_id": 0,
+      "content": "课程真的很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999829,
+      "positive_prob": 0.999923,
+      "negative_prob": 7.69604e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒，学习不错\n",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.36886e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课非常好\n内行丰富、学说新颖，贴近具体实践\n赞！",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.33826e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解简明扼要，主题清晰。",
+      "sentiment_value": 2,
+      "confidence": 0.982262,
+      "positive_prob": 0.992018,
+      "negative_prob": 0.00798192
+    },
+    {
+      "comment_id": 0,
+      "content": "照本宣科，非常无聊",
+      "sentiment_value": 0,
+      "confidence": 0.998998,
+      "positive_prob": 0.000450852,
+      "negative_prob": 0.999549
+    },
+    {
+      "comment_id": 0,
+      "content": "课程组织内容，获益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.994775,
+      "positive_prob": 0.997649,
+      "negative_prob": 0.00235122
+    },
+    {
+      "comment_id": 0,
+      "content": "系统专业全面",
+      "sentiment_value": 2,
+      "confidence": 0.999314,
+      "positive_prob": 0.999691,
+      "negative_prob": 0.000308723
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，讲解到位",
+      "sentiment_value": 2,
+      "confidence": 0.999574,
+      "positive_prob": 0.999808,
+      "negative_prob": 0.000191681
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排的系统性不够。",
+      "sentiment_value": 0,
+      "confidence": 0.968609,
+      "positive_prob": 0.0141259,
+      "negative_prob": 0.985874
+    },
+    {
+      "comment_id": 0,
+      "content": "有些死板，照本宣科、蜻蜓点水的样子，不生动。",
+      "sentiment_value": 0,
+      "confidence": 0.996382,
+      "positive_prob": 0.00162792,
+      "negative_prob": 0.998372
+    },
+    {
+      "comment_id": 0,
+      "content": "受益很大的课程，谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.99985,
+      "positive_prob": 0.999933,
+      "negative_prob": 6.73119e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "能学到的知识很实用，因为平时工作，陆陆续续看完的。",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000119288
+    },
+    {
+      "comment_id": 0,
+      "content": "课程讲的特别好",
+      "sentiment_value": 2,
+      "confidence": 0.999731,
+      "positive_prob": 0.999879,
+      "negative_prob": 0.000121031
+    },
+    {
+      "comment_id": 0,
+      "content": "简单，高效，学习成本低",
+      "sentiment_value": 2,
+      "confidence": 0.999361,
+      "positive_prob": 0.999712,
+      "negative_prob": 0.000287762
+    },
+    {
+      "comment_id": 0,
+      "content": "老师上课的语速会不会有点快啊",
+      "sentiment_value": 2,
+      "confidence": 0.122277,
+      "positive_prob": 0.605024,
+      "negative_prob": 0.394976
+    },
+    {
+      "comment_id": 0,
+      "content": "对于法学与行政学的理解更进一步，不会将行政法学认为是行政和法学的简单相加。",
+      "sentiment_value": 0,
+      "confidence": 0.513888,
+      "positive_prob": 0.21875,
+      "negative_prob": 0.78125
+    },
+    {
+      "comment_id": 0,
+      "content": "好好学习 天天向上  认真学习本课程",
+      "sentiment_value": 2,
+      "confidence": 0.992763,
+      "positive_prob": 0.996743,
+      "negative_prob": 0.0032568
+    },
+    {
+      "comment_id": 0,
+      "content": "继续学习，提升自己的的行政法律知识。",
+      "sentiment_value": 2,
+      "confidence": 0.955969,
+      "positive_prob": 0.980186,
+      "negative_prob": 0.0198141
+    },
+    {
+      "comment_id": 0,
+      "content": "老师课上得很好",
+      "sentiment_value": 2,
+      "confidence": 0.999903,
+      "positive_prob": 0.999956,
+      "negative_prob": 4.37492e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "听了两章，还不错哦",
+      "sentiment_value": 2,
+      "confidence": 0.995239,
+      "positive_prob": 0.997858,
+      "negative_prob": 0.00214248
+    },
+    {
+      "comment_id": 0,
+      "content": "真的受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.998786,
+      "positive_prob": 0.999454,
+      "negative_prob": 0.000546197
+    },
+    {
+      "comment_id": 0,
+      "content": "专业讲座，",
+      "sentiment_value": 2,
+      "confidence": 0.992727,
+      "positive_prob": 0.996727,
+      "negative_prob": 0.00327264
+    },
+    {
+      "comment_id": 0,
+      "content": "对于主修汉语言文学专业的我来说，学习法律不过是个人的一个爱好罢了，抱着了解的心态走进老师的课堂。老师讲课深入浅出，再难的知识都在他的讲解想变得通俗易懂，可谓学识渊博。我本以为拥有理解能力和认识能力足以掌握这门课程。现在看来，理解与认识只是最最基础的条件，面对博大精深的法学学科，在打坚实专业基础的同时多阅读、多思考，才能够深入的去了解这一门学科。就行政法这一门课程而言，掌握的远远不够，自己通过这半年的学习只不过学了一点点的皮毛，甚至都不及皮毛，自觉还不能对所学内容进行系统把握，下学期还有行政诉讼法的课程，我将继续加深对“行政法”的理解与掌握。\n\n\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.998814,
+      "positive_prob": 0.999466,
+      "negative_prob": 0.00053385
+    },
+    {
+      "comment_id": 0,
+      "content": "PPT有时候会有些小差错",
+      "sentiment_value": 0,
+      "confidence": 0.946226,
+      "positive_prob": 0.0241982,
+      "negative_prob": 0.975802
+    },
+    {
+      "comment_id": 0,
+      "content": "学习学习再学习！学习是一件高兴快乐的事情。",
+      "sentiment_value": 2,
+      "confidence": 0.999768,
+      "positive_prob": 0.999896,
+      "negative_prob": 0.000104175
+    },
+    {
+      "comment_id": 0,
+      "content": "我在这里等你",
+      "sentiment_value": 2,
+      "confidence": 0.997735,
+      "positive_prob": 0.998981,
+      "negative_prob": 0.00101938
+    },
+    {
+      "comment_id": 0,
+      "content": "行政法入门了",
+      "sentiment_value": 2,
+      "confidence": 0.396459,
+      "positive_prob": 0.728407,
+      "negative_prob": 0.271594
+    },
+    {
+      "comment_id": 0,
+      "content": "老师条例清晰，内容翔实，题目完备。",
+      "sentiment_value": 2,
+      "confidence": 0.999669,
+      "positive_prob": 0.999851,
+      "negative_prob": 0.000149012
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师更像是在念ppt而不是那种讲课，而且念得太快了让人来不及消化，好多东西可以进行进一步解释，但是没展开讲。",
+      "sentiment_value": 0,
+      "confidence": 0.319433,
+      "positive_prob": 0.306255,
+      "negative_prob": 0.693745
+    },
+    {
+      "comment_id": 0,
+      "content": "很有意义 谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.33686e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课",
+      "sentiment_value": 2,
+      "confidence": 0.999871,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.81687e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉总是在念ppt，对内容并不理解",
+      "sentiment_value": 0,
+      "confidence": 0.986256,
+      "positive_prob": 0.00618472,
+      "negative_prob": 0.993815
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的实践经验肯定也很很丰富，我实际运用中很模糊的一些概念和地方，老师全给讲明白了",
+      "sentiment_value": 2,
+      "confidence": 0.934038,
+      "positive_prob": 0.970317,
+      "negative_prob": 0.0296831
+    },
+    {
+      "comment_id": 0,
+      "content": "持之以恒，不懈努力。\n听完本课程，发现课程内容更新极其滞后，强烈建议再推出本课程时，先行对相关内容进行更新，否则会对初学者造成严重误导。",
+      "sentiment_value": 0,
+      "confidence": 0.750134,
+      "positive_prob": 0.112439,
+      "negative_prob": 0.88756
+    },
+    {
+      "comment_id": 0,
+      "content": "内容太老了，很多都跟现行法律法规不一致了",
+      "sentiment_value": 0,
+      "confidence": 0.99993,
+      "positive_prob": 3.16535e-05,
+      "negative_prob": 0.999968
+    },
+    {
+      "comment_id": 0,
+      "content": "练习题的答案可以发布以下吗",
+      "sentiment_value": 0,
+      "confidence": 0.534707,
+      "positive_prob": 0.209382,
+      "negative_prob": 0.790618
+    },
+    {
+      "comment_id": 0,
+      "content": "进一步进修！",
+      "sentiment_value": 1,
+      "confidence": 0.872395,
+      "positive_prob": 0.49362,
+      "negative_prob": 0.50638
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999733,
+      "positive_prob": 0.99988,
+      "negative_prob": 0.000120236
+    },
+    {
+      "comment_id": 0,
+      "content": "很好完美。",
+      "sentiment_value": 2,
+      "confidence": 0.996725,
+      "positive_prob": 0.998526,
+      "negative_prob": 0.00147378
+    },
+    {
+      "comment_id": 0,
+      "content": "课件比讲义都详细，没有任何解释，只有念课件。",
+      "sentiment_value": 2,
+      "confidence": 0.987049,
+      "positive_prob": 0.994172,
+      "negative_prob": 0.00582779
+    },
+    {
+      "comment_id": 0,
+      "content": "课程精细讲课认真\n",
+      "sentiment_value": 2,
+      "confidence": 0.999514,
+      "positive_prob": 0.999781,
+      "negative_prob": 0.000218531
+    },
+    {
+      "comment_id": 0,
+      "content": "课程不错，多有收益",
+      "sentiment_value": 2,
+      "confidence": 0.997605,
+      "positive_prob": 0.998922,
+      "negative_prob": 0.00107785
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容很充实，收获很大",
+      "sentiment_value": 2,
+      "confidence": 0.999949,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.2851e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学以致用！",
+      "sentiment_value": 2,
+      "confidence": 0.981774,
+      "positive_prob": 0.991798,
+      "negative_prob": 0.00820185
+    },
+    {
+      "comment_id": 0,
+      "content": "6plko\n",
+      "sentiment_value": 2,
+      "confidence": 0.9009,
+      "positive_prob": 0.955405,
+      "negative_prob": 0.044595
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999893,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.81672e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很实用",
+      "sentiment_value": 2,
+      "confidence": 0.999726,
+      "positive_prob": 0.999877,
+      "negative_prob": 0.000123052
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好、很有逻辑",
+      "sentiment_value": 2,
+      "confidence": 0.999858,
+      "positive_prob": 0.999936,
+      "negative_prob": 6.40417e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好  收获很大很大",
+      "sentiment_value": 2,
+      "confidence": 0.998617,
+      "positive_prob": 0.999378,
+      "negative_prob": 0.000622263
+    },
+    {
+      "comment_id": 0,
+      "content": "行政法对于日常工作很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.989503,
+      "positive_prob": 0.995276,
+      "negative_prob": 0.00472363
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，可以听到名师的深刻讲解，对学习很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.58302e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "授课方式方便我随时随地学习，提高个人素质。",
+      "sentiment_value": 2,
+      "confidence": 0.9913,
+      "positive_prob": 0.996085,
+      "negative_prob": 0.00391517
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解细致，关键知识点深入浅出",
+      "sentiment_value": 2,
+      "confidence": 0.999727,
+      "positive_prob": 0.999877,
+      "negative_prob": 0.000122841
+    },
+    {
+      "comment_id": 0,
+      "content": "在正课教授时没有例子，专业术语多导致难以理解，就算是与生活十分接近的内容也要理解好久",
+      "sentiment_value": 0,
+      "confidence": 0.365039,
+      "positive_prob": 0.285733,
+      "negative_prob": 0.714267
+    },
+    {
+      "comment_id": 0,
+      "content": "深刻了解了行政法的相关知识及重要性",
+      "sentiment_value": 2,
+      "confidence": 0.978188,
+      "positive_prob": 0.990184,
+      "negative_prob": 0.00981562
+    },
+    {
+      "comment_id": 0,
+      "content": "有难度有深度\n",
+      "sentiment_value": 2,
+      "confidence": 0.984239,
+      "positive_prob": 0.992907,
+      "negative_prob": 0.00709258
+    },
+    {
+      "comment_id": 0,
+      "content": "good。",
+      "sentiment_value": 2,
+      "confidence": 0.99765,
+      "positive_prob": 0.998942,
+      "negative_prob": 0.00105754
+    },
+    {
+      "comment_id": 0,
+      "content": "啊啊啊啊啊啊啊啊",
+      "sentiment_value": 0,
+      "confidence": 0.0914872,
+      "positive_prob": 0.408831,
+      "negative_prob": 0.591169
+    },
+    {
+      "comment_id": 0,
+      "content": "能多举些现实生活的案例就更加好！",
+      "sentiment_value": 2,
+      "confidence": 0.986619,
+      "positive_prob": 0.993978,
+      "negative_prob": 0.00602162
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的语速太快了，但是总体还不错",
+      "sentiment_value": 2,
+      "confidence": 0.991618,
+      "positive_prob": 0.996228,
+      "negative_prob": 0.00377191
+    },
+    {
+      "comment_id": 0,
+      "content": "讲解内容详细，思路清晰\n",
+      "sentiment_value": 2,
+      "confidence": 0.999227,
+      "positive_prob": 0.999652,
+      "negative_prob": 0.000347639
+    },
+    {
+      "comment_id": 0,
+      "content": "超级超级好",
+      "sentiment_value": 2,
+      "confidence": 0.999711,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.000129988
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得就是在念课件",
+      "sentiment_value": 2,
+      "confidence": 0.994681,
+      "positive_prob": 0.997606,
+      "negative_prob": 0.00239361
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.99964,
+      "positive_prob": 0.999838,
+      "negative_prob": 0.000162229
+    },
+    {
+      "comment_id": 0,
+      "content": "课程设计逻辑十分严谨~",
+      "sentiment_value": 2,
+      "confidence": 0.988456,
+      "positive_prob": 0.994805,
+      "negative_prob": 0.00519468
+    },
+    {
+      "comment_id": 0,
+      "content": "课程针对性很好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999783,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.75017e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999805,
+      "positive_prob": 0.999912,
+      "negative_prob": 8.76999e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "一门很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999415,
+      "positive_prob": 0.999737,
+      "negative_prob": 0.000263379
+    },
+    {
+      "comment_id": 0,
+      "content": "好，非常非常好\n",
+      "sentiment_value": 2,
+      "confidence": 0.999937,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.84509e-05
+    }
+  ]
+}

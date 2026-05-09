@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.RkSchoolMapper">
+
+    <!-- 查询所有学校（按ID排序，代表排名） -->
+    <select id="findAll" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic ORDER BY id ASC
+    </select>
+
+    <!-- 根据ID查询学校 -->
+    <select id="findById" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic WHERE id = #{id}
+    </select>
+
+    <!-- 根据学校中文名查询 -->
+    <select id="findBySchoolCn" parameterType="java.lang.String" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic WHERE school_cn = #{schoolCn}
+    </select>
+
+    <!-- 根据学校类型查询 -->
+    <select id="findBySchoolType" parameterType="java.lang.String" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic WHERE school_type = #{schoolType} ORDER BY id ASC
+    </select>
+
+    <!-- 根据学校所在城市查询 -->
+    <select id="findBySchoolCity" parameterType="java.lang.String" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic WHERE school_city = #{schoolCity} ORDER BY id ASC
+    </select>
+
+    <!-- 根据关键词搜索学校 -->
+    <select id="findByKeyword" parameterType="java.lang.String" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic 
+        WHERE school_cn LIKE CONCAT('%', #{keyword}, '%') 
+           OR school_en LIKE CONCAT('%', #{keyword}, '%') 
+           OR school_tags LIKE CONCAT('%', #{keyword}, '%') 
+        ORDER BY id ASC
+    </select>
+
+    <!-- 分页查询学校 -->
+    <select id="findWithPagination" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic ORDER BY id ASC LIMIT #{offset}, #{size}
+    </select>
+
+    <!-- 获取学校总数 -->
+    <select id="countAll" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM school_basic
+    </select>
+
+    <!-- 根据条件获取学校数量 -->
+    <select id="countByCondition" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM school_basic WHERE 1=1
+        <if test="schoolType != null and schoolType != ''">
+            AND school_type = #{schoolType}
+        </if>
+        <if test="schoolCity != null and schoolCity != ''">
+            AND school_city = #{schoolCity}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            AND (school_cn LIKE CONCAT('%', #{keyword}, '%') 
+                 OR school_en LIKE CONCAT('%', #{keyword}, '%') 
+                 OR school_tags LIKE CONCAT('%', #{keyword}, '%'))
+        </if>
+    </select>
+
+    <!-- 根据条件分页查询学校 -->
+    <select id="findByCondition" resultType="com.mooc.entity.RkSchool">
+        SELECT * FROM school_basic WHERE 1=1
+        <if test="schoolType != null and schoolType != ''">
+            AND school_type = #{schoolType}
+        </if>
+        <if test="schoolCity != null and schoolCity != ''">
+            AND school_city = #{schoolCity}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            AND (school_cn LIKE CONCAT('%', #{keyword}, '%') 
+                 OR school_en LIKE CONCAT('%', #{keyword}, '%') 
+                 OR school_tags LIKE CONCAT('%', #{keyword}, '%'))
+        </if>
+        ORDER BY id ASC LIMIT #{offset}, #{size}
+    </select>
+
+</mapper>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.RkSubjectRankMapper">
+
+    <!-- 根据学校ID查询学科排名 -->
+    <select id="findBySchoolId" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkSubjectRank">
+        SELECT * FROM subject_ranks WHERE school_id = #{schoolId} ORDER BY subject_level ASC
+    </select>
+
+    <!-- 根据学校ID和学科名称查询学科排名 -->
+    <select id="findBySchoolIdAndSubjectName" resultType="com.mooc.entity.RkSubjectRank">
+        SELECT * FROM subject_ranks WHERE school_id = #{schoolId} AND subject_name = #{subjectName}
+    </select>
+
+    <!-- 根据学科名称查询所有学校的学科排名 -->
+    <select id="findBySubjectName" parameterType="java.lang.String" resultType="com.mooc.entity.RkSubjectRank">
+        SELECT * FROM subject_ranks WHERE subject_name = #{subjectName} ORDER BY subject_level ASC
+    </select>
+
+    <!-- 根据学科等级查询学科排名 -->
+    <select id="findBySubjectLevel" parameterType="java.lang.String" resultType="com.mooc.entity.RkSubjectRank">
+        SELECT * FROM subject_ranks WHERE subject_level = #{subjectLevel} ORDER BY school_id ASC
+    </select>
+
+    <!-- 查询所有学科排名数据 -->
+    <select id="findAll" resultType="com.mooc.entity.RkSubjectRank">
+        SELECT * FROM subject_ranks ORDER BY school_id ASC, subject_level ASC
+    </select>
+
+    <!-- 根据学校ID查询A+等级学科数量 -->
+    <select id="countAPlusSubjectsBySchoolId" parameterType="java.lang.Integer" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM subject_ranks WHERE school_id = #{schoolId} AND subject_level = 'A+'
+    </select>
+
+    <!-- 获取所有学科名称 -->
+    <select id="findAllSubjectNames" resultType="java.lang.String">
+        SELECT DISTINCT subject_name FROM subject_ranks ORDER BY subject_name
+    </select>
+
+    <!-- 获取所有学科等级 -->
+    <select id="findAllSubjectLevels" resultType="java.lang.String">
+        SELECT DISTINCT subject_level FROM subject_ranks ORDER BY subject_level
+    </select>
+
+</mapper>

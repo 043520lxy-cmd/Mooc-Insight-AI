@@ -1,0 +1,420 @@
+{
+  "course_id": 20008,
+  "total_comments": 51,
+  "sentiment_distribution": {
+    "positive": 48,
+    "neutral": 0,
+    "negative": 3
+  },
+  "avg_sentiment_score": 0.9404604425490198,
+  "detailed_results": [
+    {
+      "comment_id": 0,
+      "content": "教学良好，赞",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.62862e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的细腻认真",
+      "sentiment_value": 2,
+      "confidence": 0.999729,
+      "positive_prob": 0.999878,
+      "negative_prob": 0.000121952
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的喜欢！",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.56398e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容比较充实",
+      "sentiment_value": 2,
+      "confidence": 0.98329,
+      "positive_prob": 0.99248,
+      "negative_prob": 0.00751957
+    },
+    {
+      "comment_id": 0,
+      "content": "发动机的内容太偏后了。。",
+      "sentiment_value": 0,
+      "confidence": 0.997588,
+      "positive_prob": 0.00108527,
+      "negative_prob": 0.998915
+    },
+    {
+      "comment_id": 0,
+      "content": "全面详细，完美",
+      "sentiment_value": 2,
+      "confidence": 0.99979,
+      "positive_prob": 0.999906,
+      "negative_prob": 9.4377e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999228,
+      "positive_prob": 0.999653,
+      "negative_prob": 0.000347171
+    },
+    {
+      "comment_id": 0,
+      "content": "有点难！！",
+      "sentiment_value": 0,
+      "confidence": 0.919155,
+      "positive_prob": 0.0363803,
+      "negative_prob": 0.96362
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，讲得也挺详细的，非常适合自学的同学\n",
+      "sentiment_value": 2,
+      "confidence": 0.999888,
+      "positive_prob": 0.99995,
+      "negative_prob": 5.01536e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习很有效率",
+      "sentiment_value": 2,
+      "confidence": 0.99978,
+      "positive_prob": 0.999901,
+      "negative_prob": 9.91777e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的好啊",
+      "sentiment_value": 2,
+      "confidence": 0.999827,
+      "positive_prob": 0.999922,
+      "negative_prob": 7.76926e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习了专业课程，网上课程也是督促学生学习的一种方法。",
+      "sentiment_value": 2,
+      "confidence": 0.986566,
+      "positive_prob": 0.993955,
+      "negative_prob": 0.00604512
+    },
+    {
+      "comment_id": 0,
+      "content": "特比好，学到了许多",
+      "sentiment_value": 2,
+      "confidence": 0.881418,
+      "positive_prob": 0.946638,
+      "negative_prob": 0.0533618
+    },
+    {
+      "comment_id": 0,
+      "content": "讲得很好，深入浅出，通俗易懂",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999816,
+      "negative_prob": 0.000184476
+    },
+    {
+      "comment_id": 0,
+      "content": "授课方式灵活便捷",
+      "sentiment_value": 2,
+      "confidence": 0.999783,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.78087e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很详细，功能也很好",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.32256e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲解很仔细，慕课可以用来提前预习，能课后复习，还有练习题来巩固，感觉很棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.11478e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "hao!!!!!!!",
+      "sentiment_value": 2,
+      "confidence": 0.998624,
+      "positive_prob": 0.999381,
+      "negative_prob": 0.000619054
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，老师讲课精彩。",
+      "sentiment_value": 2,
+      "confidence": 0.999949,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.28944e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好哈哈哈哈好",
+      "sentiment_value": 2,
+      "confidence": 0.999208,
+      "positive_prob": 0.999644,
+      "negative_prob": 0.000356328
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999872,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.74118e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999576,
+      "positive_prob": 0.999809,
+      "negative_prob": 0.000190594
+    },
+    {
+      "comment_id": 0,
+      "content": "还可以吧~",
+      "sentiment_value": 2,
+      "confidence": 0.863051,
+      "positive_prob": 0.938373,
+      "negative_prob": 0.0616272
+    },
+    {
+      "comment_id": 0,
+      "content": "这种学习方式很有效",
+      "sentiment_value": 2,
+      "confidence": 0.996708,
+      "positive_prob": 0.998518,
+      "negative_prob": 0.00148159
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲解得非常详细，课后练习题紧跟书本，可以当作复习，其中讨论区自由发挥，在交流中加深了学习效果，很不错。",
+      "sentiment_value": 2,
+      "confidence": 0.999973,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.2178e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容组织很好",
+      "sentiment_value": 2,
+      "confidence": 0.999646,
+      "positive_prob": 0.99984,
+      "negative_prob": 0.000159516
+    },
+    {
+      "comment_id": 0,
+      "content": "对我这种没有基础的同学想要听懂这门课比较困难",
+      "sentiment_value": 0,
+      "confidence": 0.515301,
+      "positive_prob": 0.218115,
+      "negative_prob": 0.781885
+    },
+    {
+      "comment_id": 0,
+      "content": "课程设置很好，老师讲的不错",
+      "sentiment_value": 2,
+      "confidence": 0.999917,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.72667e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "kgyi   给以UIGigi各个 \n",
+      "sentiment_value": 2,
+      "confidence": 0.915123,
+      "positive_prob": 0.961805,
+      "negative_prob": 0.0381947
+    },
+    {
+      "comment_id": 0,
+      "content": "认识了燃烧的基本原理，理解了燃烧室工作的特点和方式，为以后工作打下了坚实的基础。",
+      "sentiment_value": 2,
+      "confidence": 0.992093,
+      "positive_prob": 0.996442,
+      "negative_prob": 0.00355834
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们的讲解细致易懂，希望课后的习题形式再丰富一点，在加入一些复习的环节",
+      "sentiment_value": 2,
+      "confidence": 0.996557,
+      "positive_prob": 0.99845,
+      "negative_prob": 0.00154953
+    },
+    {
+      "comment_id": 0,
+      "content": "可以更新了。",
+      "sentiment_value": 2,
+      "confidence": 0.77631,
+      "positive_prob": 0.899339,
+      "negative_prob": 0.100661
+    },
+    {
+      "comment_id": 0,
+      "content": "超棒超棒超棒",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.36016e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "方式新颖，收获颇丰",
+      "sentiment_value": 2,
+      "confidence": 0.999602,
+      "positive_prob": 0.999821,
+      "negative_prob": 0.000179127
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常好，老师讲的很清楚",
+      "sentiment_value": 2,
+      "confidence": 0.999918,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.69129e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "慕课与实体课结合，方式新颖，使我获益匪浅，燃烧学的知识体系在老师的讲解下变得非常清晰，超棒",
+      "sentiment_value": 2,
+      "confidence": 0.99996,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.81692e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很不错，巩固了自己对课程的理解，便于预习复习",
+      "sentiment_value": 2,
+      "confidence": 0.999835,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.40619e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，学到了很多知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999416,
+      "positive_prob": 0.999737,
+      "negative_prob": 0.000262849
+    },
+    {
+      "comment_id": 0,
+      "content": "内容详实，课程安排合理",
+      "sentiment_value": 2,
+      "confidence": 0.994664,
+      "positive_prob": 0.997599,
+      "negative_prob": 0.00240101
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好，加油",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.61806e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好和和好好",
+      "sentiment_value": 2,
+      "confidence": 0.999871,
+      "positive_prob": 0.999942,
+      "negative_prob": 5.81903e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅，好课程，点赞\n",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.16431e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好，通俗易懂",
+      "sentiment_value": 2,
+      "confidence": 0.999755,
+      "positive_prob": 0.99989,
+      "negative_prob": 0.000110196
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好很清晰，我学到很多知识。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.77572e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "都是我想学的",
+      "sentiment_value": 2,
+      "confidence": 0.973732,
+      "positive_prob": 0.98818,
+      "negative_prob": 0.0118205
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错 收获颇丰\n",
+      "sentiment_value": 2,
+      "confidence": 0.999642,
+      "positive_prob": 0.999839,
+      "negative_prob": 0.000160822
+    },
+    {
+      "comment_id": 0,
+      "content": "太好了这课程。涨知识。",
+      "sentiment_value": 2,
+      "confidence": 0.999638,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000163053
+    },
+    {
+      "comment_id": 0,
+      "content": "好，很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999738,
+      "positive_prob": 0.999882,
+      "negative_prob": 0.000118102
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的一门课，感谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.76681e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "非常满意非常好",
+      "sentiment_value": 2,
+      "confidence": 0.99992,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.58712e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很好，范老师的课",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.90648e-06
+    }
+  ]
+}

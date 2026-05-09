@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.TeacherMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="TeacherResultMap" type="com.mooc.entity.Teacher">
+        <id property="teacherId" column="teacher_id"/>
+        <result property="teacherName" column="teacher_name"/>
+        <result property="teacherUrl" column="teacher_url"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 查询所有教师 -->
+    <select id="findAll" resultMap="TeacherResultMap">
+        SELECT * FROM teacher
+    </select>
+
+    <!-- 根据ID查询教师 -->
+    <select id="findById" resultMap="TeacherResultMap">
+        SELECT * FROM teacher WHERE teacher_id = #{teacherId}
+    </select>
+
+    <!-- 根据教师名称查询 -->
+    <select id="findByTeacherName" resultMap="TeacherResultMap">
+        SELECT * FROM teacher WHERE teacher_name = #{teacherName}
+    </select>
+
+    <!-- 根据教师名称查询第一个 -->
+    <select id="findFirstByTeacherName" resultMap="TeacherResultMap">
+        SELECT * FROM teacher WHERE teacher_name = #{teacherName} LIMIT 1
+    </select>
+
+    <!-- 插入教师 -->
+    <insert id="insert" parameterType="com.mooc.entity.Teacher">
+        INSERT INTO teacher (teacher_id, teacher_name, teacher_url, create_time, update_time)
+        VALUES (#{teacherId}, #{teacherName}, #{teacherUrl}, #{createTime}, #{updateTime})
+    </insert>
+
+    <!-- 更新教师 -->
+    <update id="update" parameterType="com.mooc.entity.Teacher">
+        UPDATE teacher SET
+            teacher_name = #{teacherName},
+            teacher_url = #{teacherUrl},
+            update_time = #{updateTime}
+        WHERE teacher_id = #{teacherId}
+    </update>
+
+    <!-- 删除教师 -->
+    <delete id="deleteById">
+        DELETE FROM teacher WHERE teacher_id = #{teacherId}
+    </delete>
+
+</mapper>

@@ -1,0 +1,37 @@
+# 根目录无关文件
+backup/
+docement/
+院校AI查询助手*.json
+静态图片备份.zip
+
+# 前端 MoocFrontend（只过滤依赖和打包文件）
+MoocFrontend/node_modules/
+MoocFrontend/dist/
+MoocFrontend/.npm-cache/
+MoocFrontend/.env
+MoocFrontend/.env.*
+MoocFrontend/npm-debug.log*
+
+# 后端 MoocBackend
+# Java 相关过滤
+MoocBackend/target/
+MoocBackend/.idea/
+MoocBackend/*.iml
+MoocBackend/*.log
+MoocBackend/*.tmp
+
+# Python 相关过滤（只过滤虚拟环境和缓存，保留所有业务代码）
+MoocBackend/venv/
+MoocBackend/python/__pycache__/
+MoocBackend/python/*/__pycache__/
+MoocBackend/python/data/
+MoocBackend/python/new_data/
+MoocBackend/python/wordcloud_images/
+
+# 通用 IDE/系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

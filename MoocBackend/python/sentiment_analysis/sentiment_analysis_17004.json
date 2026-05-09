@@ -1,0 +1,4596 @@
+{
+  "course_id": 17004,
+  "total_comments": 573,
+  "sentiment_distribution": {
+    "positive": 510,
+    "neutral": 6,
+    "negative": 57
+  },
+  "avg_sentiment_score": 0.8892110458654454,
+  "detailed_results": [
+    {
+      "comment_id": 0,
+      "content": "每次课5分钟不到，时间是不是有点太少了？     这么多高校，可否找一两所英语专业强的高校把外教或本校优秀教师的课堂讲授录视频发上去，这样一次课有两个小时样子了。。",
+      "sentiment_value": 0,
+      "confidence": 0.101624,
+      "positive_prob": 0.404269,
+      "negative_prob": 0.595731
+    },
+    {
+      "comment_id": 0,
+      "content": "内容确实很好，但是放着视频为什么会突然有杂音",
+      "sentiment_value": 2,
+      "confidence": 0.196106,
+      "positive_prob": 0.638248,
+      "negative_prob": 0.361752
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉很不错，收获颇丰",
+      "sentiment_value": 2,
+      "confidence": 0.999698,
+      "positive_prob": 0.999864,
+      "negative_prob": 0.000135705
+    },
+    {
+      "comment_id": 0,
+      "content": "大学英语（口语）这门课程老师认真负责，内容翔实（讲得全面从发音到常见话题、从建议结构到文化层面的小知识）。比较有特色的是老师讨论（给了同学们聊天的范本），免费的课也能这么棒不敢相信。非要说缺点就是觉得1没有新的系列课程了吧。2同学评价的机制如果能更全面就好了。",
+      "sentiment_value": 2,
+      "confidence": 0.999392,
+      "positive_prob": 0.999726,
+      "negative_prob": 0.000273751
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音很标准，太厉害了",
+      "sentiment_value": 2,
+      "confidence": 0.999276,
+      "positive_prob": 0.999674,
+      "negative_prob": 0.000325693
+    },
+    {
+      "comment_id": 0,
+      "content": "希望互动更多",
+      "sentiment_value": 2,
+      "confidence": 0.986015,
+      "positive_prob": 0.993707,
+      "negative_prob": 0.00629327
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉一般般",
+      "sentiment_value": 0,
+      "confidence": 0.940193,
+      "positive_prob": 0.0269131,
+      "negative_prob": 0.973087
+    },
+    {
+      "comment_id": 0,
+      "content": "\n老师讲的很好，内容丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.39222e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉全程英语教学能够更快的把人带入英语的环境，很好。",
+      "sentiment_value": 2,
+      "confidence": 0.999638,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000162971
+    },
+    {
+      "comment_id": 0,
+      "content": "好哈哈哈哈哈哈哈 ",
+      "sentiment_value": 2,
+      "confidence": 0.998135,
+      "positive_prob": 0.999161,
+      "negative_prob": 0.000839268
+    },
+    {
+      "comment_id": 0,
+      "content": "发音地道，语速适中，词汇量适合高中和大学生，挺好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.99989,
+      "positive_prob": 0.99995,
+      "negative_prob": 4.97519e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "自己基础太差听起来意义不大听不懂",
+      "sentiment_value": 0,
+      "confidence": 0.999636,
+      "positive_prob": 0.000163905,
+      "negative_prob": 0.999836
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好 有收获 老师发音准确\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.24624e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师用全英式教学，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40951e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音很棒，英文字幕挺好的，语速刚刚好",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.54174e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "我认为是很棒的，感谢老师推荐的原味口语，让我发现了我至今最喜欢的美剧，Good Luck,Charlie，！！！",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.89348e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "口语很地道",
+      "sentiment_value": 2,
+      "confidence": 0.999451,
+      "positive_prob": 0.999753,
+      "negative_prob": 0.000247257
+    },
+    {
+      "comment_id": 0,
+      "content": "非常非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999794,
+      "positive_prob": 0.999907,
+      "negative_prob": 9.28829e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "期待开课啊！！！去年大概这个时候，几乎是听不懂（没学完），今天回来再看看开课了没。很想看看自己进步了，所以又看了一节课（moive，第五次开课），发现大部分能听得懂！！！开心~期待着暑假的到来！",
+      "sentiment_value": 2,
+      "confidence": 0.998051,
+      "positive_prob": 0.999123,
+      "negative_prob": 0.000876787
+    },
+    {
+      "comment_id": 0,
+      "content": "Terrific ! The tutor looks very handsome and full of passion!",
+      "sentiment_value": 2,
+      "confidence": 0.998532,
+      "positive_prob": 0.99934,
+      "negative_prob": 0.000660439
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20568e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常实用，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999879,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.44223e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这门课不错..",
+      "sentiment_value": 2,
+      "confidence": 0.971408,
+      "positive_prob": 0.987134,
+      "negative_prob": 0.0128662
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的   老师的讲解和视频的制作都很好  如果有文档或者字幕就更好了",
+      "sentiment_value": 2,
+      "confidence": 0.999756,
+      "positive_prob": 0.99989,
+      "negative_prob": 0.000109874
+    },
+    {
+      "comment_id": 0,
+      "content": "口语课很实用，推荐的影视也很合口味",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.25347e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "学习到了很多  Good",
+      "sentiment_value": 2,
+      "confidence": 0.999423,
+      "positive_prob": 0.99974,
+      "negative_prob": 0.000259645
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒的课程，非常适合我空余时间自学，感觉自己又回到了大学时代，可惜我们那时候没有这么棒的教学资源和学习资源，时间不待人，上班族更要抓紧分分秒秒努力学习充电，珍惜每一次的学习机会。",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.21132e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师很用心，方法适用！",
+      "sentiment_value": 2,
+      "confidence": 0.999888,
+      "positive_prob": 0.99995,
+      "negative_prob": 5.02468e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很用心，大力点赞，geilivible",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.78359e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很棒\n",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.36167e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "今天刚开始上课，老师讲的挺好。虽然已经开课三周了才上课，还是希望自己坚持下去，学有所获。",
+      "sentiment_value": 2,
+      "confidence": 0.997619,
+      "positive_prob": 0.998928,
+      "negative_prob": 0.00107162
+    },
+    {
+      "comment_id": 0,
+      "content": "老师美语很标准 咬舌连读都很自然，听着很舒服 很喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999955,
+      "positive_prob": 0.99998,
+      "negative_prob": 2.04537e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师们的发音都很棒。彭老师标准美式发音，给的视频教材都是英式发音，也是很妙了。",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.09207e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "学习方便，挤时间就可以学，内容对我也很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999815,
+      "negative_prob": 0.000184609
+    },
+    {
+      "comment_id": 0,
+      "content": "形式新颖活泼。",
+      "sentiment_value": 2,
+      "confidence": 0.976388,
+      "positive_prob": 0.989375,
+      "negative_prob": 0.0106254
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢这个老师\n",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.14478e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学习收获不少",
+      "sentiment_value": 2,
+      "confidence": 0.983479,
+      "positive_prob": 0.992565,
+      "negative_prob": 0.00743458
+    },
+    {
+      "comment_id": 0,
+      "content": "全程英文，我这个英语菜鸟要好好学习才能跟上，一边听老师讲一边用手机查单词",
+      "sentiment_value": 2,
+      "confidence": 0.992534,
+      "positive_prob": 0.99664,
+      "negative_prob": 0.00335968
+    },
+    {
+      "comment_id": 0,
+      "content": "very good, i have learnt a lot here",
+      "sentiment_value": 2,
+      "confidence": 0.996606,
+      "positive_prob": 0.998473,
+      "negative_prob": 0.0015271
+    },
+    {
+      "comment_id": 0,
+      "content": "还可以吧，内容可以再精简点，让学员可以充分的去消化学习内容！",
+      "sentiment_value": 2,
+      "confidence": 0.877116,
+      "positive_prob": 0.944702,
+      "negative_prob": 0.0552978
+    },
+    {
+      "comment_id": 0,
+      "content": "非常棒，为什么到研究生才知道这个网站",
+      "sentiment_value": 2,
+      "confidence": 0.99898,
+      "positive_prob": 0.999541,
+      "negative_prob": 0.000458959
+    },
+    {
+      "comment_id": 0,
+      "content": "提高英语口语表达能力，广交天下贤人志士。",
+      "sentiment_value": 2,
+      "confidence": 0.539426,
+      "positive_prob": 0.792742,
+      "negative_prob": 0.207258
+    },
+    {
+      "comment_id": 0,
+      "content": "内容充沛，具有启发性",
+      "sentiment_value": 2,
+      "confidence": 0.998821,
+      "positive_prob": 0.999469,
+      "negative_prob": 0.000530537
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音很好，教学材料也很有用",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.98431e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "这是个非常不错的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999426,
+      "positive_prob": 0.999742,
+      "negative_prob": 0.000258449
+    },
+    {
+      "comment_id": 0,
+      "content": "刚开始的时候，跟视频，做小练习，会有点慢，需要慢慢的进入状态。",
+      "sentiment_value": 2,
+      "confidence": 0.72855,
+      "positive_prob": 0.877848,
+      "negative_prob": 0.122152
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，老师讲的很用心",
+      "sentiment_value": 2,
+      "confidence": 0.99996,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.80292e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "As a graduator from senior high,I find it very benefit but a little difficult for me.",
+      "sentiment_value": 2,
+      "confidence": 0.880259,
+      "positive_prob": 0.946117,
+      "negative_prob": 0.0538833
+    },
+    {
+      "comment_id": 0,
+      "content": "超赞的课程，全部看完了，现在打算重新学习一遍，记笔记及抄写相关主题词汇，以及句子等，希望平台的老师不要关闭该课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999842,
+      "positive_prob": 0.999929,
+      "negative_prob": 7.09959e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "I think it is vey useful.",
+      "sentiment_value": 2,
+      "confidence": 0.737936,
+      "positive_prob": 0.882071,
+      "negative_prob": 0.117929
+    },
+    {
+      "comment_id": 0,
+      "content": "很好！很喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.28501e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "学了这个课程，我是不是就能和老美神侃了？",
+      "sentiment_value": 2,
+      "confidence": 0.636385,
+      "positive_prob": 0.836373,
+      "negative_prob": 0.163627
+    },
+    {
+      "comment_id": 0,
+      "content": "全程英语教学，非常有提高",
+      "sentiment_value": 2,
+      "confidence": 0.999428,
+      "positive_prob": 0.999743,
+      "negative_prob": 0.000257311
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒棒啊啊啊啊啊",
+      "sentiment_value": 2,
+      "confidence": 0.999457,
+      "positive_prob": 0.999756,
+      "negative_prob": 0.000244264
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999953,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.11084e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "觉得还不错，",
+      "sentiment_value": 2,
+      "confidence": 0.982367,
+      "positive_prob": 0.992065,
+      "negative_prob": 0.0079347
+    },
+    {
+      "comment_id": 0,
+      "content": "教学方式不错，在学习描述生活场景的同时，来纠正自己的发音",
+      "sentiment_value": 2,
+      "confidence": 0.999898,
+      "positive_prob": 0.999954,
+      "negative_prob": 4.58369e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "如果老师可以不看提词器，看镜头，感觉会更好点",
+      "sentiment_value": 2,
+      "confidence": 0.43887,
+      "positive_prob": 0.747491,
+      "negative_prob": 0.252509
+    },
+    {
+      "comment_id": 0,
+      "content": "刚开始有字幕，后面没了，英语差，有点吃力，希望老师可以加上去",
+      "sentiment_value": 2,
+      "confidence": 0.327054,
+      "positive_prob": 0.697174,
+      "negative_prob": 0.302826
+    },
+    {
+      "comment_id": 0,
+      "content": "The teacher is humourous and handsome. The course is easy to understand.",
+      "sentiment_value": 2,
+      "confidence": 0.808803,
+      "positive_prob": 0.913961,
+      "negative_prob": 0.0860385
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的课程形式多种多样，也激发我的口语学习欲望",
+      "sentiment_value": 2,
+      "confidence": 0.998945,
+      "positive_prob": 0.999525,
+      "negative_prob": 0.000474765
+    },
+    {
+      "comment_id": 0,
+      "content": "It is useful for me.",
+      "sentiment_value": 2,
+      "confidence": 0.891776,
+      "positive_prob": 0.951299,
+      "negative_prob": 0.0487009
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音好听，素材和版块都很丰富，学起来就比较有意思。",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.17833e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "     有一点不太理解",
+      "sentiment_value": 0,
+      "confidence": 0.985696,
+      "positive_prob": 0.00643681,
+      "negative_prob": 0.993563
+    },
+    {
+      "comment_id": 0,
+      "content": " 老师很友好，很有感染力，给力",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40083e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音非常标准，课程有一定的难度。墙裂推荐。",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.93457e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音真好听。讲的内容也很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.26554e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音很纯正，讲课生动流畅，我喜欢。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.59771e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "好好回炉锻造",
+      "sentiment_value": 2,
+      "confidence": 0.948163,
+      "positive_prob": 0.976673,
+      "negative_prob": 0.0233268
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音很标准，让人听起来很舒服。",
+      "sentiment_value": 2,
+      "confidence": 0.999924,
+      "positive_prob": 0.999966,
+      "negative_prob": 3.43163e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "提高英语口语能力， 梳理了英语学习的思路， 收益匪浅，谢谢！",
+      "sentiment_value": 2,
+      "confidence": 0.999404,
+      "positive_prob": 0.999732,
+      "negative_prob": 0.000267992
+    },
+    {
+      "comment_id": 0,
+      "content": "希望能更加活泼一点。",
+      "sentiment_value": 2,
+      "confidence": 0.121874,
+      "positive_prob": 0.604843,
+      "negative_prob": 0.395157
+    },
+    {
+      "comment_id": 0,
+      "content": "首先彭老师的口语发音字正腔圆很适合听着学习，其次教学内容有趣生动，讨论也很有意思，受益匪浅，一直在追",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.82468e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，我喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.6683e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这是英式发音还是美式发音",
+      "sentiment_value": 2,
+      "confidence": 0.985471,
+      "positive_prob": 0.993462,
+      "negative_prob": 0.0065381
+    },
+    {
+      "comment_id": 0,
+      "content": "课程设置的很好，在生活中很适用。",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000102958
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很不错。如果老师能把讲课的课件也共享到文档可以下载就好了，因为很多单词和句子需要反复学习。谢谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999909,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.11309e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好 ",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52235e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，操作方便",
+      "sentiment_value": 2,
+      "confidence": 0.999957,
+      "positive_prob": 0.999981,
+      "negative_prob": 1.93836e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程多样，支持回看，棒棒的",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.40716e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容很合适",
+      "sentiment_value": 2,
+      "confidence": 0.999927,
+      "positive_prob": 0.999967,
+      "negative_prob": 3.28594e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "像这种发音课有时光听别人发音是学不来的，还要有具体的发音动作指导，不过作业倒是有效地督促学生去练习，但是他练得对么，这样的结果可能很糟，所以我希望的，老师不是一味地讲，像广播，作业能够得到更有效的反馈",
+      "sentiment_value": 0,
+      "confidence": 0.173427,
+      "positive_prob": 0.371958,
+      "negative_prob": 0.628042
+    },
+    {
+      "comment_id": 0,
+      "content": "还不错。。",
+      "sentiment_value": 2,
+      "confidence": 0.953542,
+      "positive_prob": 0.979094,
+      "negative_prob": 0.0209061
+    },
+    {
+      "comment_id": 0,
+      "content": "like so much",
+      "sentiment_value": 2,
+      "confidence": 0.984071,
+      "positive_prob": 0.992832,
+      "negative_prob": 0.00716781
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得老师讲课非常认真负责，发音也超级棒，在课堂中即使没有字幕我也能听得懂跟得上学到很多东西，尤其是课下讨论区的谈论，都是大神云集的地方，在这里我感觉在不断的进步！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.87607e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "比较系统的口语课",
+      "sentiment_value": 2,
+      "confidence": 0.52709,
+      "positive_prob": 0.787191,
+      "negative_prob": 0.212809
+    },
+    {
+      "comment_id": 0,
+      "content": "excellent\n",
+      "sentiment_value": 2,
+      "confidence": 0.999032,
+      "positive_prob": 0.999565,
+      "negative_prob": 0.000435451
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音清晰流畅，动听而美好，内容详实而接地气。感谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.75029e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语很标准",
+      "sentiment_value": 2,
+      "confidence": 0.999623,
+      "positive_prob": 0.99983,
+      "negative_prob": 0.000169497
+    },
+    {
+      "comment_id": 0,
+      "content": "课程暂时不错，看看以后学习情况，补足5颗星",
+      "sentiment_value": 2,
+      "confidence": 0.997359,
+      "positive_prob": 0.998811,
+      "negative_prob": 0.00118855
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语发音清晰准确，口语句子流利标准，适合有一定口语基础的学生",
+      "sentiment_value": 2,
+      "confidence": 0.999973,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.20364e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "first class so far so good ,thank you ",
+      "sentiment_value": 2,
+      "confidence": 0.990628,
+      "positive_prob": 0.995783,
+      "negative_prob": 0.00421719
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，收益良多。",
+      "sentiment_value": 2,
+      "confidence": 0.998336,
+      "positive_prob": 0.999251,
+      "negative_prob": 0.000748761
+    },
+    {
+      "comment_id": 0,
+      "content": "老师很专业啊！棒棒的",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.65929e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程学习很有收获！老师语音很棒，教学设计很有匠心，教学内容丰富，课件制作精良；讨论题设计很赞，契合主题，言之有物。感觉比实际课堂信息量大很多。作业完成和互评投入时间比较多。",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.4942e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "i have learned much about the spoken english since l joined this course .and now when i dont see the sub-title ,i could understand what the teachers of this course say .",
+      "sentiment_value": 2,
+      "confidence": 0.913351,
+      "positive_prob": 0.961008,
+      "negative_prob": 0.0389921
+    },
+    {
+      "comment_id": 0,
+      "content": "认真学习，定有收获",
+      "sentiment_value": 2,
+      "confidence": 0.999167,
+      "positive_prob": 0.999625,
+      "negative_prob": 0.000375006
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得这门课程很实用。",
+      "sentiment_value": 2,
+      "confidence": 0.992673,
+      "positive_prob": 0.996703,
+      "negative_prob": 0.00329706
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 1.00402e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "英语口语你值得拥有\n",
+      "sentiment_value": 2,
+      "confidence": 0.999319,
+      "positive_prob": 0.999694,
+      "negative_prob": 0.000306293
+    },
+    {
+      "comment_id": 0,
+      "content": "受益匪浅，非常感谢有这样的平台",
+      "sentiment_value": 2,
+      "confidence": 0.999761,
+      "positive_prob": 0.999892,
+      "negative_prob": 0.000107496
+    },
+    {
+      "comment_id": 0,
+      "content": "A nice course of english study.",
+      "sentiment_value": 2,
+      "confidence": 0.834183,
+      "positive_prob": 0.925382,
+      "negative_prob": 0.0746178
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好！，，",
+      "sentiment_value": 2,
+      "confidence": 0.999321,
+      "positive_prob": 0.999694,
+      "negative_prob": 0.00030577
+    },
+    {
+      "comment_id": 0,
+      "content": "这个课程的亮点在于课后讨论，我可以主动的用英文回复。\n我面对这个课程有三个难点，一是老师的语速快，二是只有英文字幕，三是每周作业完成会吃力。不过正因为这三点，这个课程才锻炼人。总体来说是很好的课程，它让我的英语水平得到了提升。",
+      "sentiment_value": 2,
+      "confidence": 0.99968,
+      "positive_prob": 0.999856,
+      "negative_prob": 0.000144115
+    },
+    {
+      "comment_id": 0,
+      "content": "the course is very good",
+      "sentiment_value": 2,
+      "confidence": 0.893929,
+      "positive_prob": 0.952268,
+      "negative_prob": 0.0477321
+    },
+    {
+      "comment_id": 0,
+      "content": "以学生为中心，以交际为重点，符合我们的需求",
+      "sentiment_value": 2,
+      "confidence": 0.979225,
+      "positive_prob": 0.990651,
+      "negative_prob": 0.00934874
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉有些差距了，继续学习！",
+      "sentiment_value": 0,
+      "confidence": 0.996371,
+      "positive_prob": 0.00163324,
+      "negative_prob": 0.998367
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉挺好的，学习到很多实用的东西",
+      "sentiment_value": 2,
+      "confidence": 0.999621,
+      "positive_prob": 0.999829,
+      "negative_prob": 0.000170662
+    },
+    {
+      "comment_id": 0,
+      "content": "话题词汇的拓展，模式化表达的学习，proverbs and idoms 的介绍。\n但是一周两单元的量可是不小，我之前有两周没看，现在追起来是相当费劲。。。\n另外提个小建议，言语幽默没关系，但是网上发布的资源需要多少注意点措辞。\n",
+      "sentiment_value": 0,
+      "confidence": 0.214645,
+      "positive_prob": 0.35341,
+      "negative_prob": 0.64659
+    },
+    {
+      "comment_id": 0,
+      "content": "视频感觉有些年头了",
+      "sentiment_value": 0,
+      "confidence": 0.791188,
+      "positive_prob": 0.0939652,
+      "negative_prob": 0.906035
+    },
+    {
+      "comment_id": 0,
+      "content": "Very  good.",
+      "sentiment_value": 2,
+      "confidence": 0.996746,
+      "positive_prob": 0.998536,
+      "negative_prob": 0.0014645
+    },
+    {
+      "comment_id": 0,
+      "content": "给我们这些参加工作以后还想继续充实自己提升自己的人一个很好的途径和平台，平台为我们提供了很好的课程优秀的老师，学习到了非常多的知识。",
+      "sentiment_value": 2,
+      "confidence": 0.997498,
+      "positive_prob": 0.998874,
+      "negative_prob": 0.00112596
+    },
+    {
+      "comment_id": 0,
+      "content": "课件有难度，的用心去学习，当然还得需要时间",
+      "sentiment_value": 2,
+      "confidence": 0.997123,
+      "positive_prob": 0.998705,
+      "negative_prob": 0.0012947
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢 不错的课程  既练习了听力  也练习了发音 还可以学到很多 正宗的英语表达。非常棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.55755e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很好，推荐！",
+      "sentiment_value": 2,
+      "confidence": 0.999959,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.83306e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错？！",
+      "sentiment_value": 2,
+      "confidence": 0.991577,
+      "positive_prob": 0.99621,
+      "negative_prob": 0.00379029
+    },
+    {
+      "comment_id": 0,
+      "content": "老师授课很生动，每一期都有讨论，收获很多！强烈推荐！谢谢老师们！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.7646e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "挺喜欢老师的讲课模式和发音nice",
+      "sentiment_value": 2,
+      "confidence": 0.999946,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.40905e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很受启迪的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.995804,
+      "positive_prob": 0.998112,
+      "negative_prob": 0.00188818
+    },
+    {
+      "comment_id": 0,
+      "content": "This is  a place where I gain knowledge and ideas and detailed discussion about a specific topic and original expressions. I love this place and I love the professors.",
+      "sentiment_value": 2,
+      "confidence": 0.909766,
+      "positive_prob": 0.959395,
+      "negative_prob": 0.0406053
+    },
+    {
+      "comment_id": 0,
+      "content": "彭老师上课很认真，很投入，让我感觉自己真正的投入课堂，而不是在网上学习，身临其境，趣味性强，非常喜欢听他的课，语音发音非常真准，让我受益匪浅，相恨见晚，会一直关注彭老师，多像他学习，希望彭老师一直开课",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.52188e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.00010114
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容组织严密，结构清晰，有学习有实践，很好。",
+      "sentiment_value": 2,
+      "confidence": 0.999923,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.46053e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程结构非常好，涉及的点面很全面，而且有不同的版块，如七嘴八舌很好，还有课程中有原声影视片段都很好，只是不是很喜欢老师的着装，一口流利的外语被这身衣服显得很笨拙，没有时尚和外语活泼感，略显学究。另外课程中的卡通对话都是一组人，缺少变化，换成外教感觉会好很多",
+      "sentiment_value": 2,
+      "confidence": 0.9998,
+      "positive_prob": 0.99991,
+      "negative_prob": 9.02002e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "授课的内容非常丰富，在日常生活中真得很实用，彭老师授课绘声绘色，发音准确，如大珠小珠落玉盘，每周的课程都是反复听。中间的刘源源，陈菁等三位老师的情景式对话，立意新颖，表达得体，谈笑风生间把英语流利表达出，让人耳目一新。写着写着居然脑子里满是想着用英文该怎么表达了。总之，大学英语口语这门课程非常棒，让人受益匪浅。",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.82877e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "超喜欢这个老师的讲课风格\n\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.85727e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课很生动\n发音很标准",
+      "sentiment_value": 2,
+      "confidence": 0.999464,
+      "positive_prob": 0.999759,
+      "negative_prob": 0.000241062
+    },
+    {
+      "comment_id": 0,
+      "content": "老师表现上佳，体现了学院派与实务派的结合。",
+      "sentiment_value": 2,
+      "confidence": 0.999226,
+      "positive_prob": 0.999652,
+      "negative_prob": 0.000348293
+    },
+    {
+      "comment_id": 0,
+      "content": "非常非常喜欢这门课程，教师的课件安排特别棒，有讲解，有实例，有对话还有原味英语。非常值得拥有。",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.10705e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "我明明上传了音频作业，自我评价时还听过，为何同学互评时同学没看到呢？已经发生了两次了。第9周和第6周。我有显示当时存储文件时间的音频文件为证。",
+      "sentiment_value": 0,
+      "confidence": 0.954169,
+      "positive_prob": 0.0206238,
+      "negative_prob": 0.979376
+    },
+    {
+      "comment_id": 0,
+      "content": "授课形式新颖 学习时间自由 很方便",
+      "sentiment_value": 2,
+      "confidence": 0.999596,
+      "positive_prob": 0.999818,
+      "negative_prob": 0.000181651
+    },
+    {
+      "comment_id": 0,
+      "content": "彭老师的讲解生动具体，课程内容丰富，实用性强。",
+      "sentiment_value": 2,
+      "confidence": 0.999576,
+      "positive_prob": 0.999809,
+      "negative_prob": 0.00019094
+    },
+    {
+      "comment_id": 0,
+      "content": "这个语速特别适合我联系听力 谢谢老师哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.998857,
+      "positive_prob": 0.999486,
+      "negative_prob": 0.000514308
+    },
+    {
+      "comment_id": 0,
+      "content": "这门课不论是从作业考核还是课件内容上面都提供了比较好的口语训练环境，而且课件中讲述的英语内容更加偏向地道表达以及日常应用，是一门值得推荐的好课。",
+      "sentiment_value": 2,
+      "confidence": 0.999309,
+      "positive_prob": 0.999689,
+      "negative_prob": 0.000310852
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容质量很高，尤其是喜欢七嘴八舌一起聊天的部分，有很多新的观点，很受益，可以说充实了我的暑期生活，墙裂推荐哦",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.83688e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢这门课。给了我不同的体验\n",
+      "sentiment_value": 2,
+      "confidence": 0.999942,
+      "positive_prob": 0.999974,
+      "negative_prob": 2.61956e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "俞敏洪啊啊",
+      "sentiment_value": 0,
+      "confidence": 0.282933,
+      "positive_prob": 0.32268,
+      "negative_prob": 0.67732
+    },
+    {
+      "comment_id": 0,
+      "content": "很有实践价值。",
+      "sentiment_value": 2,
+      "confidence": 0.991003,
+      "positive_prob": 0.995951,
+      "negative_prob": 0.00404857
+    },
+    {
+      "comment_id": 0,
+      "content": "最好中英字幕",
+      "sentiment_value": 2,
+      "confidence": 0.96507,
+      "positive_prob": 0.984282,
+      "negative_prob": 0.0157183
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，融各家所长",
+      "sentiment_value": 2,
+      "confidence": 0.999635,
+      "positive_prob": 0.999836,
+      "negative_prob": 0.000164383
+    },
+    {
+      "comment_id": 0,
+      "content": "可以让我们用更自主的方式学习",
+      "sentiment_value": 2,
+      "confidence": 0.995108,
+      "positive_prob": 0.997799,
+      "negative_prob": 0.00220115
+    },
+    {
+      "comment_id": 0,
+      "content": "(๑•̀ㅂ•́)و✧",
+      "sentiment_value": 0,
+      "confidence": 0.349689,
+      "positive_prob": 0.29264,
+      "negative_prob": 0.70736
+    },
+    {
+      "comment_id": 0,
+      "content": "还可以 不错\n",
+      "sentiment_value": 2,
+      "confidence": 0.971906,
+      "positive_prob": 0.987358,
+      "negative_prob": 0.0126422
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音很标准，很喜欢!",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.34014e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师讲的非常好，很喜欢这样的授课方式，感觉长期努力学习，一定会有进步的。",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.01433e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "能够学到我想学的东西。",
+      "sentiment_value": 2,
+      "confidence": 0.93364,
+      "positive_prob": 0.970138,
+      "negative_prob": 0.0298623
+    },
+    {
+      "comment_id": 0,
+      "content": "虽然我听不懂大多数在讲什么，但是我觉得老师发音好标准",
+      "sentiment_value": 2,
+      "confidence": 0.995822,
+      "positive_prob": 0.99812,
+      "negative_prob": 0.00188022
+    },
+    {
+      "comment_id": 0,
+      "content": "来慕课上的第一门课，老师的口语口音非常的好，每一页ppt都是干货，非常适合初学又想对各个口语话题有所了解的同学",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.77841e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常棒，老师语速非常可以，发音非常标准，听课是一种享受",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.37523e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音真心标准，解释也很清楚",
+      "sentiment_value": 2,
+      "confidence": 0.997687,
+      "positive_prob": 0.998959,
+      "negative_prob": 0.00104062
+    },
+    {
+      "comment_id": 0,
+      "content": "很高兴能得到无门槛的优质学习资源，很好的辅助了大学英语的学习",
+      "sentiment_value": 2,
+      "confidence": 0.999784,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.73556e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "It's very good!",
+      "sentiment_value": 2,
+      "confidence": 0.999606,
+      "positive_prob": 0.999823,
+      "negative_prob": 0.000177088
+    },
+    {
+      "comment_id": 0,
+      "content": "该课程对我的口语以及基本英语知识提升很有帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999126,
+      "positive_prob": 0.999607,
+      "negative_prob": 0.000393202
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的 挺方便\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.995031,
+      "positive_prob": 0.997764,
+      "negative_prob": 0.00223612
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉是很新颖且有趣的授课方式",
+      "sentiment_value": 2,
+      "confidence": 0.999584,
+      "positive_prob": 0.999813,
+      "negative_prob": 0.000187068
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒，要坚持，谢谢老师  学会了很多表达，不认识的单词  ",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.95353e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "有收获 线上学习的不错软件",
+      "sentiment_value": 2,
+      "confidence": 0.997411,
+      "positive_prob": 0.998835,
+      "negative_prob": 0.00116487
+    },
+    {
+      "comment_id": 0,
+      "content": "课程讲练结合，且课程设计合理，棒！",
+      "sentiment_value": 2,
+      "confidence": 0.99989,
+      "positive_prob": 0.999951,
+      "negative_prob": 4.93335e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "ok ok ok",
+      "sentiment_value": 2,
+      "confidence": 0.938206,
+      "positive_prob": 0.972193,
+      "negative_prob": 0.0278073
+    },
+    {
+      "comment_id": 0,
+      "content": "1、彭天笑讲师帅气亲和，教学所用的是较为纯正的英式英语，很适合我。\n2、因为我小学接触的就是英式英语，后来升学后的老师主要是说的美式口音，并且他们会混淆英式和美式的发音，为我后续学习英语带来不少的麻烦。\n3、重点是彭讲师的咬字非常清晰，语速适当放慢，很好的迎合了中国学生的学习习惯和英语水平。\n4、课程时间及内容设置上，对我来说很适合的。\n5、不过有一个小遗憾，就是教学视频从第三个视频开始竟然有字幕~~将我的注意力分散到看字幕上了，我认为直接听彭讲师讲课就很好了，不要字幕！",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.56685e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "如果可以开通实时课堂通道就好了 ",
+      "sentiment_value": 2,
+      "confidence": 0.669924,
+      "positive_prob": 0.851466,
+      "negative_prob": 0.148534
+    },
+    {
+      "comment_id": 0,
+      "content": "质量高，内容好。\n作业量重，语音和视频作业有设备要求。一般无法完成。",
+      "sentiment_value": 2,
+      "confidence": 0.936587,
+      "positive_prob": 0.971464,
+      "negative_prob": 0.0285357
+    },
+    {
+      "comment_id": 0,
+      "content": "可能基础比较弱，有些单词很陌生，视频需要反复听",
+      "sentiment_value": 0,
+      "confidence": 0.693993,
+      "positive_prob": 0.137703,
+      "negative_prob": 0.862297
+    },
+    {
+      "comment_id": 0,
+      "content": "老师英语很标准，练听力很有用。内容上介绍了很多方法去讨论一个话题。",
+      "sentiment_value": 2,
+      "confidence": 0.999953,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.11379e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "话题轻松，内容易理解，较为实际，便于应用",
+      "sentiment_value": 2,
+      "confidence": 0.656538,
+      "positive_prob": 0.845442,
+      "negative_prob": 0.154558
+    },
+    {
+      "comment_id": 0,
+      "content": "为啥英语课程都不可以写中英双字幕，如果本身英语就不是那么好，单词都看不懂，听不懂，怎么学下去？",
+      "sentiment_value": 0,
+      "confidence": 0.996017,
+      "positive_prob": 0.00179247,
+      "negative_prob": 0.998208
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，形式多样，老师一口标准的美式英语，很不错。动画，电影，拓展的文档都很不错。",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.95246e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容贴近生活，老师口语发音标准",
+      "sentiment_value": 2,
+      "confidence": 0.999946,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.41836e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "okokok",
+      "sentiment_value": 2,
+      "confidence": 0.876516,
+      "positive_prob": 0.944432,
+      "negative_prob": 0.0555679
+    },
+    {
+      "comment_id": 0,
+      "content": "课堂组织很好，学到很多东西",
+      "sentiment_value": 2,
+      "confidence": 0.99951,
+      "positive_prob": 0.99978,
+      "negative_prob": 0.000220501
+    },
+    {
+      "comment_id": 0,
+      "content": "生活的口语学习",
+      "sentiment_value": 2,
+      "confidence": 0.999611,
+      "positive_prob": 0.999825,
+      "negative_prob": 0.000175048
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，很喜欢\n",
+      "sentiment_value": 2,
+      "confidence": 0.999977,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.05612e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "打分的审核机制可以加强，因为有恶性评分的人故意给别人打低分。",
+      "sentiment_value": 0,
+      "confidence": 0.994829,
+      "positive_prob": 0.00232669,
+      "negative_prob": 0.997673
+    },
+    {
+      "comment_id": 0,
+      "content": "课程非常棒！我以后会继续参加相关课程。",
+      "sentiment_value": 2,
+      "confidence": 0.999953,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.11015e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132115
+    },
+    {
+      "comment_id": 0,
+      "content": "好喜欢这种边学边考的模式，而且老师的语音好听",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.51842e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，是自学口语非常好的课程，Very nice!",
+      "sentiment_value": 2,
+      "confidence": 0.999908,
+      "positive_prob": 0.999959,
+      "negative_prob": 4.1262e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "追评：从出分到发送证书整个过程可以看出来老师很用心，其他课证书申请都是发公告，而这门课老师特地发邮件（英文贺信）给所有通过考核的同学，最后证书邮件中的英文寄语也很感人。就是证书上为什么要有一个没出过镜的系主任的签名，很反感这种官本位思想。   ||    可以说是中M上最实打实的口语课，每周都要提交录音作业，当然了正是要通过这样的练习才能有提高，感觉比培训机构好不知多少倍。",
+      "sentiment_value": 2,
+      "confidence": 0.995888,
+      "positive_prob": 0.99815,
+      "negative_prob": 0.00185019
+    },
+    {
+      "comment_id": 0,
+      "content": "与其说这是一门口语课程，不如说这是一门欣赏演讲的课程，老师口语非常好，但是相信来这里学习口语的同学基础相对薄弱，只去听那种复杂的句式和讨论，个人感觉还是只是耳朵过了把瘾，不太能实现口语提高的目的。同时作业巨多并且时间限制的比较严格，评分标准大概可以赶得上雅思要求了，不会特别考虑同学们的背景水平，所以想在口语方面需要信心和勇气继续学习的，六级没参加过口语考试的（即六级成绩低于550），不推荐。",
+      "sentiment_value": 2,
+      "confidence": 0.505562,
+      "positive_prob": 0.777503,
+      "negative_prob": 0.222497
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课条例清晰，能够很好地明白",
+      "sentiment_value": 2,
+      "confidence": 0.999541,
+      "positive_prob": 0.999793,
+      "negative_prob": 0.000206561
+    },
+    {
+      "comment_id": 0,
+      "content": "vygygtfyuyyf",
+      "sentiment_value": 2,
+      "confidence": 0.830728,
+      "positive_prob": 0.923827,
+      "negative_prob": 0.0761726
+    },
+    {
+      "comment_id": 0,
+      "content": "great! I've got a lot of inspiration from it. ",
+      "sentiment_value": 2,
+      "confidence": 0.994278,
+      "positive_prob": 0.997425,
+      "negative_prob": 0.00257489
+    },
+    {
+      "comment_id": 0,
+      "content": "非常实际，非常有效，非常有帮助！无论从专业角度还是是业余都是对生活具有极其重大的作用的。\n  认真学习，记重点，学精髓，把握主要内容。希望多学几遍。从专业方面更为专业。\n大学英语口语和平时的日常用语息息相关，和课堂教学英语口语有所不同，但也是非常有效的，很多口语不是分场合的，是分地道不地道的。所以，多学会更有利于互相补充和发挥积极作用。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.53084e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的课程，强烈推荐",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.51619e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "播放不了视频 点参加进去一片白",
+      "sentiment_value": 0,
+      "confidence": 0.962642,
+      "positive_prob": 0.0168111,
+      "negative_prob": 0.983189
+    },
+    {
+      "comment_id": 0,
+      "content": "太棒了，很实用，以后学英语就用这个了",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.14942e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "有的同学不认真互评有的甚至不评，不公正，应该加入老师评价方式，对于低分评价必须给出理由",
+      "sentiment_value": 0,
+      "confidence": 0.977759,
+      "positive_prob": 0.0100085,
+      "negative_prob": 0.989991
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉老师讲的挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.999658,
+      "positive_prob": 0.999846,
+      "negative_prob": 0.000153751
+    },
+    {
+      "comment_id": 0,
+      "content": "very good \n",
+      "sentiment_value": 2,
+      "confidence": 0.99909,
+      "positive_prob": 0.999591,
+      "negative_prob": 0.000409385
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999922,
+      "positive_prob": 0.999965,
+      "negative_prob": 3.49781e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "对提升综合水平很有帮助！",
+      "sentiment_value": 2,
+      "confidence": 0.98635,
+      "positive_prob": 0.993858,
+      "negative_prob": 0.00614244
+    },
+    {
+      "comment_id": 0,
+      "content": "刘老师的发音非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.16985e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "非常喜欢 教授的口语发音，地道纯正！听起来就像有韵律感的老外在说话。讲课也风趣幽默，深入浅出。",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.74436e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "非常喜欢老师的声音！赞赞赞~~",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.75602e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "Actually this course teaches students more knowledge about the native English speaking environment.\nThe tutor could use fluent and mid-speed talking to hele us understand the basic English. It helps a lot especially for the students who enter the college as a freshman.\nThe main topics which include the greeting and introduce youself would help you open your mouth to speak English as a beginer.\n",
+      "sentiment_value": 2,
+      "confidence": 0.966777,
+      "positive_prob": 0.98505,
+      "negative_prob": 0.0149504
+    },
+    {
+      "comment_id": 0,
+      "content": "超级喜欢！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.41013e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程质量很好，讲师讲得很细，学会了很多表达句型，就是希望老师的讲授方式能再有趣，丰富一些。",
+      "sentiment_value": 2,
+      "confidence": 0.999662,
+      "positive_prob": 0.999848,
+      "negative_prob": 0.000152155
+    },
+    {
+      "comment_id": 0,
+      "content": "请问，有必要买参考书吗",
+      "sentiment_value": 0,
+      "confidence": 0.0611171,
+      "positive_prob": 0.422497,
+      "negative_prob": 0.577503
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，中文翻译呢",
+      "sentiment_value": 2,
+      "confidence": 0.999541,
+      "positive_prob": 0.999793,
+      "negative_prob": 0.000206478
+    },
+    {
+      "comment_id": 0,
+      "content": "想问下大神们口语作业怎么提交？没办法发音频啊 ",
+      "sentiment_value": 0,
+      "confidence": 0.89245,
+      "positive_prob": 0.0483974,
+      "negative_prob": 0.951603
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，语言实用，寓教于乐，形式多样，生动！",
+      "sentiment_value": 2,
+      "confidence": 0.999944,
+      "positive_prob": 0.999975,
+      "negative_prob": 2.52915e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的学习视频",
+      "sentiment_value": 2,
+      "confidence": 0.999863,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.15012e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程挺好，确实可以学习到英语的知识。",
+      "sentiment_value": 2,
+      "confidence": 0.99956,
+      "positive_prob": 0.999802,
+      "negative_prob": 0.000198114
+    },
+    {
+      "comment_id": 0,
+      "content": "案例都非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999736,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000118736
+    },
+    {
+      "comment_id": 0,
+      "content": "相当的好啦！\n",
+      "sentiment_value": 2,
+      "confidence": 0.999826,
+      "positive_prob": 0.999922,
+      "negative_prob": 7.80577e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "不错不错。",
+      "sentiment_value": 2,
+      "confidence": 0.988597,
+      "positive_prob": 0.994869,
+      "negative_prob": 0.00513154
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很实用",
+      "sentiment_value": 2,
+      "confidence": 0.999753,
+      "positive_prob": 0.999889,
+      "negative_prob": 0.000110963
+    },
+    {
+      "comment_id": 0,
+      "content": "好哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.997173,
+      "positive_prob": 0.998728,
+      "negative_prob": 0.00127228
+    },
+    {
+      "comment_id": 0,
+      "content": "学习挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.999562,
+      "positive_prob": 0.999803,
+      "negative_prob": 0.000197296
+    },
+    {
+      "comment_id": 0,
+      "content": "k k k k k k k",
+      "sentiment_value": 2,
+      "confidence": 0.914868,
+      "positive_prob": 0.961691,
+      "negative_prob": 0.0383093
+    },
+    {
+      "comment_id": 0,
+      "content": "就是觉得喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.99975,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000112324
+    },
+    {
+      "comment_id": 0,
+      "content": "这个挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.993573,
+      "positive_prob": 0.997108,
+      "negative_prob": 0.0028923
+    },
+    {
+      "comment_id": 0,
+      "content": "这个前面的讲过的是没有办法再看了吗",
+      "sentiment_value": 0,
+      "confidence": 0.996747,
+      "positive_prob": 0.00146368,
+      "negative_prob": 0.998536
+    },
+    {
+      "comment_id": 0,
+      "content": "认真学习英语",
+      "sentiment_value": 2,
+      "confidence": 0.998064,
+      "positive_prob": 0.999129,
+      "negative_prob": 0.000871466
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得很好，虽然我只能听懂一两句，这样的纯英文的视频很适合学习英语听力，希望每天看一个，英语能有所提高",
+      "sentiment_value": 2,
+      "confidence": 0.999946,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.40715e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很清楚，不过用的录音听不太清",
+      "sentiment_value": 2,
+      "confidence": 0.943975,
+      "positive_prob": 0.974789,
+      "negative_prob": 0.0252113
+    },
+    {
+      "comment_id": 0,
+      "content": "为什么电脑版的有字幕啊？",
+      "sentiment_value": 0,
+      "confidence": 0.998084,
+      "positive_prob": 0.00086212,
+      "negative_prob": 0.999138
+    },
+    {
+      "comment_id": 0,
+      "content": "无字幕，不好看",
+      "sentiment_value": 0,
+      "confidence": 0.99952,
+      "positive_prob": 0.00021603,
+      "negative_prob": 0.999784
+    },
+    {
+      "comment_id": 0,
+      "content": "Fantastic",
+      "sentiment_value": 2,
+      "confidence": 0.995077,
+      "positive_prob": 0.997785,
+      "negative_prob": 0.00221522
+    },
+    {
+      "comment_id": 0,
+      "content": "很好呀，锻炼英语～",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.76622e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "给以后过级的自己",
+      "sentiment_value": 2,
+      "confidence": 0.913045,
+      "positive_prob": 0.96087,
+      "negative_prob": 0.0391297
+    },
+    {
+      "comment_id": 0,
+      "content": "给未来的自己",
+      "sentiment_value": 2,
+      "confidence": 0.996598,
+      "positive_prob": 0.998469,
+      "negative_prob": 0.00153085
+    },
+    {
+      "comment_id": 0,
+      "content": "好吗拉卡拉手机用户体验活动",
+      "sentiment_value": 1,
+      "confidence": 0.545126,
+      "positive_prob": 0.477256,
+      "negative_prob": 0.522744
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错，喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999828,
+      "positive_prob": 0.999923,
+      "negative_prob": 7.75166e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错啦啦",
+      "sentiment_value": 2,
+      "confidence": 0.999657,
+      "positive_prob": 0.999846,
+      "negative_prob": 0.000154145
+    },
+    {
+      "comment_id": 0,
+      "content": "太好了还是免费的",
+      "sentiment_value": 2,
+      "confidence": 0.997504,
+      "positive_prob": 0.998877,
+      "negative_prob": 0.00112337
+    },
+    {
+      "comment_id": 0,
+      "content": "罢了啦咯克拉默",
+      "sentiment_value": 0,
+      "confidence": 0.983541,
+      "positive_prob": 0.00740659,
+      "negative_prob": 0.992593
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的内容！",
+      "sentiment_value": 2,
+      "confidence": 0.999864,
+      "positive_prob": 0.999939,
+      "negative_prob": 6.11017e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语很地道",
+      "sentiment_value": 2,
+      "confidence": 0.999801,
+      "positive_prob": 0.999911,
+      "negative_prob": 8.93507e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "刚开始用过 试试",
+      "sentiment_value": 2,
+      "confidence": 0.960059,
+      "positive_prob": 0.982026,
+      "negative_prob": 0.0179736
+    },
+    {
+      "comment_id": 0,
+      "content": "这个真的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999368,
+      "positive_prob": 0.999716,
+      "negative_prob": 0.000284463
+    },
+    {
+      "comment_id": 0,
+      "content": "这段时间受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.994456,
+      "positive_prob": 0.997505,
+      "negative_prob": 0.00249502
+    },
+    {
+      "comment_id": 0,
+      "content": "老师超级棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.25647e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "     ",
+      "sentiment_value": 1,
+      "confidence": 1,
+      "positive_prob": 1,
+      "negative_prob": 0
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容很丰富也很使用，学到了许多与相关主题相关的表达方式，特别喜欢每单元最后的影视片段，希望老师能告知是哪部美剧，想看完整的。老师上课语言流利、情感交流到位、自信、富有感染力，三位女老师的讨论对话也很棒，是个很好的学以致用的案例。个人不太满意最后取得的总成绩，老师不介意的话以后能给每位学生公示总成绩的计算公式吗？谢谢。",
+      "sentiment_value": 2,
+      "confidence": 0.999966,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.52551e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音准确内容也非常充实，受益匪浅",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.52614e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "。。。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.839493,
+      "positive_prob": 0.0722282,
+      "negative_prob": 0.927772
+    },
+    {
+      "comment_id": 0,
+      "content": "非常适合自己",
+      "sentiment_value": 2,
+      "confidence": 0.999702,
+      "positive_prob": 0.999866,
+      "negative_prob": 0.000134135
+    },
+    {
+      "comment_id": 0,
+      "content": "哈哈哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.914082,
+      "positive_prob": 0.961337,
+      "negative_prob": 0.0386631
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢老师的发音\n老师的教学语言很丰富一点都不觉得无聊\n课程也很有趣 \n",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.24889e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "收获满满，非常精彩",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.50735e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "没有电脑，作业评分是不可能做到的，看到那少许的分数，内心深处呵呵呵→_→",
+      "sentiment_value": 0,
+      "confidence": 0.982463,
+      "positive_prob": 0.00789173,
+      "negative_prob": 0.992108
+    },
+    {
+      "comment_id": 0,
+      "content": "名校课程很丰富",
+      "sentiment_value": 2,
+      "confidence": 0.999797,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.10951e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "快了我跟不上节奏，可能我口语太差了",
+      "sentiment_value": 0,
+      "confidence": 0.995335,
+      "positive_prob": 0.00209933,
+      "negative_prob": 0.997901
+    },
+    {
+      "comment_id": 0,
+      "content": "课是好课，老是播不了，老是卡，而且不是网速问题",
+      "sentiment_value": 0,
+      "confidence": 0.985336,
+      "positive_prob": 0.00659894,
+      "negative_prob": 0.993401
+    },
+    {
+      "comment_id": 0,
+      "content": "标准英语，有条不紊",
+      "sentiment_value": 2,
+      "confidence": 0.960994,
+      "positive_prob": 0.982447,
+      "negative_prob": 0.0175528
+    },
+    {
+      "comment_id": 0,
+      "content": "听着看了两遍才看懂",
+      "sentiment_value": 2,
+      "confidence": 0.760443,
+      "positive_prob": 0.8922,
+      "negative_prob": 0.107801
+    },
+    {
+      "comment_id": 0,
+      "content": "不错不错 真的棒极了",
+      "sentiment_value": 2,
+      "confidence": 0.999458,
+      "positive_prob": 0.999756,
+      "negative_prob": 0.000243929
+    },
+    {
+      "comment_id": 0,
+      "content": "好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999771,
+      "positive_prob": 0.999897,
+      "negative_prob": 0.000103069
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢嘻嘻嘻嘻嘻嘻",
+      "sentiment_value": 2,
+      "confidence": 0.999416,
+      "positive_prob": 0.999737,
+      "negative_prob": 0.000262602
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的真心不错",
+      "sentiment_value": 2,
+      "confidence": 0.999745,
+      "positive_prob": 0.999885,
+      "negative_prob": 0.000114634
+    },
+    {
+      "comment_id": 0,
+      "content": "太棒了！超赞",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.64373e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "听着老师的课，感觉自己的英语语感强了一些了，我会继续坚持听下去的！感觉老师的英文发音发的超级好",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.2955e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "希望有完整的课件展示，很多单词及短语没学过，课上一带而过，很容易听完就忘",
+      "sentiment_value": 2,
+      "confidence": 0.96638,
+      "positive_prob": 0.984871,
+      "negative_prob": 0.0151291
+    },
+    {
+      "comment_id": 0,
+      "content": "有利于雅思口语以及写作思路扩展",
+      "sentiment_value": 2,
+      "confidence": 0.994571,
+      "positive_prob": 0.997557,
+      "negative_prob": 0.0024431
+    },
+    {
+      "comment_id": 0,
+      "content": "very  good  ",
+      "sentiment_value": 2,
+      "confidence": 0.99909,
+      "positive_prob": 0.999591,
+      "negative_prob": 0.000409385
+    },
+    {
+      "comment_id": 0,
+      "content": "还好的啊。了",
+      "sentiment_value": 2,
+      "confidence": 0.881984,
+      "positive_prob": 0.946893,
+      "negative_prob": 0.0531072
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒老师老师",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.14259e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "In China，I think the so-called taboo topics are sex，death and comments on parents.",
+      "sentiment_value": 2,
+      "confidence": 0.913769,
+      "positive_prob": 0.961196,
+      "negative_prob": 0.0388038
+    },
+    {
+      "comment_id": 0,
+      "content": "good！",
+      "sentiment_value": 2,
+      "confidence": 0.999712,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.00012973
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容很实用，但是语速似乎慢了点，对于我没有什么练习作用。",
+      "sentiment_value": 2,
+      "confidence": 0.934985,
+      "positive_prob": 0.970743,
+      "negative_prob": 0.0292566
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，老师很幽默",
+      "sentiment_value": 2,
+      "confidence": 0.999821,
+      "positive_prob": 0.99992,
+      "negative_prob": 8.03689e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "发音挺好。",
+      "sentiment_value": 2,
+      "confidence": 0.995615,
+      "positive_prob": 0.998027,
+      "negative_prob": 0.00197321
+    },
+    {
+      "comment_id": 0,
+      "content": "没有中文挺好，强迫自己查，",
+      "sentiment_value": 0,
+      "confidence": 0.76842,
+      "positive_prob": 0.104211,
+      "negative_prob": 0.895789
+    },
+    {
+      "comment_id": 0,
+      "content": "good? ",
+      "sentiment_value": 2,
+      "confidence": 0.279867,
+      "positive_prob": 0.67594,
+      "negative_prob": 0.32406
+    },
+    {
+      "comment_id": 0,
+      "content": "emmmmmmmm…刚用，感觉…还不错",
+      "sentiment_value": 2,
+      "confidence": 0.984966,
+      "positive_prob": 0.993235,
+      "negative_prob": 0.00676523
+    },
+    {
+      "comment_id": 0,
+      "content": "课程信息量挺大的，语音好听。",
+      "sentiment_value": 2,
+      "confidence": 0.994452,
+      "positive_prob": 0.997503,
+      "negative_prob": 0.0024968
+    },
+    {
+      "comment_id": 0,
+      "content": "真的很不错吧",
+      "sentiment_value": 2,
+      "confidence": 0.998185,
+      "positive_prob": 0.999183,
+      "negative_prob": 0.000816591
+    },
+    {
+      "comment_id": 0,
+      "content": "涉及了生活中各种各样的话题",
+      "sentiment_value": 2,
+      "confidence": 0.991748,
+      "positive_prob": 0.996287,
+      "negative_prob": 0.00371336
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很棒，就是在看的过程中有些单词不认识还要去查询，建议老师在讲课的过程中把一些常用的较复杂的单词意思表出来",
+      "sentiment_value": 2,
+      "confidence": 0.999637,
+      "positive_prob": 0.999837,
+      "negative_prob": 0.000163156
+    },
+    {
+      "comment_id": 0,
+      "content": "我想问一下  怎么提交第一周的作业啊  我的上面没有语音提交",
+      "sentiment_value": 0,
+      "confidence": 0.760503,
+      "positive_prob": 0.107774,
+      "negative_prob": 0.892226
+    },
+    {
+      "comment_id": 0,
+      "content": "挺不错的，融入说英语的氛围，更有兴趣的去学",
+      "sentiment_value": 2,
+      "confidence": 0.999887,
+      "positive_prob": 0.999949,
+      "negative_prob": 5.09238e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "真挺好的，还能学习他们的文化",
+      "sentiment_value": 2,
+      "confidence": 0.999524,
+      "positive_prob": 0.999786,
+      "negative_prob": 0.000213996
+    },
+    {
+      "comment_id": 0,
+      "content": "nice!",
+      "sentiment_value": 2,
+      "confidence": 0.999765,
+      "positive_prob": 0.999894,
+      "negative_prob": 0.000105825
+    },
+    {
+      "comment_id": 0,
+      "content": "为啥英文字幕突然没有了呢\n希望以后时间长一点哦",
+      "sentiment_value": 2,
+      "confidence": 0.238781,
+      "positive_prob": 0.657451,
+      "negative_prob": 0.342549
+    },
+    {
+      "comment_id": 0,
+      "content": "授课优秀，清楚明了\n",
+      "sentiment_value": 2,
+      "confidence": 0.997794,
+      "positive_prob": 0.999007,
+      "negative_prob": 0.000992559
+    },
+    {
+      "comment_id": 0,
+      "content": "发音的部分还得多看几遍",
+      "sentiment_value": 2,
+      "confidence": 0.668857,
+      "positive_prob": 0.850985,
+      "negative_prob": 0.149015
+    },
+    {
+      "comment_id": 0,
+      "content": "授课内容非常实用，对于出国前的英语学习帮助很大",
+      "sentiment_value": 2,
+      "confidence": 0.999961,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.73775e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢老师的发音和语速",
+      "sentiment_value": 2,
+      "confidence": 0.999891,
+      "positive_prob": 0.999951,
+      "negative_prob": 4.89262e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "国防科技大学是我梦寐以求的梦想，虽然我只是一个身高不够的女生最终也没能成功，但现在却因为一句“好的大学没有围墙”而深深感动，讲师也十分正气，字正腔圆，是个很好的榜样!",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.48589e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "被英语老师安利过来，感觉很不错，老师口语很地道",
+      "sentiment_value": 2,
+      "confidence": 0.999893,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.79479e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很丰富干货满满",
+      "sentiment_value": 2,
+      "confidence": 0.999306,
+      "positive_prob": 0.999687,
+      "negative_prob": 0.000312515
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容非常丰富、实用；全英文沉浸式课堂，对于提高英语听说能力非常有帮助；老师人长得帅，发音好听，语速不快不慢，跟着老师听课太舒服了！！下次开课我还来hahaha!",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.40379e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很好很好",
+      "sentiment_value": 2,
+      "confidence": 0.999735,
+      "positive_prob": 0.999881,
+      "negative_prob": 0.000119217
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒吖，不错的体验，要学好口语",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.3839e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "希望我的英语口语变好",
+      "sentiment_value": 2,
+      "confidence": 0.953997,
+      "positive_prob": 0.979298,
+      "negative_prob": 0.0207015
+    },
+    {
+      "comment_id": 0,
+      "content": "那本书链接买不了，怎么办啊，链接显示错误。",
+      "sentiment_value": 0,
+      "confidence": 0.972039,
+      "positive_prob": 0.0125824,
+      "negative_prob": 0.987418
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好。",
+      "sentiment_value": 2,
+      "confidence": 0.99741,
+      "positive_prob": 0.998834,
+      "negative_prob": 0.00116569
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很不错，内容充实有深度，实用性强，老师口语也不错，声音好听，全英文教学，赞赞！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.27586e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的，就是我不知道怎么退出这些课程",
+      "sentiment_value": 2,
+      "confidence": 0.990971,
+      "positive_prob": 0.995937,
+      "negative_prob": 0.00406304
+    },
+    {
+      "comment_id": 0,
+      "content": "很有实用性，很流畅。",
+      "sentiment_value": 2,
+      "confidence": 0.999877,
+      "positive_prob": 0.999945,
+      "negative_prob": 5.51966e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "真是一门好课",
+      "sentiment_value": 2,
+      "confidence": 0.908637,
+      "positive_prob": 0.958887,
+      "negative_prob": 0.0411132
+    },
+    {
+      "comment_id": 0,
+      "content": "考证会存在填不了真实姓名  会出现已被占用",
+      "sentiment_value": 0,
+      "confidence": 0.992177,
+      "positive_prob": 0.00352009,
+      "negative_prob": 0.99648
+    },
+    {
+      "comment_id": 0,
+      "content": "很精良的课程。\n1.话题选点日常，但一个话题下辐射范围广泛，夯实基础表达。\n2.要点齐全，结构完整。\n3.老师和里面的同学发音很好。。。\n4.字幕和画面也特别好。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.97413e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "超赞的学习材料!!!",
+      "sentiment_value": 2,
+      "confidence": 0.999962,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.70938e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "支持，对大一新生非常有用",
+      "sentiment_value": 2,
+      "confidence": 0.999861,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.2444e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "bucuo ",
+      "sentiment_value": 2,
+      "confidence": 0.985134,
+      "positive_prob": 0.99331,
+      "negative_prob": 0.00668962
+    },
+    {
+      "comment_id": 0,
+      "content": "超级有用哦",
+      "sentiment_value": 2,
+      "confidence": 0.999678,
+      "positive_prob": 0.999855,
+      "negative_prob": 0.000145036
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的真的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999838,
+      "positive_prob": 0.999927,
+      "negative_prob": 7.2816e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "作业虽然多点，但是可以逼着自己多练习，挺好的。",
+      "sentiment_value": 2,
+      "confidence": 0.994153,
+      "positive_prob": 0.997369,
+      "negative_prob": 0.0026312
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音超正，爱辽",
+      "sentiment_value": 2,
+      "confidence": 0.99998,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.93768e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "棒呆，赞赞赞赞赞",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.53294e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师说的很详细，发音超标准！",
+      "sentiment_value": 2,
+      "confidence": 0.999796,
+      "positive_prob": 0.999908,
+      "negative_prob": 9.17822e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容挺不错的",
+      "sentiment_value": 2,
+      "confidence": 0.999353,
+      "positive_prob": 0.999709,
+      "negative_prob": 0.000291163
+    },
+    {
+      "comment_id": 0,
+      "content": "我很喜欢这个东西",
+      "sentiment_value": 2,
+      "confidence": 0.999847,
+      "positive_prob": 0.999931,
+      "negative_prob": 6.89985e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程形式和内容都很不错，希望生僻词能再少一些。有些出现了但又没有立马解释的词..很让强迫症头疼",
+      "sentiment_value": 2,
+      "confidence": 0.861078,
+      "positive_prob": 0.937485,
+      "negative_prob": 0.062515
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，准备攻破口语，每天坚持学习咯",
+      "sentiment_value": 2,
+      "confidence": 0.999917,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.73886e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "希望能有用",
+      "sentiment_value": 2,
+      "confidence": 0.215425,
+      "positive_prob": 0.646941,
+      "negative_prob": 0.353059
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错！！",
+      "sentiment_value": 2,
+      "confidence": 0.99948,
+      "positive_prob": 0.999766,
+      "negative_prob": 0.000234049
+    },
+    {
+      "comment_id": 0,
+      "content": "老师说的英语很正宗很好听",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.999991,
+      "negative_prob": 9.36358e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音很好听 课程内容也很丰富 就是视频中的图片素材和动画效果不是特别理想  希望课程会越办越好！",
+      "sentiment_value": 2,
+      "confidence": 0.999797,
+      "positive_prob": 0.999909,
+      "negative_prob": 9.12116e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师每节课讲的内容都很好，我觉得如果都背下来的话，对口语会很有帮助。",
+      "sentiment_value": 2,
+      "confidence": 0.999949,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.30304e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒。讲话的语速很适合初学者",
+      "sentiment_value": 2,
+      "confidence": 0.999881,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.37357e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉课程很好",
+      "sentiment_value": 2,
+      "confidence": 0.999606,
+      "positive_prob": 0.999823,
+      "negative_prob": 0.000177203
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很棒  跟我们上的跨文化交流课相似可以当做复习了",
+      "sentiment_value": 2,
+      "confidence": 0.999879,
+      "positive_prob": 0.999945,
+      "negative_prob": 5.44709e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师说英语好好听，好标准！",
+      "sentiment_value": 2,
+      "confidence": 0.99992,
+      "positive_prob": 0.999964,
+      "negative_prob": 3.60258e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好！很受用！",
+      "sentiment_value": 2,
+      "confidence": 0.999641,
+      "positive_prob": 0.999839,
+      "negative_prob": 0.000161406
+    },
+    {
+      "comment_id": 0,
+      "content": "very nice",
+      "sentiment_value": 2,
+      "confidence": 0.999061,
+      "positive_prob": 0.999577,
+      "negative_prob": 0.000422699
+    },
+    {
+      "comment_id": 0,
+      "content": "The teacher’s pronunciation is great and the course contents are really useful.",
+      "sentiment_value": 2,
+      "confidence": 0.81021,
+      "positive_prob": 0.914594,
+      "negative_prob": 0.0854056
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢这个课",
+      "sentiment_value": 2,
+      "confidence": 0.999708,
+      "positive_prob": 0.999869,
+      "negative_prob": 0.000131151
+    },
+    {
+      "comment_id": 0,
+      "content": "三个字，好",
+      "sentiment_value": 2,
+      "confidence": 0.999778,
+      "positive_prob": 0.9999,
+      "negative_prob": 9.98214e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程贴近现实，教学内容采用动画视频、学生讨论和原味英语电影片段等形式，显得很生动",
+      "sentiment_value": 2,
+      "confidence": 0.997116,
+      "positive_prob": 0.998702,
+      "negative_prob": 0.00129804
+    },
+    {
+      "comment_id": 0,
+      "content": "发音特别棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999948,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.33449e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "its for free,you just listen",
+      "sentiment_value": 2,
+      "confidence": 0.979033,
+      "positive_prob": 0.990565,
+      "negative_prob": 0.00943524
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错的平台！只希望自己可以好好利用起来！让自己变得更加优秀！",
+      "sentiment_value": 2,
+      "confidence": 0.999751,
+      "positive_prob": 0.999888,
+      "negative_prob": 0.000112034
+    },
+    {
+      "comment_id": 0,
+      "content": "流利易懂！",
+      "sentiment_value": 2,
+      "confidence": 0.969912,
+      "positive_prob": 0.98646,
+      "negative_prob": 0.0135397
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲课提别好，授课内容也提别有体系，要是每一单元能弄个总结就更好了，方便理解和复习。",
+      "sentiment_value": 2,
+      "confidence": 0.994445,
+      "positive_prob": 0.9975,
+      "negative_prob": 0.00249973
+    },
+    {
+      "comment_id": 0,
+      "content": "都非常的好",
+      "sentiment_value": 2,
+      "confidence": 0.999819,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.14442e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "It is very good.I learnt a lot from it.",
+      "sentiment_value": 2,
+      "confidence": 0.868036,
+      "positive_prob": 0.940616,
+      "negative_prob": 0.0593838
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的英语说得非常好听",
+      "sentiment_value": 2,
+      "confidence": 0.999973,
+      "positive_prob": 0.999988,
+      "negative_prob": 1.19608e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程品质很好，听着舒服，不是照本宣科类的教学",
+      "sentiment_value": 2,
+      "confidence": 0.999769,
+      "positive_prob": 0.999896,
+      "negative_prob": 0.000103756
+    },
+    {
+      "comment_id": 0,
+      "content": "good哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.999783,
+      "positive_prob": 0.999903,
+      "negative_prob": 9.74627e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "通过学习有很大的收获。",
+      "sentiment_value": 2,
+      "confidence": 0.978542,
+      "positive_prob": 0.990344,
+      "negative_prob": 0.00965597
+    },
+    {
+      "comment_id": 0,
+      "content": "我竟然能听懂全英授课了，真开心",
+      "sentiment_value": 2,
+      "confidence": 0.995429,
+      "positive_prob": 0.997943,
+      "negative_prob": 0.00205695
+    },
+    {
+      "comment_id": 0,
+      "content": "老师辛苦了，课程很好，但下载很麻烦。这里提供一个，一劳永逸的下载方法，下好了有时间再看\nQ/W2357331025 呵呵^_^^_^",
+      "sentiment_value": 2,
+      "confidence": 0.998875,
+      "positive_prob": 0.999494,
+      "negative_prob": 0.000506447
+    },
+    {
+      "comment_id": 0,
+      "content": "听不懂的不考虑一下自己原因？你上口语课外教课也要老师给你带中文字幕？加上英文字幕已经很好了 字幕和PPT里不认识的单词不会暂停记下来回去挨个查背下来？",
+      "sentiment_value": 1,
+      "confidence": 0.126045,
+      "positive_prob": 0.543698,
+      "negative_prob": 0.456302
+    },
+    {
+      "comment_id": 0,
+      "content": "很方便，很适合自学\n",
+      "sentiment_value": 2,
+      "confidence": 0.999336,
+      "positive_prob": 0.999701,
+      "negative_prob": 0.000298994
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的有用 ",
+      "sentiment_value": 2,
+      "confidence": 0.999628,
+      "positive_prob": 0.999833,
+      "negative_prob": 0.000167221
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的超级棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999931,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.11167e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "收获了很多",
+      "sentiment_value": 2,
+      "confidence": 0.979501,
+      "positive_prob": 0.990775,
+      "negative_prob": 0.0092248
+    },
+    {
+      "comment_id": 0,
+      "content": "实用，适合较差基础",
+      "sentiment_value": 2,
+      "confidence": 0.983099,
+      "positive_prob": 0.992395,
+      "negative_prob": 0.00760545
+    },
+    {
+      "comment_id": 0,
+      "content": "整个英语学习的课程非常号非常实用",
+      "sentiment_value": 2,
+      "confidence": 0.999953,
+      "positive_prob": 0.999979,
+      "negative_prob": 2.11054e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "视频没有字幕",
+      "sentiment_value": 0,
+      "confidence": 0.995288,
+      "positive_prob": 0.00212057,
+      "negative_prob": 0.997879
+    },
+    {
+      "comment_id": 0,
+      "content": "Very good ",
+      "sentiment_value": 2,
+      "confidence": 0.999038,
+      "positive_prob": 0.999567,
+      "negative_prob": 0.000433006
+    },
+    {
+      "comment_id": 0,
+      "content": "棒极了 ！",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.33312e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "字幕有点问题，部分 字幕不准确",
+      "sentiment_value": 0,
+      "confidence": 0.998724,
+      "positive_prob": 0.000574037,
+      "negative_prob": 0.999426
+    },
+    {
+      "comment_id": 0,
+      "content": "这个证书有啥用啊",
+      "sentiment_value": 0,
+      "confidence": 0.676094,
+      "positive_prob": 0.145758,
+      "negative_prob": 0.854242
+    },
+    {
+      "comment_id": 0,
+      "content": "每节课，围绕话题感觉听到了好多有用的实际性强的内容，还有一些内容是觉得该做笔记的，非常好啊，如果有划重点就更直接了",
+      "sentiment_value": 2,
+      "confidence": 0.99948,
+      "positive_prob": 0.999766,
+      "negative_prob": 0.000233902
+    },
+    {
+      "comment_id": 0,
+      "content": "你能学到很多东西，不过英语基础你得不能太差，因为全英文这个有时候会不理解啥意思，老师很有水平，赞一下",
+      "sentiment_value": 2,
+      "confidence": 0.980351,
+      "positive_prob": 0.991158,
+      "negative_prob": 0.00884199
+    },
+    {
+      "comment_id": 0,
+      "content": "DGF……",
+      "sentiment_value": 2,
+      "confidence": 0.353178,
+      "positive_prob": 0.70893,
+      "negative_prob": 0.29107
+    },
+    {
+      "comment_id": 0,
+      "content": "这个视频太好了 非常有主我学校 dgf",
+      "sentiment_value": 2,
+      "confidence": 0.999742,
+      "positive_prob": 0.999884,
+      "negative_prob": 0.000116007
+    },
+    {
+      "comment_id": 0,
+      "content": "非常非常非常好，很有用",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.40375e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "留下的作业没写完会怎么样？？",
+      "sentiment_value": 0,
+      "confidence": 0.997909,
+      "positive_prob": 0.000940848,
+      "negative_prob": 0.999059
+    },
+    {
+      "comment_id": 0,
+      "content": "提升了自己的见识和口语",
+      "sentiment_value": 2,
+      "confidence": 0.533131,
+      "positive_prob": 0.789909,
+      "negative_prob": 0.210091
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999869,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.90484e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "      一直都是在上各种四六级班，其中的老师讲的都挺好的，但就是太偏重于“结果”，所以感觉英语好枯燥，没意思……    最近看到了这个课，所以就报着试试看的心态来上课，但我发现，老师讲的很好，好久都没这样上课了，很喜欢，我最近都坚持来上老师的课，并且有的课看两遍，太喜欢这个老师了，让我的口语提高了好多，特别的谢谢老师。",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.03173e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "很好很赞哦",
+      "sentiment_value": 2,
+      "confidence": 0.999964,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.59547e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "这个课程让我学到很多东西，特别是一些单词和短语的用法",
+      "sentiment_value": 2,
+      "confidence": 0.993014,
+      "positive_prob": 0.996856,
+      "negative_prob": 0.00314365
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的太好了，我喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999967,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.5022e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的课很棒，通过老师详细讲解、电影片段和对话方式加深我们对课程的学习\n",
+      "sentiment_value": 2,
+      "confidence": 0.999979,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.54915e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "不错啊啊啊啊",
+      "sentiment_value": 2,
+      "confidence": 0.997101,
+      "positive_prob": 0.998695,
+      "negative_prob": 0.00130473
+    },
+    {
+      "comment_id": 0,
+      "content": "哇塞，老师发音很纯正",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.64366e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "授课方式丰富多彩趣味十足",
+      "sentiment_value": 2,
+      "confidence": 0.999541,
+      "positive_prob": 0.999794,
+      "negative_prob": 0.000206411
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音标准，口齿也比较清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999775,
+      "positive_prob": 0.999899,
+      "negative_prob": 0.000101032
+    },
+    {
+      "comment_id": 0,
+      "content": "如果下面有翻译，会更方便初学者学习。",
+      "sentiment_value": 2,
+      "confidence": 0.561115,
+      "positive_prob": 0.802502,
+      "negative_prob": 0.197498
+    },
+    {
+      "comment_id": 0,
+      "content": "好，受教了。",
+      "sentiment_value": 2,
+      "confidence": 0.993337,
+      "positive_prob": 0.997002,
+      "negative_prob": 0.0029984
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语很棒 每节课讲的内容长度适宜 有很多新单词可以学",
+      "sentiment_value": 2,
+      "confidence": 0.99996,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.77779e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "good. 非常感谢的\n",
+      "sentiment_value": 2,
+      "confidence": 0.999896,
+      "positive_prob": 0.999953,
+      "negative_prob": 4.69939e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "个人感觉很满意，我也才刚刚开始，",
+      "sentiment_value": 2,
+      "confidence": 0.999715,
+      "positive_prob": 0.999872,
+      "negative_prob": 0.000128079
+    },
+    {
+      "comment_id": 0,
+      "content": "错过了考试时间。哭哭哭哭。怎么办？在网上修的双学位。",
+      "sentiment_value": 2,
+      "confidence": 0.652102,
+      "positive_prob": 0.843446,
+      "negative_prob": 0.156554
+    },
+    {
+      "comment_id": 0,
+      "content": "炒鸡好的课程！五星！",
+      "sentiment_value": 2,
+      "confidence": 0.999707,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.00013186
+    },
+    {
+      "comment_id": 0,
+      "content": "？。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.995324,
+      "positive_prob": 0.00210444,
+      "negative_prob": 0.997896
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999207,
+      "positive_prob": 0.999643,
+      "negative_prob": 0.000356601
+    },
+    {
+      "comment_id": 0,
+      "content": "有实际意义",
+      "sentiment_value": 2,
+      "confidence": 0.00664552,
+      "positive_prob": 0.55299,
+      "negative_prob": 0.44701
+    },
+    {
+      "comment_id": 0,
+      "content": "真的好棒啊～",
+      "sentiment_value": 2,
+      "confidence": 0.99988,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.40586e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲得很棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999916,
+      "positive_prob": 0.999962,
+      "negative_prob": 3.77359e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "一起好好学习吧",
+      "sentiment_value": 2,
+      "confidence": 0.975548,
+      "positive_prob": 0.988997,
+      "negative_prob": 0.0110032
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得很棒诶！",
+      "sentiment_value": 2,
+      "confidence": 0.999899,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.52378e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师非常棒，口音太纯正了！第一次听课让我有流连忘返的感觉！期待这位老师更多的英语课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.10852e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好的大学，没有围墙",
+      "sentiment_value": 2,
+      "confidence": 0.97164,
+      "positive_prob": 0.987238,
+      "negative_prob": 0.012762
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语讲的真是棒，点赞",
+      "sentiment_value": 2,
+      "confidence": 0.999984,
+      "positive_prob": 0.999993,
+      "negative_prob": 7.34714e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "该课程是一个锻炼和提高英语口语的一个不错的平台，会按部就班地跟着老师学习，希望自己能够有所提高。",
+      "sentiment_value": 2,
+      "confidence": 0.97258,
+      "positive_prob": 0.987661,
+      "negative_prob": 0.0123389
+    },
+    {
+      "comment_id": 0,
+      "content": "dd cxc",
+      "sentiment_value": 2,
+      "confidence": 0.907544,
+      "positive_prob": 0.958395,
+      "negative_prob": 0.0416055
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程，有讲解也有演示，就是自己的程度太低了，不能完全听懂",
+      "sentiment_value": 2,
+      "confidence": 0.997994,
+      "positive_prob": 0.999097,
+      "negative_prob": 0.000902542
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒棒棒棒",
+      "sentiment_value": 2,
+      "confidence": 0.999419,
+      "positive_prob": 0.999739,
+      "negative_prob": 0.000261496
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好！！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999703,
+      "positive_prob": 0.999866,
+      "negative_prob": 0.000133627
+    },
+    {
+      "comment_id": 0,
+      "content": "有时候会崩",
+      "sentiment_value": 0,
+      "confidence": 0.905716,
+      "positive_prob": 0.0424277,
+      "negative_prob": 0.957572
+    },
+    {
+      "comment_id": 0,
+      "content": "这个软件挺好",
+      "sentiment_value": 2,
+      "confidence": 0.99613,
+      "positive_prob": 0.998259,
+      "negative_prob": 0.00174125
+    },
+    {
+      "comment_id": 0,
+      "content": "看的眼睛疼，有些操作不方便",
+      "sentiment_value": 0,
+      "confidence": 0.909604,
+      "positive_prob": 0.0406781,
+      "negative_prob": 0.959322
+    },
+    {
+      "comment_id": 0,
+      "content": "补充了很多基础知识，而且教学引人入胜\n",
+      "sentiment_value": 2,
+      "confidence": 0.99591,
+      "positive_prob": 0.998159,
+      "negative_prob": 0.00184068
+    },
+    {
+      "comment_id": 0,
+      "content": "我不想上网课",
+      "sentiment_value": 0,
+      "confidence": 0.951874,
+      "positive_prob": 0.0216569,
+      "negative_prob": 0.978343
+    },
+    {
+      "comment_id": 0,
+      "content": "好啊啊啊去",
+      "sentiment_value": 2,
+      "confidence": 0.991573,
+      "positive_prob": 0.996208,
+      "negative_prob": 0.0037922
+    },
+    {
+      "comment_id": 0,
+      "content": "关于口语多方面的学习！",
+      "sentiment_value": 2,
+      "confidence": 0.994246,
+      "positive_prob": 0.997411,
+      "negative_prob": 0.00258911
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了更地道的表达",
+      "sentiment_value": 2,
+      "confidence": 0.988687,
+      "positive_prob": 0.994909,
+      "negative_prob": 0.00509085
+    },
+    {
+      "comment_id": 0,
+      "content": "特别棒，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.06916e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "提交作业不方便！无法提交音频，视频作业！！！！！",
+      "sentiment_value": 0,
+      "confidence": 0.998291,
+      "positive_prob": 0.000769067,
+      "negative_prob": 0.999231
+    },
+    {
+      "comment_id": 0,
+      "content": "六级口语就是听的老师的课，现在准备复试也来啦",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.57778e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "视频时长合理，内容实用！",
+      "sentiment_value": 2,
+      "confidence": 0.999612,
+      "positive_prob": 0.999825,
+      "negative_prob": 0.000174646
+    },
+    {
+      "comment_id": 0,
+      "content": "看了好几遍都要吐了还是没有进度 垃圾",
+      "sentiment_value": 0,
+      "confidence": 0.999641,
+      "positive_prob": 0.000161692,
+      "negative_prob": 0.999838
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的讲解很好，条例清晰，容易记诵，不错",
+      "sentiment_value": 2,
+      "confidence": 0.99979,
+      "positive_prob": 0.999906,
+      "negative_prob": 9.44029e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "Like the teacher’s pronunciation and the example listed. Highly appreciated.",
+      "sentiment_value": 2,
+      "confidence": 0.957888,
+      "positive_prob": 0.981049,
+      "negative_prob": 0.0189506
+    },
+    {
+      "comment_id": 0,
+      "content": "very well",
+      "sentiment_value": 2,
+      "confidence": 0.997931,
+      "positive_prob": 0.999069,
+      "negative_prob": 0.00093121
+    },
+    {
+      "comment_id": 0,
+      "content": "可以学到很多，也认识到学习英语没有想象中的难",
+      "sentiment_value": 2,
+      "confidence": 0.998118,
+      "positive_prob": 0.999153,
+      "negative_prob": 0.00084701
+    },
+    {
+      "comment_id": 0,
+      "content": "第一次听，还不错的样子，坚持一下再说",
+      "sentiment_value": 2,
+      "confidence": 0.998178,
+      "positive_prob": 0.99918,
+      "negative_prob": 0.000819886
+    },
+    {
+      "comment_id": 0,
+      "content": "学习到了很多实用的口语技巧，谢谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.999961,
+      "positive_prob": 0.999982,
+      "negative_prob": 1.75715e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "还可以的吧",
+      "sentiment_value": 2,
+      "confidence": 0.922199,
+      "positive_prob": 0.96499,
+      "negative_prob": 0.0350105
+    },
+    {
+      "comment_id": 0,
+      "content": "请问里面电影有名字吗",
+      "sentiment_value": 0,
+      "confidence": 0.707805,
+      "positive_prob": 0.131488,
+      "negative_prob": 0.868512
+    },
+    {
+      "comment_id": 0,
+      "content": "教学安排有节奏，老师发音很好听，建议老师多增加练习的机会",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.17793e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "特别特别好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.21264e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语超级棒，讲得也很好很有趣，非常好的课程！感谢老师的用心分享~",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.32316e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "This oral course is great!",
+      "sentiment_value": 2,
+      "confidence": 0.997472,
+      "positive_prob": 0.998862,
+      "negative_prob": 0.00113776
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，会继续来学习！谢谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999938,
+      "positive_prob": 0.999972,
+      "negative_prob": 2.81331e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "its very useful and helpful",
+      "sentiment_value": 2,
+      "confidence": 0.973372,
+      "positive_prob": 0.988017,
+      "negative_prob": 0.0119828
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语真的好棒啊！！",
+      "sentiment_value": 2,
+      "confidence": 0.999969,
+      "positive_prob": 0.999986,
+      "negative_prob": 1.39291e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "简单明了，易于掌握，全英语环境，避免干扰，棒！",
+      "sentiment_value": 2,
+      "confidence": 0.999859,
+      "positive_prob": 0.999937,
+      "negative_prob": 6.3233e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常感谢老师！受益匪浅，全英文教学，满满的干货。很喜欢老师的英语发音，特别好听，百听不厌。老师讲课没有废话，效率很高，谢谢老师。",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.36768e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语棒 思路清晰 讲解到位 非常好的口语课 希望出更多的好课",
+      "sentiment_value": 2,
+      "confidence": 0.999982,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.94376e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "继续加油啊",
+      "sentiment_value": 2,
+      "confidence": 0.999529,
+      "positive_prob": 0.999788,
+      "negative_prob": 0.000211947
+    },
+    {
+      "comment_id": 0,
+      "content": "没有学，不知道怎么评价",
+      "sentiment_value": 0,
+      "confidence": 0.988464,
+      "positive_prob": 0.00519115,
+      "negative_prob": 0.994809
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的 点赞\n",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.29297e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999807,
+      "positive_prob": 0.999913,
+      "negative_prob": 8.68609e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好",
+      "sentiment_value": 2,
+      "confidence": 0.999811,
+      "positive_prob": 0.999915,
+      "negative_prob": 8.52236e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "收获很多了",
+      "sentiment_value": 2,
+      "confidence": 0.987506,
+      "positive_prob": 0.994378,
+      "negative_prob": 0.00562243
+    },
+    {
+      "comment_id": 0,
+      "content": "赞(/≧▽≦/)",
+      "sentiment_value": 2,
+      "confidence": 0.999876,
+      "positive_prob": 0.999944,
+      "negative_prob": 5.56679e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "不用加字幕，我喜欢全英授课",
+      "sentiment_value": 2,
+      "confidence": 0.999514,
+      "positive_prob": 0.999781,
+      "negative_prob": 0.000218672
+    },
+    {
+      "comment_id": 0,
+      "content": "98 546543",
+      "sentiment_value": 2,
+      "confidence": 0.822567,
+      "positive_prob": 0.920155,
+      "negative_prob": 0.0798447
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富，应用语法多样。",
+      "sentiment_value": 2,
+      "confidence": 0.996892,
+      "positive_prob": 0.998601,
+      "negative_prob": 0.00139851
+    },
+    {
+      "comment_id": 0,
+      "content": "有收获不错",
+      "sentiment_value": 2,
+      "confidence": 0.991966,
+      "positive_prob": 0.996385,
+      "negative_prob": 0.00361534
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好。 适合新手",
+      "sentiment_value": 2,
+      "confidence": 0.998186,
+      "positive_prob": 0.999184,
+      "negative_prob": 0.000816287
+    },
+    {
+      "comment_id": 0,
+      "content": "小红书推荐的",
+      "sentiment_value": 2,
+      "confidence": 0.997734,
+      "positive_prob": 0.99898,
+      "negative_prob": 0.00101969
+    },
+    {
+      "comment_id": 0,
+      "content": "好哈哈哈哈哈哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.998135,
+      "positive_prob": 0.999161,
+      "negative_prob": 0.000839268
+    },
+    {
+      "comment_id": 0,
+      "content": "想说一下哈，那些喷没字幕，听不懂的同学们，这又不是你的专业补课老师，没义务给你弄个字幕呀，而且，你听不懂英文还来听这门课，是觉得听了就能涨英语嘛?为什么不先去学听力再来上这门课？只能说这门课等级太高，你太low.",
+      "sentiment_value": 0,
+      "confidence": 0.999728,
+      "positive_prob": 0.000122284,
+      "negative_prob": 0.999878
+    },
+    {
+      "comment_id": 0,
+      "content": "都十几天了，还不出成绩",
+      "sentiment_value": 0,
+      "confidence": 0.937116,
+      "positive_prob": 0.0282976,
+      "negative_prob": 0.971702
+    },
+    {
+      "comment_id": 0,
+      "content": "还不错可以",
+      "sentiment_value": 2,
+      "confidence": 0.973997,
+      "positive_prob": 0.988299,
+      "negative_prob": 0.0117015
+    },
+    {
+      "comment_id": 0,
+      "content": "学到好多英语知识",
+      "sentiment_value": 2,
+      "confidence": 0.991984,
+      "positive_prob": 0.996393,
+      "negative_prob": 0.00360726
+    },
+    {
+      "comment_id": 0,
+      "content": "老师太优秀了",
+      "sentiment_value": 2,
+      "confidence": 0.998955,
+      "positive_prob": 0.99953,
+      "negative_prob": 0.00047024
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，表现形式多元化，学到了很多实用的东西",
+      "sentiment_value": 2,
+      "confidence": 0.999842,
+      "positive_prob": 0.999929,
+      "negative_prob": 7.1162e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "6666666",
+      "sentiment_value": 2,
+      "confidence": 0.712386,
+      "positive_prob": 0.870574,
+      "negative_prob": 0.129426
+    },
+    {
+      "comment_id": 0,
+      "content": "好实用，仿佛回到学校生活",
+      "sentiment_value": 2,
+      "confidence": 0.999976,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.08968e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "哭唧唧看你看",
+      "sentiment_value": 2,
+      "confidence": 0.202526,
+      "positive_prob": 0.641137,
+      "negative_prob": 0.358863
+    },
+    {
+      "comment_id": 0,
+      "content": "超棒的呢，学到很多",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.2943e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "口语训练很到位，讲的东西也很实用。",
+      "sentiment_value": 2,
+      "confidence": 0.99966,
+      "positive_prob": 0.999847,
+      "negative_prob": 0.000153066
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很丰富，但是对于口语来说还是不太够",
+      "sentiment_value": 2,
+      "confidence": 0.990184,
+      "positive_prob": 0.995583,
+      "negative_prob": 0.00441729
+    },
+    {
+      "comment_id": 0,
+      "content": "收获很大，感觉课程很好",
+      "sentiment_value": 2,
+      "confidence": 0.999866,
+      "positive_prob": 0.99994,
+      "negative_prob": 6.02586e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "提高了口语水平。",
+      "sentiment_value": 1,
+      "confidence": 0.486984,
+      "positive_prob": 0.474349,
+      "negative_prob": 0.525651
+    },
+    {
+      "comment_id": 0,
+      "content": "还不错，可以",
+      "sentiment_value": 2,
+      "confidence": 0.980726,
+      "positive_prob": 0.991327,
+      "negative_prob": 0.00867314
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉还行，老师辛苦了",
+      "sentiment_value": 2,
+      "confidence": 0.996623,
+      "positive_prob": 0.99848,
+      "negative_prob": 0.0015197
+    },
+    {
+      "comment_id": 0,
+      "content": "口语11是什么美剧？",
+      "sentiment_value": 0,
+      "confidence": 0.852589,
+      "positive_prob": 0.0663348,
+      "negative_prob": 0.933665
+    },
+    {
+      "comment_id": 0,
+      "content": "厉害极了哇哇哇\n\n",
+      "sentiment_value": 0,
+      "confidence": 0.483893,
+      "positive_prob": 0.232248,
+      "negative_prob": 0.767752
+    },
+    {
+      "comment_id": 0,
+      "content": "更新速度慢\n",
+      "sentiment_value": 0,
+      "confidence": 0.999235,
+      "positive_prob": 0.000344415,
+      "negative_prob": 0.999656
+    },
+    {
+      "comment_id": 0,
+      "content": "内容丰富实用",
+      "sentiment_value": 2,
+      "confidence": 0.999327,
+      "positive_prob": 0.999697,
+      "negative_prob": 0.000302832
+    },
+    {
+      "comment_id": 0,
+      "content": "very good",
+      "sentiment_value": 2,
+      "confidence": 0.99909,
+      "positive_prob": 0.999591,
+      "negative_prob": 0.000409386
+    },
+    {
+      "comment_id": 0,
+      "content": ".......",
+      "sentiment_value": 0,
+      "confidence": 0.890525,
+      "positive_prob": 0.0492635,
+      "negative_prob": 0.950736
+    },
+    {
+      "comment_id": 0,
+      "content": "good.",
+      "sentiment_value": 2,
+      "confidence": 0.998038,
+      "positive_prob": 0.999117,
+      "negative_prob": 0.000883003
+    },
+    {
+      "comment_id": 0,
+      "content": "视频内容不错。可以学到不少东西。就是作业有点多，整体的感觉又点赶进度，赶任务量。",
+      "sentiment_value": 2,
+      "confidence": 0.993624,
+      "positive_prob": 0.997131,
+      "negative_prob": 0.0028691
+    },
+    {
+      "comment_id": 0,
+      "content": "超出我的预期，可以帮助发散思维",
+      "sentiment_value": 2,
+      "confidence": 0.99959,
+      "positive_prob": 0.999815,
+      "negative_prob": 0.000184503
+    },
+    {
+      "comment_id": 0,
+      "content": "It's one of the most interseting online lesson I ever have !!",
+      "sentiment_value": 2,
+      "confidence": 0.999315,
+      "positive_prob": 0.999692,
+      "negative_prob": 0.000308314
+    },
+    {
+      "comment_id": 0,
+      "content": "666666",
+      "sentiment_value": 2,
+      "confidence": 0.896178,
+      "positive_prob": 0.95328,
+      "negative_prob": 0.0467199
+    },
+    {
+      "comment_id": 0,
+      "content": "谢谢那么丰富的资源还有各种大佬和教授讲东西！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.995059,
+      "positive_prob": 0.997776,
+      "negative_prob": 0.00222364
+    },
+    {
+      "comment_id": 0,
+      "content": "很方面 也很好",
+      "sentiment_value": 2,
+      "confidence": 0.999835,
+      "positive_prob": 0.999926,
+      "negative_prob": 7.44301e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音很地道，设计的课程讨论和作业感觉从英语听说读写的方方面面都有涉及到。录播的内容可以反复听也很好，期待可以有更多互动 以及小组式的匹配讨论pair work",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.58879e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的课程",
+      "sentiment_value": 2,
+      "confidence": 0.999305,
+      "positive_prob": 0.999687,
+      "negative_prob": 0.000312923
+    },
+    {
+      "comment_id": 0,
+      "content": "总体不错...",
+      "sentiment_value": 2,
+      "confidence": 0.989357,
+      "positive_prob": 0.995211,
+      "negative_prob": 0.00478942
+    },
+    {
+      "comment_id": 0,
+      "content": "很好地帮助我练习口语",
+      "sentiment_value": 2,
+      "confidence": 0.99975,
+      "positive_prob": 0.999887,
+      "negative_prob": 0.000112697
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语和发音很棒！！内容也干货满满。如果有机会把课程内容做成课件就更好了。",
+      "sentiment_value": 2,
+      "confidence": 0.999863,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.16624e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程还是很不错的，我觉得课程还可以把相应的资料发到课程的资料里",
+      "sentiment_value": 2,
+      "confidence": 0.999038,
+      "positive_prob": 0.999567,
+      "negative_prob": 0.000432829
+    },
+    {
+      "comment_id": 0,
+      "content": "非常的棒，学到了很多·",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.6348e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "it's useful",
+      "sentiment_value": 2,
+      "confidence": 0.999325,
+      "positive_prob": 0.999696,
+      "negative_prob": 0.000303854
+    },
+    {
+      "comment_id": 0,
+      "content": "l老师讲的很不错，老师的口语真的超级棒，然后作业一般是语音提交 还蛮有帮助的\n",
+      "sentiment_value": 2,
+      "confidence": 0.999926,
+      "positive_prob": 0.999967,
+      "negative_prob": 3.32469e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很棒哦哦哦哦哦\n\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999848,
+      "positive_prob": 0.999932,
+      "negative_prob": 6.82828e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好的课程！",
+      "sentiment_value": 2,
+      "confidence": 0.999932,
+      "positive_prob": 0.999969,
+      "negative_prob": 3.06594e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "。。。。好。。。",
+      "sentiment_value": 2,
+      "confidence": 0.965271,
+      "positive_prob": 0.984372,
+      "negative_prob": 0.0156278
+    },
+    {
+      "comment_id": 0,
+      "content": "课程很好，很值得学习，并且实用性很强。大家都可以学习一下，超赞的！！！！",
+      "sentiment_value": 2,
+      "confidence": 0.999985,
+      "positive_prob": 0.999993,
+      "negative_prob": 6.98292e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的口语很标准，听着很舒服。语速比较慢，基本上是1.5倍听完的。 一个单元一个topic，内容丰富，很多有用的表达。 老师也很帅，嘻嘻~",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.12259e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "讲的很好！",
+      "sentiment_value": 2,
+      "confidence": 0.999696,
+      "positive_prob": 0.999863,
+      "negative_prob": 0.000136896
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好哒。不是强制的就更好了。。。",
+      "sentiment_value": 2,
+      "confidence": 0.995529,
+      "positive_prob": 0.997988,
+      "negative_prob": 0.00201191
+    },
+    {
+      "comment_id": 0,
+      "content": "老师全英授课，字幕也是英文的，学习得话需要有一定听力基础和词汇，如果没有英语4级以上水平，建议不要报。如果你英语比较差，更不要报，这个不是基础课，是水平课。",
+      "sentiment_value": 2,
+      "confidence": 0.518306,
+      "positive_prob": 0.783238,
+      "negative_prob": 0.216762
+    },
+    {
+      "comment_id": 0,
+      "content": "In my opinion, it's helpful and interesting for me to study English as well as inhence my spoken skill.",
+      "sentiment_value": 2,
+      "confidence": 0.971353,
+      "positive_prob": 0.987109,
+      "negative_prob": 0.0128909
+    },
+    {
+      "comment_id": 0,
+      "content": "nice。",
+      "sentiment_value": 2,
+      "confidence": 0.998339,
+      "positive_prob": 0.999253,
+      "negative_prob": 0.000747288
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，很多名师的课都是免费",
+      "sentiment_value": 2,
+      "confidence": 0.999711,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.000129926
+    },
+    {
+      "comment_id": 0,
+      "content": "老师口语很好，语速很适合，课程内容质量高",
+      "sentiment_value": 2,
+      "confidence": 0.99993,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.16714e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "非常不错，值得信赖。",
+      "sentiment_value": 2,
+      "confidence": 0.999018,
+      "positive_prob": 0.999558,
+      "negative_prob": 0.000441673
+    },
+    {
+      "comment_id": 0,
+      "content": "学到了很多very good",
+      "sentiment_value": 2,
+      "confidence": 0.988195,
+      "positive_prob": 0.994688,
+      "negative_prob": 0.00531212
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，收货很大",
+      "sentiment_value": 2,
+      "confidence": 0.99924,
+      "positive_prob": 0.999658,
+      "negative_prob": 0.000341925
+    },
+    {
+      "comment_id": 0,
+      "content": "哪里都好但是手机用户交不了录音真的很焦虑啊，期末不能参加考试的话会挂科的，能不能有点别的办法，我感觉我已经没交好多作业了",
+      "sentiment_value": 0,
+      "confidence": 0.571449,
+      "positive_prob": 0.192848,
+      "negative_prob": 0.807152
+    },
+    {
+      "comment_id": 0,
+      "content": "授课内容话题生活化，比较实用。全英授课也可以锻炼听力。",
+      "sentiment_value": 2,
+      "confidence": 0.997314,
+      "positive_prob": 0.998791,
+      "negative_prob": 0.0012087
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉挺好的",
+      "sentiment_value": 2,
+      "confidence": 0.998645,
+      "positive_prob": 0.99939,
+      "negative_prob": 0.000609868
+    },
+    {
+      "comment_id": 0,
+      "content": "总结加介绍，还有短片的插入，使生动。课程内容较丰富。",
+      "sentiment_value": 2,
+      "confidence": 0.979839,
+      "positive_prob": 0.990927,
+      "negative_prob": 0.00907252
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的很好，发音很好听",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.5992e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "内容优质  讲解风趣幽默",
+      "sentiment_value": 2,
+      "confidence": 0.999274,
+      "positive_prob": 0.999673,
+      "negative_prob": 0.000326874
+    },
+    {
+      "comment_id": 0,
+      "content": "12345",
+      "sentiment_value": 2,
+      "confidence": 0.543367,
+      "positive_prob": 0.794515,
+      "negative_prob": 0.205485
+    },
+    {
+      "comment_id": 0,
+      "content": "很好，教学方式新颖",
+      "sentiment_value": 2,
+      "confidence": 0.999952,
+      "positive_prob": 0.999978,
+      "negative_prob": 2.15436e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "感觉收获特别多",
+      "sentiment_value": 2,
+      "confidence": 0.996759,
+      "positive_prob": 0.998542,
+      "negative_prob": 0.00145825
+    },
+    {
+      "comment_id": 0,
+      "content": "好，非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999888,
+      "positive_prob": 0.99995,
+      "negative_prob": 5.02822e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒哒，，，，",
+      "sentiment_value": 2,
+      "confidence": 0.999619,
+      "positive_prob": 0.999829,
+      "negative_prob": 0.000171208
+    },
+    {
+      "comment_id": 0,
+      "content": "。。。。。",
+      "sentiment_value": 0,
+      "confidence": 0.819272,
+      "positive_prob": 0.0813278,
+      "negative_prob": 0.918672
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音特别准确，听起来非常舒服，通过这门课学到了很多发音技巧和口语规范，课程大部分能直接听懂，少部分通过字幕和讲解能快速理解，是值得一听的课程！如果一定要提出意见：课程字幕存在少数乱码，如果能加以改进那真的就太完美了！！",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.3719e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "HENHAO",
+      "sentiment_value": 2,
+      "confidence": 0.99091,
+      "positive_prob": 0.995909,
+      "negative_prob": 0.00409059
+    },
+    {
+      "comment_id": 0,
+      "content": "学习感受很棒的",
+      "sentiment_value": 2,
+      "confidence": 0.999972,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.25192e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "优秀，有心，很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 1.00606e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "nioce",
+      "sentiment_value": 1,
+      "confidence": 1,
+      "positive_prob": 1,
+      "negative_prob": 0
+    },
+    {
+      "comment_id": 0,
+      "content": "全英文，较好",
+      "sentiment_value": 2,
+      "confidence": 0.993539,
+      "positive_prob": 0.997092,
+      "negative_prob": 0.00290752
+    },
+    {
+      "comment_id": 0,
+      "content": "太不智能了！总是无意识错过互评作业或者作业！",
+      "sentiment_value": 0,
+      "confidence": 0.999332,
+      "positive_prob": 0.000300688,
+      "negative_prob": 0.999699
+    },
+    {
+      "comment_id": 0,
+      "content": "喜欢  喜欢很喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999949,
+      "positive_prob": 0.999977,
+      "negative_prob": 2.30628e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.999917,
+      "positive_prob": 0.999963,
+      "negative_prob": 3.75135e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "课程内容丰富，上课形式丰富   ",
+      "sentiment_value": 2,
+      "confidence": 0.999634,
+      "positive_prob": 0.999835,
+      "negative_prob": 0.000164525
+    },
+    {
+      "comment_id": 0,
+      "content": "受益良多\n极力推荐\n",
+      "sentiment_value": 2,
+      "confidence": 0.99962,
+      "positive_prob": 0.999829,
+      "negative_prob": 0.000171045
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲了很多日常实用的表达方式",
+      "sentiment_value": 2,
+      "confidence": 0.997532,
+      "positive_prob": 0.99889,
+      "negative_prob": 0.0011104
+    },
+    {
+      "comment_id": 0,
+      "content": "老师说得很好，讨论这个环节也很有意义。",
+      "sentiment_value": 2,
+      "confidence": 0.999455,
+      "positive_prob": 0.999755,
+      "negative_prob": 0.000245447
+    },
+    {
+      "comment_id": 0,
+      "content": "也就这样吧",
+      "sentiment_value": 0,
+      "confidence": 0.863755,
+      "positive_prob": 0.0613102,
+      "negative_prob": 0.93869
+    },
+    {
+      "comment_id": 0,
+      "content": "老师的发音非常好，课程中所出现的知识点都贴近生活，实用性很强，赞！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.33888e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "课程实用  对我的英语有极大帮助",
+      "sentiment_value": 2,
+      "confidence": 0.999843,
+      "positive_prob": 0.999929,
+      "negative_prob": 7.04688e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "不错，学到很多\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999459,
+      "positive_prob": 0.999756,
+      "negative_prob": 0.000243514
+    },
+    {
+      "comment_id": 0,
+      "content": "棒棒哒，我很喜欢",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.50005e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "老师上课很好",
+      "sentiment_value": 2,
+      "confidence": 0.999779,
+      "positive_prob": 0.999901,
+      "negative_prob": 9.93482e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "还好吧 就是有些设置不合理",
+      "sentiment_value": 0,
+      "confidence": 0.881515,
+      "positive_prob": 0.0533184,
+      "negative_prob": 0.946682
+    },
+    {
+      "comment_id": 0,
+      "content": "好，真的不错\n\n",
+      "sentiment_value": 2,
+      "confidence": 0.999698,
+      "positive_prob": 0.999864,
+      "negative_prob": 0.000135804
+    },
+    {
+      "comment_id": 0,
+      "content": "很好的软件，促进学习",
+      "sentiment_value": 2,
+      "confidence": 0.999868,
+      "positive_prob": 0.999941,
+      "negative_prob": 5.94381e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "okhhhh",
+      "sentiment_value": 2,
+      "confidence": 0.982129,
+      "positive_prob": 0.991958,
+      "negative_prob": 0.00804185
+    },
+    {
+      "comment_id": 0,
+      "content": "很有帮助学习很多英语单词",
+      "sentiment_value": 2,
+      "confidence": 0.999688,
+      "positive_prob": 0.999859,
+      "negative_prob": 0.000140567
+    },
+    {
+      "comment_id": 0,
+      "content": "十分非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.000106532
+    },
+    {
+      "comment_id": 0,
+      "content": "很好 很全面 我很喜欢哈哈",
+      "sentiment_value": 2,
+      "confidence": 0.99997,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.32766e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很好呀 视频有趣且生动呢",
+      "sentiment_value": 2,
+      "confidence": 0.999817,
+      "positive_prob": 0.999918,
+      "negative_prob": 8.22224e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "内容充实，学到了很多",
+      "sentiment_value": 2,
+      "confidence": 0.999731,
+      "positive_prob": 0.999879,
+      "negative_prob": 0.000120981
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，口语话题都很贴合生活实际",
+      "sentiment_value": 2,
+      "confidence": 0.999947,
+      "positive_prob": 0.999976,
+      "negative_prob": 2.40117e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "好，非常好好好 \n",
+      "sentiment_value": 2,
+      "confidence": 0.999879,
+      "positive_prob": 0.999946,
+      "negative_prob": 5.42567e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "可以在中国大学APP上学习，收获很多",
+      "sentiment_value": 2,
+      "confidence": 0.997006,
+      "positive_prob": 0.998653,
+      "negative_prob": 0.0013471
+    },
+    {
+      "comment_id": 0,
+      "content": "老师知识渊博，收益颇多",
+      "sentiment_value": 2,
+      "confidence": 0.998884,
+      "positive_prob": 0.999498,
+      "negative_prob": 0.000502135
+    },
+    {
+      "comment_id": 0,
+      "content": "截止日期太短，上课无聊",
+      "sentiment_value": 0,
+      "confidence": 0.99983,
+      "positive_prob": 7.63649e-05,
+      "negative_prob": 0.999924
+    },
+    {
+      "comment_id": 0,
+      "content": "谢谢老师。",
+      "sentiment_value": 2,
+      "confidence": 0.996399,
+      "positive_prob": 0.998379,
+      "negative_prob": 0.00162056
+    },
+    {
+      "comment_id": 0,
+      "content": "内容很好 帮助我的学习",
+      "sentiment_value": 2,
+      "confidence": 0.999873,
+      "positive_prob": 0.999943,
+      "negative_prob": 5.72074e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "超出了预期",
+      "sentiment_value": 2,
+      "confidence": 0.81253,
+      "positive_prob": 0.915639,
+      "negative_prob": 0.0843615
+    },
+    {
+      "comment_id": 0,
+      "content": "。。。。\n。。。",
+      "sentiment_value": 0,
+      "confidence": 0.853528,
+      "positive_prob": 0.0659124,
+      "negative_prob": 0.934088
+    },
+    {
+      "comment_id": 0,
+      "content": "非常便捷的方式让我在线学习\n",
+      "sentiment_value": 2,
+      "confidence": 0.999816,
+      "positive_prob": 0.999917,
+      "negative_prob": 8.29959e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的思路清晰，容易听懂",
+      "sentiment_value": 2,
+      "confidence": 0.999763,
+      "positive_prob": 0.999893,
+      "negative_prob": 0.0001065
+    },
+    {
+      "comment_id": 0,
+      "content": "想问一下这个课件在哪里下载？",
+      "sentiment_value": 0,
+      "confidence": 0.924002,
+      "positive_prob": 0.034199,
+      "negative_prob": 0.965801
+    },
+    {
+      "comment_id": 0,
+      "content": "请尽快公布成绩",
+      "sentiment_value": 0,
+      "confidence": 0.773655,
+      "positive_prob": 0.101855,
+      "negative_prob": 0.898145
+    },
+    {
+      "comment_id": 0,
+      "content": "非常好，内容实用，老师幽默风趣。",
+      "sentiment_value": 2,
+      "confidence": 0.999971,
+      "positive_prob": 0.999987,
+      "negative_prob": 1.28706e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很喜欢这门课，和生活相关性很高，容易学进去。内容也很扎实，满满都是干货。",
+      "sentiment_value": 2,
+      "confidence": 0.999928,
+      "positive_prob": 0.999968,
+      "negative_prob": 3.23375e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "我觉得特别好",
+      "sentiment_value": 2,
+      "confidence": 0.999819,
+      "positive_prob": 0.999919,
+      "negative_prob": 8.15196e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "fantastic!",
+      "sentiment_value": 2,
+      "confidence": 0.999625,
+      "positive_prob": 0.999831,
+      "negative_prob": 0.000168694
+    },
+    {
+      "comment_id": 0,
+      "content": "低价出猴博士全套加q3097597241",
+      "sentiment_value": 2,
+      "confidence": 0.902792,
+      "positive_prob": 0.956256,
+      "negative_prob": 0.0437438
+    },
+    {
+      "comment_id": 0,
+      "content": "觉得老师非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999814,
+      "positive_prob": 0.999916,
+      "negative_prob": 8.37145e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "很不错的课",
+      "sentiment_value": 2,
+      "confidence": 0.999712,
+      "positive_prob": 0.99987,
+      "negative_prob": 0.000129578
+    },
+    {
+      "comment_id": 0,
+      "content": "好。。。。",
+      "sentiment_value": 2,
+      "confidence": 0.992492,
+      "positive_prob": 0.996621,
+      "negative_prob": 0.00337865
+    },
+    {
+      "comment_id": 0,
+      "content": "绝对值得反复听",
+      "sentiment_value": 2,
+      "confidence": 0.999714,
+      "positive_prob": 0.999871,
+      "negative_prob": 0.000128567
+    },
+    {
+      "comment_id": 0,
+      "content": "对于我们社会闲散人员零基础还有有点不方便，如果有汉英双字幕就好了",
+      "sentiment_value": 2,
+      "confidence": 0.0545488,
+      "positive_prob": 0.574547,
+      "negative_prob": 0.425453
+    },
+    {
+      "comment_id": 0,
+      "content": "哪里可以下载课程中的所有句子和对话，想自己私下再跟读练练",
+      "sentiment_value": 2,
+      "confidence": 0.928122,
+      "positive_prob": 0.967655,
+      "negative_prob": 0.0323452
+    },
+    {
+      "comment_id": 0,
+      "content": "如果有中文字幕就更方便学习了",
+      "sentiment_value": 2,
+      "confidence": 0.185435,
+      "positive_prob": 0.633446,
+      "negative_prob": 0.366554
+    },
+    {
+      "comment_id": 0,
+      "content": "Niceeeee ",
+      "sentiment_value": 2,
+      "confidence": 0.999282,
+      "positive_prob": 0.999677,
+      "negative_prob": 0.000323306
+    },
+    {
+      "comment_id": 0,
+      "content": "课程质量非常高，赞",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.42548e-06
+    },
+    {
+      "comment_id": 0,
+      "content": "112512315",
+      "sentiment_value": 1,
+      "confidence": 1,
+      "positive_prob": 1,
+      "negative_prob": 0
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的非常棒！课程学完后自己的语感和听力都有所提高。",
+      "sentiment_value": 2,
+      "confidence": 0.999893,
+      "positive_prob": 0.999952,
+      "negative_prob": 4.82241e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "来一起学吧",
+      "sentiment_value": 2,
+      "confidence": 0.933004,
+      "positive_prob": 0.969852,
+      "negative_prob": 0.0301482
+    },
+    {
+      "comment_id": 0,
+      "content": "It is a perfect class!\nThe teacher's pronunciation is standard, and he speaks slowly. Although my English is poor, I can understand him.\nIt is embarrassing for me to start a talk with others, especially foreigners. In the class, the teacher gave us a good topic. At the same time , I learned several vocabularies. Ex.\"taboo topic\",\"monotonous\",\"audio clip\", \"emulate\"etc.\nI hope I can attend the class to the end.\n",
+      "sentiment_value": 2,
+      "confidence": 0.980792,
+      "positive_prob": 0.991356,
+      "negative_prob": 0.00864354
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的思路是比较",
+      "sentiment_value": 2,
+      "confidence": 0.967575,
+      "positive_prob": 0.985409,
+      "negative_prob": 0.0145912
+    },
+    {
+      "comment_id": 0,
+      "content": "老师讲的思路是比较",
+      "sentiment_value": 2,
+      "confidence": 0.967575,
+      "positive_prob": 0.985409,
+      "negative_prob": 0.0145912
+    },
+    {
+      "comment_id": 0,
+      "content": "老师教的很不错，就是有些词语不是很常用",
+      "sentiment_value": 2,
+      "confidence": 0.999452,
+      "positive_prob": 0.999753,
+      "negative_prob": 0.000246663
+    },
+    {
+      "comment_id": 0,
+      "content": "整体不错，老师发音也很好！",
+      "sentiment_value": 2,
+      "confidence": 0.9999,
+      "positive_prob": 0.999955,
+      "negative_prob": 4.51144e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "收获颇多 谢谢大家",
+      "sentiment_value": 2,
+      "confidence": 0.999532,
+      "positive_prob": 0.999789,
+      "negative_prob": 0.000210705
+    },
+    {
+      "comment_id": 0,
+      "content": "好\n道德大V ",
+      "sentiment_value": 2,
+      "confidence": 0.992176,
+      "positive_prob": 0.996479,
+      "negative_prob": 0.00352105
+    },
+    {
+      "comment_id": 0,
+      "content": "课程安排内容丰富，就是希望ppt要是能更加有充实的上课内容就好了，好像配的不是视频的课件，希望以后可以看到配套的课件。很喜欢视频的对话环节，发音清晰，没有带中文字幕，非常适合学习，受益良多。",
+      "sentiment_value": 2,
+      "confidence": 0.999699,
+      "positive_prob": 0.999865,
+      "negative_prob": 0.000135497
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "实用性强 干货满满!会一直坚持上的",
+      "sentiment_value": 2,
+      "confidence": 0.999935,
+      "positive_prob": 0.999971,
+      "negative_prob": 2.90287e-05
+    },
+    {
+      "comment_id": 0,
+      "content": "挺好的，对听力有提高，希望可以再出一些相关的课程。还有，字幕有乱码。",
+      "sentiment_value": 2,
+      "confidence": 0.99894,
+      "positive_prob": 0.999523,
+      "negative_prob": 0.000477197
+    },
+    {
+      "comment_id": 0,
+      "content": "老师发音太好了，我想哭，请彭教多出点视频，这发音太爽了听着",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.52234e-06
+    }
+  ]
+}

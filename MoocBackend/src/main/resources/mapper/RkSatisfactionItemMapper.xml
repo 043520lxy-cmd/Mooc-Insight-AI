@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.RkSatisfactionItemMapper">
+    
+    <resultMap id="BaseResultMap" type="com.mooc.entity.RkSatisfactionItem">
+        <id column="id" property="id" jdbcType="INTEGER"/>
+        <result column="school_id" property="schoolId" jdbcType="INTEGER"/>
+        <result column="item_name" property="itemName" jdbcType="VARCHAR"/>
+        <result column="satisfaction_rate" property="satisfactionRate" jdbcType="VARCHAR"/>
+        <result column="rank_range" property="rankRange" jdbcType="VARCHAR"/>
+        <result column="item_order" property="itemOrder" jdbcType="INTEGER"/>
+    </resultMap>
+    
+    <select id="findBySchoolId" resultMap="BaseResultMap">
+        SELECT id, school_id, item_name, CAST(satisfaction_rate AS CHAR) as satisfaction_rate, rank_range, item_order
+        FROM satisfaction_items 
+        WHERE school_id = #{schoolId} 
+        ORDER BY item_order ASC
+    </select>
+    
+    <select id="getAverageSatisfactionBySchoolId" resultType="java.math.BigDecimal">
+        SELECT AVG(CAST(REPLACE(satisfaction_rate, '%', '') AS DECIMAL(5,2)))
+        FROM satisfaction_items 
+        WHERE school_id = #{schoolId} 
+        AND satisfaction_rate IS NOT NULL 
+        AND satisfaction_rate != ''
+    </select>
+    
+    <select id="findTopSatisfactionSchools" resultMap="BaseResultMap">
+        SELECT si.id, si.school_id, si.item_name, CAST(si.satisfaction_rate AS CHAR) as satisfaction_rate, si.rank_range, si.item_order
+        FROM satisfaction_items si
+        INNER JOIN (
+            SELECT school_id, AVG(CAST(REPLACE(satisfaction_rate, '%', '') AS DECIMAL(5,2))) as avg_rate
+            FROM satisfaction_items 
+            WHERE satisfaction_rate IS NOT NULL AND satisfaction_rate != ''
+            GROUP BY school_id 
+            ORDER BY avg_rate DESC 
+            LIMIT #{limit}
+        ) top_schools ON si.school_id = top_schools.school_id
+        ORDER BY si.school_id, si.item_order ASC
+    </select>
+    
+    <select id="findBySchoolIdAndItemName" resultMap="BaseResultMap">
+        SELECT id, school_id, item_name, CAST(satisfaction_rate AS CHAR) as satisfaction_rate, rank_range, item_order
+        FROM satisfaction_items 
+        WHERE school_id = #{schoolId} AND item_name = #{itemName}
+    </select>
+    
+    <select id="findByItemName" resultMap="BaseResultMap">
+        SELECT id, school_id, item_name, CAST(satisfaction_rate AS CHAR) as satisfaction_rate, rank_range, item_order
+        FROM satisfaction_items 
+        WHERE item_name = #{itemName} 
+        ORDER BY item_order ASC
+    </select>
+    
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT id, school_id, item_name, CAST(satisfaction_rate AS CHAR) as satisfaction_rate, rank_range, item_order
+        FROM satisfaction_items 
+        ORDER BY school_id ASC, item_order ASC
+    </select>
+    
+    <select id="findAverageSatisfactionBySchoolId" resultType="java.lang.Double">
+        SELECT AVG(CAST(REPLACE(satisfaction_rate, '%', '') AS DECIMAL(5,2)))
+        FROM satisfaction_items 
+        WHERE school_id = #{schoolId} 
+        AND satisfaction_rate IS NOT NULL 
+        AND satisfaction_rate != ''
+    </select>
+    
+    <select id="findAllItemNames" resultType="java.lang.String">
+        SELECT DISTINCT item_name 
+        FROM satisfaction_items 
+        ORDER BY item_name
+    </select>
+    
+</mapper>

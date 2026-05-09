@@ -1,0 +1,422 @@
+{
+  "course_id": 21004,
+  "total_comments": 51,
+  "filtered_comments_count": 51,
+  "ignored_comments_count": 0,
+  "sentiment_distribution": {
+    "positive": 46,
+    "neutral": 0,
+    "negative": 5
+  },
+  "avg_sentiment_score": 0.8960610394439213,
+  "detailed_results": [
+    {
+      "comment_id": 7459454,
+      "content": "很好的课程，五星好评",
+      "sentiment_value": 2,
+      "confidence": 0.999983,
+      "positive_prob": 0.999992,
+      "negative_prob": 7.62998e-06
+    },
+    {
+      "comment_id": 7257001,
+      "content": "好好好好好好",
+      "sentiment_value": 2,
+      "confidence": 0.999884,
+      "positive_prob": 0.999948,
+      "negative_prob": 5.20569e-05
+    },
+    {
+      "comment_id": 7250564,
+      "content": "内容详实，思路清晰\n",
+      "sentiment_value": 2,
+      "confidence": 0.997893,
+      "positive_prob": 0.999052,
+      "negative_prob": 0.00094811
+    },
+    {
+      "comment_id": 7219224,
+      "content": "对于将航天器系统分为有效载荷和保障系统的问题，其中所谓的“保障系统”有不同意见。\n因为在国内和国际上，通常将其成为“平台系统”，或者“总线系统”，而“保障系统”很少有这样的说法。而且在载人航天器中“保障系统”很容易与航天员环境和生命保障系统的名称混淆。",
+      "sentiment_value": 0,
+      "confidence": 0.712095,
+      "positive_prob": 0.129557,
+      "negative_prob": 0.870443
+    },
+    {
+      "comment_id": 7065230,
+      "content": "老师讲的非常棒",
+      "sentiment_value": 2,
+      "confidence": 0.999966,
+      "positive_prob": 0.999985,
+      "negative_prob": 1.53342e-05
+    },
+    {
+      "comment_id": 6533638,
+      "content": "画质太差了，，，",
+      "sentiment_value": 0,
+      "confidence": 0.99999,
+      "positive_prob": 4.55164e-06,
+      "negative_prob": 0.999995
+    },
+    {
+      "comment_id": 6528085,
+      "content": "我给六星，这是多出来那个",
+      "sentiment_value": 2,
+      "confidence": 0.977698,
+      "positive_prob": 0.989964,
+      "negative_prob": 0.0100358
+    },
+    {
+      "comment_id": 6519803,
+      "content": "老师讲的特别好，深入浅出，我收获颇丰",
+      "sentiment_value": 2,
+      "confidence": 0.999965,
+      "positive_prob": 0.999984,
+      "negative_prob": 1.57313e-05
+    },
+    {
+      "comment_id": 6346831,
+      "content": "这个课很好",
+      "sentiment_value": 2,
+      "confidence": 0.998918,
+      "positive_prob": 0.999513,
+      "negative_prob": 0.000486921
+    },
+    {
+      "comment_id": 6152147,
+      "content": "课程中第谷布拉赫的生日写错了，应该是1546年，不是1510年",
+      "sentiment_value": 2,
+      "confidence": 0.691174,
+      "positive_prob": 0.861028,
+      "negative_prob": 0.138972
+    },
+    {
+      "comment_id": 5908166,
+      "content": "我感觉很不错",
+      "sentiment_value": 2,
+      "confidence": 0.999557,
+      "positive_prob": 0.999801,
+      "negative_prob": 0.000199249
+    },
+    {
+      "comment_id": 5871517,
+      "content": "课程不错，能学到很多东西！",
+      "sentiment_value": 2,
+      "confidence": 0.999103,
+      "positive_prob": 0.999596,
+      "negative_prob": 0.000403571
+    },
+    {
+      "comment_id": 5829286,
+      "content": "好好好，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999975,
+      "positive_prob": 0.999989,
+      "negative_prob": 1.10736e-05
+    },
+    {
+      "comment_id": 5828272,
+      "content": "回家看个够",
+      "sentiment_value": 2,
+      "confidence": 0.984167,
+      "positive_prob": 0.992875,
+      "negative_prob": 0.0071247
+    },
+    {
+      "comment_id": 5813656,
+      "content": "不提醒考试的",
+      "sentiment_value": 0,
+      "confidence": 0.496044,
+      "positive_prob": 0.22678,
+      "negative_prob": 0.77322
+    },
+    {
+      "comment_id": 5813590,
+      "content": "老师讲解清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999851,
+      "positive_prob": 0.999933,
+      "negative_prob": 6.71255e-05
+    },
+    {
+      "comment_id": 5813219,
+      "content": "很好，课上听不懂的在MOOC上学习一下子就听懂了，还可以倍速或者反复看，很棒",
+      "sentiment_value": 2,
+      "confidence": 0.999978,
+      "positive_prob": 0.99999,
+      "negative_prob": 9.87614e-06
+    },
+    {
+      "comment_id": 5798001,
+      "content": "老师非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999863,
+      "positive_prob": 0.999938,
+      "negative_prob": 6.17636e-05
+    },
+    {
+      "comment_id": 5791737,
+      "content": "感觉很好，继续努力",
+      "sentiment_value": 2,
+      "confidence": 0.999782,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.82796e-05
+    },
+    {
+      "comment_id": 5764759,
+      "content": "感觉课程很好",
+      "sentiment_value": 2,
+      "confidence": 0.999606,
+      "positive_prob": 0.999823,
+      "negative_prob": 0.000177203
+    },
+    {
+      "comment_id": 5715436,
+      "content": "感觉还不错",
+      "sentiment_value": 2,
+      "confidence": 0.991481,
+      "positive_prob": 0.996166,
+      "negative_prob": 0.00383358
+    },
+    {
+      "comment_id": 5231575,
+      "content": "真的忍不住评论，课件做的逻辑混乱，声音忽大忽小。",
+      "sentiment_value": 0,
+      "confidence": 0.997555,
+      "positive_prob": 0.00110036,
+      "negative_prob": 0.9989
+    },
+    {
+      "comment_id": 4953808,
+      "content": "课程逻辑清晰",
+      "sentiment_value": 2,
+      "confidence": 0.999883,
+      "positive_prob": 0.999947,
+      "negative_prob": 5.25469e-05
+    },
+    {
+      "comment_id": 4341995,
+      "content": "感谢老师！",
+      "sentiment_value": 2,
+      "confidence": 0.999795,
+      "positive_prob": 0.999908,
+      "negative_prob": 9.2018e-05
+    },
+    {
+      "comment_id": 4332853,
+      "content": "对我帮助很大",
+      "sentiment_value": 2,
+      "confidence": 0.996827,
+      "positive_prob": 0.998572,
+      "negative_prob": 0.00142809
+    },
+    {
+      "comment_id": 4126653,
+      "content": "非常适合我这种小白，学到很多，非常感谢老师",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999991,
+      "negative_prob": 8.77284e-06
+    },
+    {
+      "comment_id": 4046040,
+      "content": "感觉线上学习给了学生一个复习的好途径 ",
+      "sentiment_value": 2,
+      "confidence": 0.872809,
+      "positive_prob": 0.942764,
+      "negative_prob": 0.0572358
+    },
+    {
+      "comment_id": 3931026,
+      "content": "很好啊，很好",
+      "sentiment_value": 2,
+      "confidence": 0.999854,
+      "positive_prob": 0.999934,
+      "negative_prob": 6.55714e-05
+    },
+    {
+      "comment_id": 3908397,
+      "content": "《航天器控制原理》的课程的声音有点轻，画面不是很清晰，总体感觉不错。",
+      "sentiment_value": 2,
+      "confidence": 0.995547,
+      "positive_prob": 0.997996,
+      "negative_prob": 0.00200368
+    },
+    {
+      "comment_id": 3905382,
+      "content": "授课内容很实用，老师讲解到位。有个别内容前后的跳跃性有点大，但在可接受范围内。如果课程能够提供参考书籍的电子版在线阅读，能够对照学习效果更好。",
+      "sentiment_value": 2,
+      "confidence": 0.999706,
+      "positive_prob": 0.999868,
+      "negative_prob": 0.000132282
+    },
+    {
+      "comment_id": 3898853,
+      "content": "很有效，学的很轻松\n",
+      "sentiment_value": 2,
+      "confidence": 0.999963,
+      "positive_prob": 0.999983,
+      "negative_prob": 1.68074e-05
+    },
+    {
+      "comment_id": 3893844,
+      "content": "问一下，去年的课程视频还有办法找到吗？",
+      "sentiment_value": 2,
+      "confidence": 0.0346658,
+      "positive_prob": 0.5656,
+      "negative_prob": 0.4344
+    },
+    {
+      "comment_id": 3868785,
+      "content": "不错，对课后复习很有帮助\n",
+      "sentiment_value": 2,
+      "confidence": 0.999745,
+      "positive_prob": 0.999885,
+      "negative_prob": 0.000114797
+    },
+    {
+      "comment_id": 3134563,
+      "content": "非常详细，完全像上一门大课",
+      "sentiment_value": 2,
+      "confidence": 0.998804,
+      "positive_prob": 0.999462,
+      "negative_prob": 0.00053817
+    },
+    {
+      "comment_id": 2567396,
+      "content": "了解了航天器的基本知识，谢谢啦卫星控制的重要知识，感谢老师们。\n",
+      "sentiment_value": 2,
+      "confidence": 0.999634,
+      "positive_prob": 0.999835,
+      "negative_prob": 0.000164494
+    },
+    {
+      "comment_id": 2283996,
+      "content": "教师认真负责",
+      "sentiment_value": 2,
+      "confidence": 0.991999,
+      "positive_prob": 0.9964,
+      "negative_prob": 0.00360028
+    },
+    {
+      "comment_id": 2197879,
+      "content": "哈哈哈哈哈哈姐姐",
+      "sentiment_value": 2,
+      "confidence": 0.995953,
+      "positive_prob": 0.998179,
+      "negative_prob": 0.00182118
+    },
+    {
+      "comment_id": 2188594,
+      "content": "讲的非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999782,
+      "positive_prob": 0.999902,
+      "negative_prob": 9.82547e-05
+    },
+    {
+      "comment_id": 2128182,
+      "content": "暂不评价。",
+      "sentiment_value": 0,
+      "confidence": 0.963924,
+      "positive_prob": 0.0162341,
+      "negative_prob": 0.983766
+    },
+    {
+      "comment_id": 2103944,
+      "content": "课程非常好",
+      "sentiment_value": 2,
+      "confidence": 0.999805,
+      "positive_prob": 0.999912,
+      "negative_prob": 8.76999e-05
+    },
+    {
+      "comment_id": 2063741,
+      "content": "感谢西工大的各位老师们，较为详细的讲述了世界航天发展史，直观而又清晰，为我打开了一扇崭新的大门！",
+      "sentiment_value": 2,
+      "confidence": 0.995468,
+      "positive_prob": 0.997961,
+      "negative_prob": 0.00203923
+    },
+    {
+      "comment_id": 1899110,
+      "content": "好的课程值得学",
+      "sentiment_value": 2,
+      "confidence": 0.999745,
+      "positive_prob": 0.999885,
+      "negative_prob": 0.000114877
+    },
+    {
+      "comment_id": 1838401,
+      "content": "特别喜欢周军老师的课，公式推导的超级详细，知识点讲得也十分有趣，我一个电气类专业的学得爱不释手，很赞！",
+      "sentiment_value": 2,
+      "confidence": 0.999986,
+      "positive_prob": 0.999994,
+      "negative_prob": 6.36714e-06
+    },
+    {
+      "comment_id": 1837059,
+      "content": "老师很棒！通俗易通！",
+      "sentiment_value": 2,
+      "confidence": 0.999799,
+      "positive_prob": 0.99991,
+      "negative_prob": 9.02453e-05
+    },
+    {
+      "comment_id": 1658464,
+      "content": "努力学习，学精",
+      "sentiment_value": 2,
+      "confidence": 0.999455,
+      "positive_prob": 0.999755,
+      "negative_prob": 0.000245381
+    },
+    {
+      "comment_id": 1644266,
+      "content": "要求一定数学基础，略难，但老师讲解细致，认真学习还是能学好的！",
+      "sentiment_value": 2,
+      "confidence": 0.995512,
+      "positive_prob": 0.99798,
+      "negative_prob": 0.00201966
+    },
+    {
+      "comment_id": 380331,
+      "content": "很棒，很全面",
+      "sentiment_value": 2,
+      "confidence": 0.999981,
+      "positive_prob": 0.999992,
+      "negative_prob": 8.30204e-06
+    },
+    {
+      "comment_id": 328654,
+      "content": "挺有效果的",
+      "sentiment_value": 2,
+      "confidence": 0.997689,
+      "positive_prob": 0.99896,
+      "negative_prob": 0.00103977
+    },
+    {
+      "comment_id": 328039,
+      "content": "老师讲的好，学习没有难度。",
+      "sentiment_value": 2,
+      "confidence": 0.999476,
+      "positive_prob": 0.999764,
+      "negative_prob": 0.000235821
+    },
+    {
+      "comment_id": 183612,
+      "content": "从新而入，从心而学，一切为了初心。",
+      "sentiment_value": 2,
+      "confidence": 0.997675,
+      "positive_prob": 0.998954,
+      "negative_prob": 0.00104606
+    },
+    {
+      "comment_id": 85899,
+      "content": "黄老师比较帅",
+      "sentiment_value": 2,
+      "confidence": 0.992589,
+      "positive_prob": 0.996665,
+      "negative_prob": 0.00333506
+    }
+  ]
+}

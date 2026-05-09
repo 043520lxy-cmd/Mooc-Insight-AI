@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.CategoryMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="CategoryResultMap" type="com.mooc.entity.Category">
+        <id property="id" column="id"/>
+        <result property="category" column="category"/>
+        <result property="description" column="description"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 查询所有类别 -->
+    <select id="findAll" resultMap="CategoryResultMap">
+        SELECT * FROM category
+    </select>
+
+    <!-- 根据ID查询类别 -->
+    <select id="findById" resultMap="CategoryResultMap">
+        SELECT * FROM category WHERE id = #{id}
+    </select>
+
+    <!-- 根据类别名称查询 -->
+    <select id="findByCategory" resultMap="CategoryResultMap">
+        SELECT * FROM category WHERE category = #{category}
+    </select>
+
+    <!-- 插入类别 -->
+    <insert id="insert" parameterType="com.mooc.entity.Category">
+        INSERT INTO category (id, category, description, create_time, update_time)
+        VALUES (#{id}, #{category}, #{description}, #{createTime}, #{updateTime})
+    </insert>
+
+    <!-- 更新类别 -->
+    <update id="update" parameterType="com.mooc.entity.Category">
+        UPDATE category SET
+            category = #{category},
+            description = #{description},
+            update_time = #{updateTime}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除类别 -->
+    <delete id="deleteById">
+        DELETE FROM category WHERE id = #{id}
+    </delete>
+
+</mapper>

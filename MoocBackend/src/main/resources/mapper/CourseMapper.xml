@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.CourseMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="CourseResultMap" type="com.mooc.entity.Course">
+        <id property="courseId" column="course_id"/>
+        <result property="categoryId" column="category_id"/>
+        <result property="schoolId" column="school_id"/>
+        <result property="teacherId" column="teacher_id"/>
+        <result property="courseName" column="course_name"/>
+        <result property="enrollmentCount" column="enrollment_count"/>
+        <result property="imageUrl" column="image_url"/>
+        <result property="courseUrl" column="course_url"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 带关联实体的结果映射 -->
+    <resultMap id="CourseWithDetailsResultMap" type="com.mooc.entity.Course" extends="CourseResultMap">
+        <association property="category" javaType="com.mooc.entity.Category">
+            <id property="id" column="category_id"/>
+            <result property="category" column="category_name"/>
+            <result property="description" column="category_description"/>
+            <result property="createTime" column="category_create_time"/>
+            <result property="updateTime" column="category_update_time"/>
+        </association>
+        <association property="school" javaType="com.mooc.entity.School">
+            <id property="schoolId" column="school_id"/>
+            <result property="schoolName" column="school_name"/>
+            <result property="schoolSn" column="school_sn"/>
+            <result property="schoolUrl" column="school_url"/>
+            <result property="createTime" column="school_create_time"/>
+            <result property="updateTime" column="school_update_time"/>
+        </association>
+        <association property="teacher" javaType="com.mooc.entity.Teacher">
+            <id property="teacherId" column="teacher_id"/>
+            <result property="teacherName" column="teacher_name"/>
+            <result property="teacherUrl" column="teacher_url"/>
+            <result property="createTime" column="teacher_create_time"/>
+            <result property="updateTime" column="teacher_update_time"/>
+        </association>
+    </resultMap>
+
+    <!-- 查询所有课程 -->
+    <select id="findAll" resultMap="CourseResultMap">
+        SELECT * FROM course
+    </select>
+
+    <!-- 查询所有课程（带关联信息） -->
+    <select id="findAllWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+    </select>
+
+    <!-- 根据ID查询课程 -->
+    <select id="findById" resultMap="CourseResultMap">
+        SELECT * FROM course WHERE course_id = #{id}
+    </select>
+    
+    <!-- 根据ID查询课程（带关联信息） -->
+    <select id="findByIdWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE c.course_id = #{id}
+    </select>
+
+    <!-- 根据类别ID查询课程 -->
+    <select id="findByCategoryId" resultMap="CourseResultMap">
+        SELECT * FROM course WHERE category_id = #{categoryId}
+    </select>
+
+    <!-- 根据类别ID查询课程（带关联信息） -->
+    <select id="findByCategoryIdWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE c.category_id = #{categoryId}
+    </select>
+
+    <!-- 根据学校ID查询课程 -->
+    <select id="findBySchoolId" resultMap="CourseResultMap">
+        SELECT * FROM course WHERE school_id = #{schoolId}
+    </select>
+
+    <!-- 根据学校ID查询课程（带关联信息） -->
+    <select id="findBySchoolIdWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE c.school_id = #{schoolId}
+    </select>
+
+    <!-- 根据学校名称查询课程 -->
+    <select id="findBySchoolName" resultMap="CourseResultMap">
+        SELECT c.* FROM course c 
+        INNER JOIN school s ON c.school_id = s.school_id 
+        WHERE s.school_name = #{schoolName}
+    </select>
+
+    <!-- 根据学校名称查询课程（带关联信息） -->
+    <select id="findBySchoolNameWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        INNER JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE s.school_name = #{schoolName}
+    </select>
+
+    <!-- 根据教师ID查询课程 -->
+    <select id="findByTeacherId" resultMap="CourseResultMap">
+        SELECT * FROM course WHERE teacher_id = #{teacherId}
+    </select>
+
+    <!-- 根据教师ID查询课程（带关联信息） -->
+    <select id="findByTeacherIdWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE c.teacher_id = #{teacherId}
+    </select>
+
+    <!-- 根据课程名称关键词查询 -->
+    <select id="findByCourseNameContaining" resultMap="CourseResultMap">
+        SELECT * FROM course WHERE course_name LIKE CONCAT('%', #{keyword}, '%')
+    </select>
+
+    <!-- 根据课程名称关键词查询（带关联信息） -->
+    <select id="findByCourseNameContainingWithDetails" resultMap="CourseWithDetailsResultMap">
+        SELECT 
+            c.*,
+            cat.category as category_name,
+            cat.description as category_description,
+            cat.create_time as category_create_time,
+            cat.update_time as category_update_time,
+            s.school_name,
+            s.school_sn,
+            s.school_url,
+            s.create_time as school_create_time,
+            s.update_time as school_update_time,
+            t.teacher_name,
+            t.teacher_url,
+            t.create_time as teacher_create_time,
+            t.update_time as teacher_update_time
+        FROM course c
+        LEFT JOIN category cat ON c.category_id = cat.id
+        LEFT JOIN school s ON c.school_id = s.school_id
+        LEFT JOIN teacher t ON c.teacher_id = t.teacher_id
+        WHERE c.course_name LIKE CONCAT('%', #{keyword}, '%')
+    </select>
+
+    <!-- 插入课程 -->
+    <insert id="insert" parameterType="com.mooc.entity.Course">
+        INSERT INTO course (
+            course_id, category_id, school_id, teacher_id, course_name, 
+            enrollment_count, image_url, course_url, create_time, update_time
+        ) VALUES (
+            #{courseId}, #{categoryId}, #{schoolId}, #{teacherId}, #{courseName},
+            #{enrollmentCount}, #{imageUrl}, #{courseUrl}, #{createTime}, #{updateTime}
+        )
+    </insert>
+
+    <!-- 更新课程 -->
+    <update id="update" parameterType="com.mooc.entity.Course">
+        UPDATE course SET
+            category_id = #{categoryId},
+            school_id = #{schoolId},
+            teacher_id = #{teacherId},
+            course_name = #{courseName},
+            enrollment_count = #{enrollmentCount},
+            image_url = #{imageUrl},
+            course_url = #{courseUrl},
+            update_time = #{updateTime}
+        WHERE course_id = #{courseId}
+    </update>
+
+    <!-- 删除课程 -->
+    <delete id="deleteById">
+        DELETE FROM course WHERE course_id = #{id}
+    </delete>
+
+</mapper>

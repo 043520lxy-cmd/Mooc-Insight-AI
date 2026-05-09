@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.CommentMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="CommentResultMap" type="com.mooc.entity.Comment">
+        <id property="commentId" column="comment_id"/>
+        <result property="courseId" column="course_id"/>
+        <result property="commenterId" column="commenter_id"/>
+        <result property="userNickName" column="user_nickName"/>
+        <result property="context" column="context"/>
+        <result property="mark" column="mark"/>
+        <result property="agreeCount" column="agree_count"/>
+        <result property="commentTime" column="comment_time"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 基本CRUD操作 -->
+    <select id="findAll" resultMap="CommentResultMap">
+        SELECT * FROM comment
+    </select>
+
+    <select id="findById" resultMap="CommentResultMap">
+        SELECT * FROM comment WHERE comment_id = #{commentId}
+    </select>
+
+    <select id="findByCourseId" resultMap="CommentResultMap">
+        SELECT * FROM comment WHERE course_id = #{courseId}
+    </select>
+
+    <insert id="insert" parameterType="com.mooc.entity.Comment">
+        INSERT INTO comment (
+            course_id, commenter_id, user_nickName, context, mark, 
+            agree_count, comment_time, create_time, update_time
+        ) VALUES (
+            #{courseId}, #{commenterId}, #{userNickName}, #{context}, #{mark},
+            #{agreeCount}, #{commentTime}, #{createTime}, #{updateTime}
+        )
+    </insert>
+
+    <update id="update" parameterType="com.mooc.entity.Comment">
+        UPDATE comment SET
+            course_id = #{courseId},
+            commenter_id = #{commenterId},
+            user_nickName = #{userNickName},
+            context = #{context},
+            mark = #{mark},
+            agree_count = #{agreeCount},
+            comment_time = #{commentTime},
+            update_time = #{updateTime}
+        WHERE comment_id = #{commentId}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM comment WHERE comment_id = #{commentId}
+    </delete>
+
+    <!-- 动态分表相关操作 -->
+    
+    <!-- 检查表是否存在 -->
+    <select id="isCommentTableExists" resultType="boolean">
+        SELECT COUNT(*) > 0 FROM information_schema.tables 
+        WHERE table_schema = DATABASE() AND table_name = #{tableName}
+    </select>
+
+    <!-- 创建评论表 -->
+    <update id="createCommentTable">
+        CREATE TABLE ${tableName} (
+            comment_id INT AUTO_INCREMENT PRIMARY KEY,
+            course_id INT NOT NULL,
+            commenter_id BIGINT,
+            user_nickName VARCHAR(50),
+            context TEXT,
+            mark INT,
+            agree_count INT DEFAULT 0,
+            comment_time DATETIME,
+            create_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+            update_time DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+            INDEX idx_course_id (course_id),
+            INDEX idx_comment_time (comment_time),
+            INDEX idx_mark (mark)
+        ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4
+    </update>
+
+    <!-- 从指定表查询评论（分页） -->
+    <select id="findByCourseIdFromTable" resultMap="CommentResultMap">
+        SELECT * FROM ${tableName} ORDER BY comment_time DESC LIMIT #{limit} OFFSET #{offset}
+    </select>
+
+    <!-- 从指定表统计评论数量 -->
+    <select id="countByCourseIdFromTable" resultType="long">
+        SELECT COUNT(*) FROM ${tableName}
+    </select>
+
+    <!-- 从指定表查询所有评论 -->
+    <select id="findAllByCourseIdFromTable" resultMap="CommentResultMap">
+        SELECT * FROM ${tableName} ORDER BY comment_time DESC
+    </select>
+
+    <!-- 从指定表获取评论统计信息 -->
+    <select id="getCommentStatsFromTable" resultType="map">
+        SELECT 
+            COUNT(*) as total_comments,
+            AVG(mark) as avg_rating,
+            MAX(comment_time) as latest_comment_time,
+            MIN(comment_time) as earliest_comment_time
+        FROM ${tableName}
+    </select>
+
+    <!-- 从指定表根据评分查询评论 -->
+    <select id="findByCourseIdAndMarkFromTable" resultMap="CommentResultMap">
+        SELECT * FROM ${tableName} WHERE mark = #{mark} ORDER BY comment_time DESC
+    </select>
+
+    <!-- 从指定表根据关键词搜索评论 -->
+    <select id="searchCommentsByKeywordFromTable" resultMap="CommentResultMap">
+        SELECT * FROM ${tableName} WHERE context LIKE CONCAT('%', #{keyword}, '%') ORDER BY comment_time DESC
+    </select>
+
+    <!-- 向指定表插入评论 -->
+    <insert id="insertIntoTable" parameterType="com.mooc.entity.Comment">
+        INSERT INTO ${tableName} (
+            course_id, commenter_id, user_nickName, context, mark, 
+            agree_count, comment_time, create_time, update_time
+        ) VALUES (
+            #{comment.courseId}, #{comment.commenterId}, #{comment.userNickName}, 
+            #{comment.context}, #{comment.mark}, #{comment.agreeCount}, 
+            #{comment.commentTime}, #{comment.createTime}, #{comment.updateTime}
+        )
+    </insert>
+
+    <!-- 评论表注册相关 -->
+    <insert id="insertCommentTableRegistry">
+        INSERT INTO comment_table_registry (course_id, table_name, create_time)
+        VALUES (#{courseId}, #{tableName}, NOW())
+        ON DUPLICATE KEY UPDATE update_time = NOW()
+    </insert>
+
+    <select id="getAllCommentTables" resultType="map">
+        SELECT * FROM comment_table_registry ORDER BY course_id
+    </select>
+
+    <!-- 新增缺少的方法实现 -->
+    <select id="findCommentsByTable" resultMap="CommentResultMap">
+        SELECT * FROM ${tableName} ORDER BY comment_time DESC
+    </select>
+
+    <select id="countCommentsByTable" resultType="long">
+        SELECT COUNT(*) FROM ${tableName}
+    </select>
+
+    <delete id="deleteAllCommentsByTable">
+        DELETE FROM ${tableName}
+    </delete>
+
+    <select id="getCommentTableRegistry" resultType="map">
+        SELECT * FROM comment_table_registry ORDER BY course_id
+    </select>
+
+    <update id="updateCommentCount">
+        UPDATE comment_table_registry SET comment_count = #{count}, update_time = NOW() WHERE course_id = #{courseId}
+    </update>
+
+</mapper>

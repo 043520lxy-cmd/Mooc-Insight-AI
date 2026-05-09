@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.RkSchoolRankMapper">
+
+    <!-- 根据学校ID查询学校历年排名 -->
+    <select id="findBySchoolId" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkSchoolRank">
+        SELECT * FROM school_ranks WHERE school_id = #{schoolId} ORDER BY year DESC
+    </select>
+
+    <!-- 根据学校ID和年份查询学校排名 -->
+    <select id="findBySchoolIdAndYear" resultType="com.mooc.entity.RkSchoolRank">
+        SELECT * FROM school_ranks WHERE school_id = #{schoolId} AND year = #{year}
+    </select>
+
+    <!-- 根据年份查询所有学校排名 -->
+    <select id="findByYear" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkSchoolRank">
+        SELECT * FROM school_ranks WHERE year = #{year} ORDER BY rank ASC
+    </select>
+
+    <!-- 查询所有学校排名数据 -->
+    <select id="findAll" resultType="com.mooc.entity.RkSchoolRank">
+        SELECT * FROM school_ranks ORDER BY year DESC, rank ASC
+    </select>
+
+    <!-- 根据学校ID查询最新排名 -->
+    <select id="findLatestBySchoolId" parameterType="java.lang.Integer" resultType="com.mooc.entity.RkSchoolRank">
+        SELECT * FROM school_ranks WHERE school_id = #{schoolId} ORDER BY year DESC LIMIT 1
+    </select>
+
+</mapper>

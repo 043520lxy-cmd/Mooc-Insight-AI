@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.mooc.mapper.SchoolMapper">
+
+    <!-- 结果映射 -->
+    <resultMap id="SchoolResultMap" type="com.mooc.entity.School">
+        <id property="schoolId" column="school_id"/>
+        <result property="schoolName" column="school_name"/>
+        <result property="schoolSn" column="school_sn"/>
+        <result property="schoolUrl" column="school_url"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <!-- 查询所有学校 -->
+    <select id="findAll" resultMap="SchoolResultMap">
+        SELECT * FROM school
+    </select>
+
+    <!-- 根据ID查询学校 -->
+    <select id="findById" resultMap="SchoolResultMap">
+        SELECT * FROM school WHERE school_id = #{schoolId}
+    </select>
+
+    <!-- 插入学校 -->
+    <insert id="insert" parameterType="com.mooc.entity.School">
+        INSERT INTO school (school_id, school_name, school_sn, school_url, create_time, update_time)
+        VALUES (#{schoolId}, #{schoolName}, #{schoolSn}, #{schoolUrl}, #{createTime}, #{updateTime})
+    </insert>
+
+    <!-- 更新学校 -->
+    <update id="update" parameterType="com.mooc.entity.School">
+        UPDATE school SET
+            school_name = #{schoolName},
+            school_sn = #{schoolSn},
+            school_url = #{schoolUrl},
+            update_time = #{updateTime}
+        WHERE school_id = #{schoolId}
+    </update>
+
+    <!-- 删除学校 -->
+    <delete id="deleteById">
+        DELETE FROM school WHERE school_id = #{schoolId}
+    </delete>
+
+</mapper>
